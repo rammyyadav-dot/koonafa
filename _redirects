@@ -31,3 +31,11 @@
 # The India navigation leads to the existing canonical India hub.
 /global/india /india 301
 /global/india/ /india 301
+
+# Retire legacy HTML aliases that declare another page as canonical.
+/GlobalHospitalitymarketing /global 301
+/GlobalHospitalitymarketing/ /global 301
+/GlobalHospitalitymarketing.html /global 301
+/casestudies /case-studies 301
+/casestudies/ /case-studies 301
+/casestudies.html /case-studies 301
