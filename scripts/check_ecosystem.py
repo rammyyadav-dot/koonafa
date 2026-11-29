@@ -3,11 +3,10 @@
 from __future__ import annotations
 
 import json
-import re
 import sys
 from html.parser import HTMLParser
 from pathlib import Path
-from urllib.parse import urlparse
+from urllib.parse import urljoin, urlparse
 import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -22,7 +21,7 @@ class Meta(HTMLParser):
         self.description = ""
         self.h1 = 0
         self.title = 0
-        self._in_title = False
+        self.links = []
 
     def handle_starttag(self, tag, attrs):
         data = dict(attrs)
@@ -32,16 +31,63 @@ class Meta(HTMLParser):
             self.robots = data.get("content", "")
         if tag == "meta" and data.get("name", "").lower() == "description":
             self.description = data.get("content", "")
+        if tag == "a" and data.get("href"):
+            self.links.append(data["href"])
         if tag == "h1":
             self.h1 += 1
         if tag == "title":
             self.title += 1
+
+def sitemap_page(url):
+    path = urlparse(url).path.lstrip("/")
+    if not path or path.endswith("/"):
+        return ROOT / path / "index.html"
+    return ROOT / (path + ".html")
+
+
+def check_sitemap_pages(urls, errors, warnings):
+    incoming = set()
+    redirects = {
+        line.split()[0] for line in (ROOT / "_redirects").read_text().splitlines()
+        if line.strip() and not line.lstrip().startswith("#")
+    }
+    for url in sorted(urls):
+        parsed = urlparse(url)
+        if parsed.scheme != "https" or parsed.netloc != "www.koonafa.com" or parsed.query or parsed.fragment:
+            errors.append(f"{url}: expected a clean HTTPS www sitemap URL")
+            continue
+        if parsed.path in redirects or url in redirects:
+            errors.append(f"{url}: sitemap URL is explicitly redirected")
+        file = sitemap_page(url)
+        if not file.is_file():
+            errors.append(f"{url}: missing source file {file.relative_to(ROOT)}")
+            continue
+        page = Meta()
+        page.feed(file.read_text(encoding="utf-8"))
+        if page.canonical != [url]:
+            errors.append(f"{url}: expected one self-referencing canonical, found {page.canonical}")
+        if "noindex" in page.robots.lower():
+            errors.append(f"{url}: sitemap page is noindex")
+        if page.title != 1 or page.h1 != 1 or not page.description.strip():
+            warnings.append(f"{url}: review title, description or H1")
+        for link in page.links:
+            target = urljoin(url, link).split("#", 1)[0]
+            if target != url and target in urls:
+                incoming.add(target)
+    for url in sorted(urls - incoming - {"https://www.koonafa.com/"}):
+        warnings.append(f"{url}: no link from another sitemap page")
+
 
 def check():
     config = json.loads(CONFIG.read_text(encoding="utf-8"))
     errors, warnings = [], []
     try:
         sitemap_paths = {SITEMAP, *(ROOT / site["sitemap"] for site in config["sites"] if "sitemap" in site)}
+        for line in (ROOT / "robots.txt").read_text().splitlines():
+            if line.lower().startswith("sitemap:"):
+                advertised = urlparse(line.split(":", 1)[1].strip())
+                if advertised.netloc == "www.koonafa.com":
+                    sitemap_paths.add(ROOT / advertised.path.lstrip("/"))
         sitemap = [node.text.strip() for path in sorted(sitemap_paths)
                    for node in ET.parse(path).findall(".//{*}loc") if node.text]
     except (ET.ParseError, OSError) as exc:
@@ -49,6 +95,7 @@ def check():
     if len(sitemap) != len(set(sitemap)):
         errors.append("Duplicate URLs in sitemap")
     sitemap_set = set(sitemap)
+    check_sitemap_pages(sitemap_set, errors, warnings)
     if len(config["sites"]) != len({site["path"] for site in config["sites"]}):
         errors.append("Duplicate site routes in ecosystem manifest")
     seen_cluster_pages = {}
