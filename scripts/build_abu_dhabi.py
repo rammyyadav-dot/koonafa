@@ -33,6 +33,62 @@ RELATED = (
 )
 
 
+BUYER_BRIEFS = {
+    "tourism-representation": (
+        "Which travel sellers should we approach?",
+        "Share two or three bookable products, their seasonal operating dates, trade rates and the markets you want to reach. Clarify which partners can resell each product and who answers trade requests.",
+    ),
+    "hotel-sales-representation": (
+        "Which room nights need additional demand?",
+        "Share your weekday and weekend need periods, meeting room capacities, booking lead times and restrictions on wholesale rates. Agree which existing accounts your hotel will continue to manage directly.",
+    ),
+    "dmc-representation": (
+        "Can an overseas operator quote your itinerary?",
+        "Send a sample multi-day itinerary with net rates, minimum group sizes, guide language options and seasonal exclusions. Specify the handover for confirmation, amendments and emergency contact once a group is in destination.",
+    ),
+    "resort-representation": (
+        "Which stays fit the leisure trade?",
+        "Identify room categories, family occupancy, meal plans, transfer options and dates when the resort can take longer stays. Give sellers clear rules for packaging experiences and handling blackout dates.",
+    ),
+    "airline-gsa": (
+        "Which sales activities should your GSA handle?",
+        "Bring the routes, sales territory, distribution access and account coverage you want included. Define responsibilities for agency onboarding, fare communications, booking support and escalation before agreeing sales targets.",
+    ),
+    "airline-route-launch-marketing-in-the-middle-east": (
+        "What should agents know before the route goes on sale?",
+        "Confirm the approved launch date, operating schedule, sales opening, target passenger segments and connection options. Prepare trade communications around the first bookable departure and track early demand by channel.",
+    ),
+    "hospitality-marketing-agency": (
+        "Which part of the property needs marketing support?",
+        "Separate room, dining, events and spa objectives so each campaign has one booking path and one owner. Share the existing creative library, brand approvals and the baseline for the channel you want to improve.",
+    ),
+    "tourism-board-marketing": (
+        "Which destination products can a campaign sell?",
+        "Identify priority traveller segments, bookable experiences, seasonal capacity and participating trade partners. Agree campaign approval and reporting responsibilities before briefing creators or buyers.",
+    ),
+    "bedbank-marketing-and-distribution": (
+        "Which inventory should reach which buyers?",
+        "Bring sample hotel inventory, source-market permissions, stop-sale procedures and your rules for onward distribution. Identify who handles mapping, pricing discrepancies and booking escalations when trade demand increases.",
+    ),
+    "hotel-rebranding-and-pre-opening": (
+        "Which launch claims can the property confirm?",
+        "Share the opening or relaunch date, room types released for sale, facilities ready on day one and milestones for photography and distribution setup. Set a process for updating buyers when those dates or services change.",
+    ),
+}
+
+
+def buyer_brief(slug):
+    brief = BUYER_BRIEFS.get(slug)
+    if brief is None:
+        return ""
+    heading, copy = brief
+    return (
+        '<section class="section" aria-labelledby="buyer-brief-title"><div class="wrap two-col">'
+        f'<h2 class="heading" id="buyer-brief-title">{escape(heading)}</h2>'
+        f'<div class="service-copy"><p>{escape(copy)}</p></div></div></section>\n'
+    )
+
+
 def url(topic):
     return HUB + topic["slug"] + "/"
 
@@ -150,7 +206,7 @@ def page(topic, related):
 <div class="service-copy"><p>{escape(approach)}</p><dl><dt>Typical deliverables</dt><dd>{escape(deliverable)}.</dd></dl>
 <dl><dt>What to measure</dt><dd>{escape(topic["measurement"])}.</dd></dl></div>
 </div></section>
-<section class="section cream"><div class="wrap">
+{buyer_brief(topic["slug"])}<section class="section cream"><div class="wrap">
 <h2 class="heading">Related <em>services.</em></h2>
 {list_links(related)}
 <div class="crosslinks"><a href="{HUB}#{group}">Explore {escape(GROUPS[group])}</a></div>
