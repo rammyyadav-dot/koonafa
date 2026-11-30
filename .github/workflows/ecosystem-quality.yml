@@ -7,7 +7,9 @@ on:
       - "scripts/check_ecosystem.py"
       - "tests/uae_regions.py"
       - "global/UAE/emirates.css"
-      - "sitemap.xml"
+      - "sitemap*.xml"
+      - "robots.txt"
+      - "_redirects"
       - ".github/workflows/ecosystem-quality.yml"
   push:
     branches: [main]
@@ -15,7 +17,9 @@ on:
       - "**/*.html"
       - "config/ecosystem.json"
       - "scripts/check_ecosystem.py"
-      - "sitemap.xml"
+      - "sitemap*.xml"
+      - "robots.txt"
+      - "_redirects"
       - ".github/workflows/ecosystem-quality.yml"
 permissions:
   contents: read
