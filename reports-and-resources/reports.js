@@ -1,5 +1,13 @@
 /* Reports & Resources hub: progressive enhancement (all items render without JavaScript). */
 (function () {
+  var tg = document.getElementById('navToggle'), nav = document.getElementById('primaryNav');
+  if (tg && nav) {
+    tg.addEventListener('click', function () {
+      var open = nav.classList.toggle('open');
+      tg.setAttribute('aria-expanded', open); tg.setAttribute('aria-label', open ? 'Close navigation' : 'Open navigation');
+    });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && nav.classList.contains('open')) { tg.click(); tg.focus(); } });
+  }
   var grid = document.getElementById('grid');
   if (!grid) return;
   var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
