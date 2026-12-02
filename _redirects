@@ -40,3 +40,9 @@
 /casestudies /case-studies 301
 /casestudies/ /case-studies 301
 /casestudies.html /case-studies 301
+
+# Reports & Resources intelligence hub: canonical trailing-slash URL and friendly aliases.
+/reports-and-resources /reports-and-resources/ 301
+/dubai-hospitality-insights /reports-and-resources/ 301
+/dubai-hospitality-insights/ /reports-and-resources/ 301
+/reports /reports-and-resources/ 301

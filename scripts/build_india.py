@@ -410,7 +410,7 @@ def render(page, pages):
     <div class="wrap mast-inner">
       <a class="brand" href="/global" aria-label="Koonafa Global home">KOONAFA<small>Hospitality &amp; Tourism</small></a>
       <nav class="primary-nav" aria-label="Primary">{nav}
-        <a class="nav-contact" href="#contact">Contact</a>
+        <a href="/reports-and-resources/">Reports &amp; Resources</a><a class="nav-contact" href="#contact">Contact</a>
       </nav>
     </div>
   </header>
