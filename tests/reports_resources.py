@@ -64,6 +64,11 @@ for e in cfg["pages"]:
     assert "/reports-and-resources/" in p.links and "mailto:" in html
 assert len(titles) == 100
 
+fp, fg, fh = check(R / "reports-and-resources/dubai-tourism-hospitality-forecast-2027/index.html", f"{HOST}/reports-and-resources/dubai-tourism-hospitality-forecast-2027/")
+assert {"Article", "FAQPage", "BreadcrumbList"} <= {x["@type"] for x in fg}
+assert "/reports-and-resources/dubai-tourism-hospitality-forecast-2027/" in hub.links
+assert "15%" not in fh and "Koonafa scenario" in fh
+
 # nav: the tab exists in every primary template
 for f in ["index.html", "global.html", "GlobalHospitalitymarketing.html", "About.html", "DMC.html", "GSA.html", "india.html",
           "global/UAE/dubai/index.html", "global/UAE/abu-dhabi/index.html", "nav.js"]:

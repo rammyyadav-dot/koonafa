@@ -31,6 +31,7 @@ from reports_content.c3_business import CLUSTER as C3  # noqa: E402
 from reports_content.c4_sustainability import CLUSTER as C4  # noqa: E402
 from reports_content.c5_culinary import CLUSTER as C5  # noqa: E402
 from reports_content.c6_mice import CLUSTER as C6  # noqa: E402
+from reports_content import flagship_2027 as F  # noqa: E402
 
 HOST = "https://www.koonafa.com"
 BASE = "/reports-and-resources/"
@@ -241,6 +242,66 @@ def build_page(p, pages):
     return html
 
 
+FLAG_PATH = f"{BASE}{F.SLUG}/"
+FLAG_URL = HOST + FLAG_PATH
+
+
+def build_flagship(pages):
+    ts = [x for x in pages if x["cluster"] == "tourism-performance"][:3] + [x for x in pages if x["cluster"] == "hotel-performance"][:1]
+    consult = f"mailto:Hello@koonafa.com?subject={quote('2027 Dubai market strategy consultation')}"
+    outlook = f"mailto:Hello@koonafa.com?subject={quote('Request: 2027 Dubai B2B Contracting & Rate Outlook (PDF)')}"
+    schema = jsonld({"@context": "https://schema.org", "@graph": [
+        {"@type": "Article", "@id": FLAG_URL + "#article", "headline": F.H1, "description": F.DESC, "url": FLAG_URL, "mainEntityOfPage": FLAG_URL,
+         "datePublished": TODAY, "dateModified": TODAY, "inLanguage": "en", "keywords": ", ".join([F.KEYWORD] + F.SECONDARY),
+         "about": [{"@type": "Thing", "name": n} for n in ("Dubai tourism forecast 2027", "Dubai Department of Economy and Tourism", "Dubai hotel occupancy 2027", "Dubai Economic Agenda D33")],
+         "author": {"@type": "Organization", "name": "Koonafa Global"},
+         "publisher": {"@type": "Organization", "name": "Koonafa", "url": HOST + "/", "logo": {"@type": "ImageObject", "url": HOST + "/og-image.jpg"}},
+         "isPartOf": {"@id": f"{HOST}{BASE}#collection"}},
+        {"@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Home", "item": HOST + "/"},
+            {"@type": "ListItem", "position": 2, "name": "Reports & Resources", "item": HOST + BASE},
+            {"@type": "ListItem", "position": 3, "name": "Dubai Tourism & Hospitality Forecast 2027", "item": FLAG_URL}]},
+        {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in F.FAQS]}]})
+    rows = "".join(f"<tr><th scope=\"row\">{escape(a)}</th><td>{escape(b)}</td><td>{escape(c)}</td><td>{escape(d)}</td></tr>" for a, b, c, d in F.TABLE)
+    html = head(F.TITLE, F.DESC, FLAG_URL, schema)
+    html += masthead()
+    html += f"""<main id="main">
+<section class="hero hero-page" aria-labelledby="page-title"><div class="wrap">
+{crumb([("Home", "/"), ("Reports & Resources", BASE), ("2027 Forecast", None)])}
+<p class="eyebrow">FEATURED OUTLOOK / 2027</p>
+<h1 id="page-title">{escape(F.H1)}</h1>
+<p class="hero-lead">{escape(F.DESC)}</p>
+<p class="meta"><span class="chip chip-light">Outlook 2027</span> Updated {TODAY_LABEL} · Baseline: DET releases, September–November 2026 · Independent analysis by Koonafa</p>
+</div></section>
+<section class="section"><div class="wrap article-grid">
+<article class="prose">
+<aside class="keybox" aria-labelledby="kb-title"><h2 id="kb-title">Executive summary &amp; key takeaways</h2>
+<ul class="ticks">{"".join(f"<li>{escape(x)}</li>" for x in F.TAKEAWAYS)}</ul>
+<p class="verify"><strong>Verify before you quote.</strong> Figures are compiled from DET releases and have not been independently re-audited by Koonafa. Items labelled "Koonafa scenario" are planning assumptions, not official forecasts.</p></aside>
+<h2>1. Baseline: what 2026 DET data reveals about 2027 momentum</h2>
+<p>To plan 2027, hoteliers, DMCs and outbound operators need to see how Dubai's tourism system behaved under stress in 2026. After regional travel headwinds compressed occupancy in March, DET data show steady month-on-month recovery from spring through autumn.</p>
+<div class="tablewrap" tabindex="0" role="region" aria-label="2026 baseline and 2027 outlook table"><table class="tbl"><thead><tr><th scope="col">Metric</th><th scope="col">Jan–Aug 2026 (DET)</th><th scope="col">Jan–Oct 2026 (DET)</th><th scope="col">2027 outlook</th></tr></thead><tbody>{rows}</tbody></table></div>
+<h2>2. Five structural pillars shaping Dubai's 2027 hospitality market</h2>
+{"".join(f"<h3>{escape(a)}</h3><p>{escape(b)}</p>" for a, b in F.PILLARS)}
+<h2>3. Strategic recommendations for travel trade, hotels and DMCs</h2>
+<ol class="steps">{"".join(f"<li><strong>{escape(a)}</strong> {escape(b)}</li>" for a, b in F.RECS)}</ol>
+<h2>Source and data transparency</h2>
+<p>Koonafa is an independent hospitality marketing and representation agency and is not affiliated with the Dubai Department of Economy and Tourism (DET). Baseline figures are attributed to DET releases from September to November 2026. Confirm each number against the original DET publication and its edition before citing it.</p>
+<h2>Frequently asked questions</h2>
+<div class="faq">{"".join(f"<details><summary>{escape(q)}</summary><p>{escape(a)}</p></details>" for q, a in F.FAQS)}</div>
+</article>
+<aside class="side" aria-label="Related links">
+<h2>Koonafa services</h2><ul class="linklist"><li><a href="/GSA">GSA &amp; hotel representation</a></li><li><a href="/gsa/hotel-representation-india">Hotel representation in India</a></li><li><a href="/global/UAE/dubai/services/mice-events/">MICE &amp; events marketing in Dubai</a></li></ul>
+<h2>Related reports</h2><ul class="linklist">{"".join(f'<li><a href="{r["path"]}">{escape(r["title"])}</a></li>' for r in ts)}</ul>
+<h2>Explore</h2><ul class="linklist"><li><a href="{BASE}">Reports &amp; Resources hub</a></li></ul>
+</aside></div></section>
+<section class="cta" id="contact"><div class="wrap cta-inner"><div><p class="eyebrow">DUBAI &amp; INDIA MARKET GROWTH IN 2027</p><h2>Partner with Koonafa for your 2027 plan</h2><p>Expand B2B contracting across India, South Asia and the GCC, or launch trade roadshows and exhibition representation in Dubai.</p></div>
+<div class="cta-actions"><a class="btn btn-gold" href="{consult}">Book a 2027 strategy consultation</a><a class="btn btn-light" href="{outlook}">Request the 2027 rate outlook (PDF)</a></div></div></section>
+</main>
+"""
+    return html + tail()
+
+
 def build_cluster(c, pages):
     cps = [p for p in pages if p["cluster"] == c["id"]]
     url = f"{HOST}{BASE}{c['id']}/"
@@ -300,6 +361,7 @@ def build_hub(pages):
 <p class="hero-lead">Explore reading guides to official industry reports, research, data and trends across Dubai's market, and practical hospitality guides, curated by Koonafa for hotels, DMCs, airlines and event teams.</p>
 <p class="meta">Data-driven hospitality growth: decoding official Dubai market intelligence for global travel leaders. Independent commentary; not affiliated with DET.</p>
 </div></section>
+<section class="featured" aria-labelledby="feat-title"><div class="wrap"><p class="eyebrow">FEATURED / 2027 OUTLOOK</p><h2 id="feat-title"><a href="{FLAG_PATH}">{escape(F.H1)}</a></h2><p>{escape(F.DESC)}</p><a class="btn btn-soft" href="{FLAG_PATH}">Read the 2027 outlook</a></div></section>
 <section class="section" aria-labelledby="browse-title"><div class="wrap">
 <h2 id="browse-title" class="sr-only">Browse all reports</h2>
 <form class="filters" id="filters" role="search" onsubmit="return false">
@@ -440,6 +502,12 @@ a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible,su
   .cta-actions .btn{width:100%}.btn{min-height:52px}
   .eyebrow{letter-spacing:.2rem}
 }
+/* flagship + featured */
+.article-grid>*{min-width:0}
+.featured{background:var(--cream);border-bottom:1px solid var(--sand-light);padding:clamp(2rem,4vw,3.2rem) 0}.featured h2{font:300 var(--fs-h2)/1.2 var(--serif);margin:.2rem 0 .8rem;max-width:30ch}.featured h2 a{color:var(--charcoal)}.featured p{max-width:var(--measure);margin:0 0 1.2rem}.featured .eyebrow{color:var(--grey-medium)}
+.prose h3{font:400 var(--fs-h3)/1.3 var(--serif);color:var(--ocean-blue);margin:1.8rem 0 .4rem}
+.tablewrap{overflow-x:auto;border:1px solid var(--grey-light);margin:1.2rem 0}.tbl{border-collapse:collapse;width:100%;min-width:680px;font-size:.82rem;line-height:1.6}.tbl th,.tbl td{padding:.8rem .9rem;text-align:left;vertical-align:top;border-bottom:1px solid var(--grey-light)}.tbl thead th{background:var(--cream);font:600 .62rem/1.4 var(--sans);letter-spacing:.14rem;text-transform:uppercase;color:var(--grey-medium)}.tbl tbody th{font-weight:600;color:var(--charcoal)}
+.verify{font-size:.82rem;background:#fff;border:1px solid var(--sand-light);padding:.8rem 1rem;margin:1rem 0 0}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 """
 
@@ -497,6 +565,9 @@ def main():
         d = OUT / c["id"]
         d.mkdir(exist_ok=True)
         (d / "index.html").write_text(build_cluster(c, pages))
+    fd = OUT / F.SLUG
+    fd.mkdir(exist_ok=True)
+    (fd / 'index.html').write_text(build_flagship(pages))
     descs, titles = set(), set()
     for p in pages:
         d = OUT / p["cluster"] / p["slug"]
@@ -515,7 +586,7 @@ def main():
     (ROOT / "config/reports-resources-topics.json").write_text(json.dumps(cfg, indent=2, ensure_ascii=False) + "\n")
 
     # sitemap
-    urls = [(HOST + BASE, "weekly", "0.8")] + [(f"{HOST}{BASE}{c['id']}/", "weekly", "0.7") for c in CLUSTERS] + [(p["url"], "monthly", "0.6") for p in pages]
+    urls = [(HOST + BASE, "weekly", "0.8"), (FLAG_URL, "weekly", "0.9")] + [(f"{HOST}{BASE}{c['id']}/", "weekly", "0.7") for c in CLUSTERS] + [(p["url"], "monthly", "0.6") for p in pages]
     sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     sm += [f"  <url><loc>{u}</loc><lastmod>{TODAY}</lastmod><changefreq>{f}</changefreq><priority>{pr}</priority></url>" for u, f, pr in urls]
     sm.append("</urlset>")
