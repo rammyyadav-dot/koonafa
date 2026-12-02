@@ -12,6 +12,7 @@
     { label: 'Services',   href: 'https://www.koonafa.com/#services-state' },
     { label: 'Packages',   href: 'https://www.koonafa.com/packages'  },
     { label: 'About',      href: 'https://www.koonafa.com/About' },
+    { label: 'Reports',   href: 'https://www.koonafa.com/reports-and-resources/' },
     { label: 'News',       href: 'https://www.koonafa.com/#news'     },
     { label: 'Contact',    href: 'https://www.koonafa.com/#contact'  },
   ];

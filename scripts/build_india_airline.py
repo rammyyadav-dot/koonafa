@@ -148,7 +148,7 @@ def render(topic, topics, planning):
 <header class="mast"><div class="wrap mast-inner">
 <a class="brand" href="/global">KOONAFA<small>Hospitality Marketing &amp; Representation</small></a>
 <nav class="primary-nav" aria-label="Main navigation"><a href="/global">Global</a><a href="/india">India</a>
-<a href="{HUB}#directory">Airline Services</a><a class="nav-contact" href="{proposal}">Request a Proposal</a></nav>
+<a href="{HUB}#directory">Airline Services</a><a href="/reports-and-resources/">Reports &amp; Resources</a><a class="nav-contact" href="{proposal}">Request a Proposal</a></nav>
 </div></header>
 <main id="main">
 <section class="hero air-hero" aria-labelledby="page-title">

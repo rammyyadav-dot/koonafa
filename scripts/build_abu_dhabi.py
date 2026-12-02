@@ -190,7 +190,7 @@ def page(topic, related):
 <a class="skip" href="#main">Skip to content</a>
 <header class="mast"><div class="wrap mast-inner">
 <a class="brand" href="/global">KOONAFA<small>Hospitality Marketing &amp; Representation</small></a>
-<nav class="primary-nav" aria-label="Main navigation"><a href="/global">Global</a><a href="{HUB}#services">Abu Dhabi Services</a><a class="nav-contact" href="#contact">Partner With Us</a></nav>
+<nav class="primary-nav" aria-label="Main navigation"><a href="/global">Global</a><a href="{HUB}#services">Abu Dhabi Services</a><a href="/reports-and-resources/">Reports &amp; Resources</a><a class="nav-contact" href="#contact">Partner With Us</a></nav>
 </div></header>
 <main id="main">
 <section class="hero service-hero" aria-labelledby="page-title">
