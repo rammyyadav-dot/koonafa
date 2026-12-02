@@ -146,7 +146,7 @@ def masthead(current=True):
 <header class="mast"><div class="wrap mast-inner">
 <a class="brand" href="/global">KOONAFA<small>Global Hospitality &amp; Tourism Marketing &amp; Representation</small></a>
 <button class="nav-toggle" id="navToggle" type="button" aria-label="Open navigation" aria-controls="primaryNav" aria-expanded="false"><span></span><span></span><span></span></button>
-<nav class="primary-nav" id="primaryNav" aria-label="Main navigation"><a href="/">Home</a><a href="/global">Global</a><a href="/india">India</a><a href="/GSA">GSA</a><a href="/DMC">DMC</a><a href="{BASE}"{cur}>Reports &amp; Resources</a><a href="https://www.koonafa.com/About">About</a><a class="nav-contact" href="#contact">Partner With Us</a></nav>
+<nav class="primary-nav" id="primaryNav" aria-label="Main navigation"><a href="/">Home</a><a href="/global">Global</a><a href="/GSA">GSA</a><a href="/DMC">DMC</a><a href="{BASE}"{cur}>Reports &amp; Resources</a><a href="https://www.koonafa.com/About">About</a><a class="nav-contact" href="#contact">Partner With Us</a></nav>
 </div></header>
 """
 

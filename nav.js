@@ -14,7 +14,6 @@
     { label: 'About',      href: 'https://www.koonafa.com/About' },
     { label: 'Reports',   href: 'https://www.koonafa.com/reports-and-resources/' },
     { label: 'News',       href: 'https://www.koonafa.com/#news'     },
-    { label: 'Contact',    href: 'https://www.koonafa.com/#contact'  },
   ];
 
   const WA_NUMBER  = '919172712982';
