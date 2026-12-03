@@ -8,7 +8,7 @@ from pathlib import Path
 import re
 
 ROOT = Path(__file__).resolve().parents[1]
-HREF = "/global/representation/corporate-partner-portal/koonafa-global-100-hospitality-and-travel-services/"
+HREF = "/global/representation/corporate-and-partner-portal/koonafa-global-100-hospitality-and-travel-services/"
 ABS = "https://www.koonafa.com" + HREF
 LABEL = "Representation"
 SKIP_DIRS = {".git", "reports-and-resources", "node_modules"}
