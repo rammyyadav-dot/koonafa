@@ -61,6 +61,14 @@ def load():
 
 
 def short(r): return re.sub(r'\s*\|\s*Koonafa.*$', '', r['title'])
+OVERLAPS = {int(k): v for k, v in json.load(open(ROOT / 'config' / 'representation-overlaps.json')).items()}
+
+
+def href(r):
+    # Overlapping topics point to the existing, already-ranking page.
+    return OVERLAPS.get(r['n'], path(r))
+
+
 def path(r): return f"{BASE}/{r['silo_slug']}/{r['slug']}/"
 
 
@@ -101,8 +109,10 @@ def render(r, rows):
     matrix = ''.join(f'<tr><th scope="row">{e(a)}</th><td>{e(b)}</td></tr>' for a, b in c['matrix'])
     checks = ''.join(f'<li>{e(x)}</li>' for x in c['checks'])
     faq = ''.join(f'<details><summary>{e(q)}</summary><p>{e(a)}</p></details>' for q, a in c['faq'])
-    links = ''.join(f'<li><a href="{path(x)}"><span>{e(x["silo"])}</span>{e(short(x))} <i>↗</i></a></li>' for x in siblings(r, rows))
+    links = ''.join(f'<li><a href="{href(x)}"><span>{e(x["silo"])}</span>{e(short(x))} <i>↗</i></a></li>' for x in siblings(r, rows))
     links += f'<li><a href="{path(directory)}"><span>Directory</span>All representation services <i>↗</i></a></li>'
+    if r['n'] in OVERLAPS:
+        links += f'<li><a href="{OVERLAPS[r["n"]]}"><span>Primary page</span>Our main page on this topic <i>↗</i></a></li>'
     facts = ''
     if c.get('facts'):
         facts = '<dl class="rp-facts">' + ''.join(f'<dt>{e(a)}</dt><dd>{e(b)}</dd>' for a, b in c['facts']) + '</dl>'
@@ -155,12 +165,13 @@ def render(r, rows):
         for x in rows:
             if x['n'] != DIRECTORY_N:
                 groups.setdefault(x['silo'], []).append(x)
-        listing = ''.join(f'<div><h3>{e(s)}</h3><ul>' + ''.join(f'<li><a href="{path(x)}">{e(short(x))}</a></li>' for x in xs) + '</ul></div>' for s, xs in groups.items())
+        listing = ''.join(f'<div><h3>{e(s)}</h3><ul>' + ''.join(f'<li><a href="{href(x)}">{e(short(x))}</a></li>' for x in xs) + '</ul></div>' for s, xs in groups.items())
         body += f'<section class="rp-sec"><div class="wrap"><p class="rp-kick">Directory</p><h2>All representation services</h2><div class="rp-dir">{listing}</div></div></section>'
     cta = f'<section class="rp-cta-band" id="brief"><div class="wrap"><div><h2>Share your brief</h2><p>Tell Koonafa Global your product, target markets and timeline. We reply with a proposed scope.</p></div><a class="rp-btn" href="{mail}">Email Hello@koonafa.com</a></div></section>'
     nav = (f'<header class="mast"><div class="wrap mast-inner"><a class="brand" href="/global">KOONAFA<small>Hospitality Marketing &amp; Representation</small></a>'
            f'<nav class="primary-nav" aria-label="Primary"><a href="/global">Global</a><a href="/india">India</a><a href="{path(directory)}">Representation</a>'
            f'<a href="/reports-and-resources/">Reports &amp; Resources</a><a class="nav-contact" href="#brief">Contact</a></nav></div></header>')
+    robots = 'noindex,follow' if r['n'] in OVERLAPS else 'index,follow,max-image-preview:large'
     return f'''<!doctype html>
 <html lang="en">
 <head>
@@ -168,7 +179,7 @@ def render(r, rows):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(meta_title)}</title>
 <meta name="description" content="{e(desc)}">
-<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="robots" content="{robots}">
 <link rel="canonical" href="{url}">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Koonafa Global">
@@ -222,7 +233,7 @@ def build():
         out.write_text(render(r, rows), encoding='utf-8')
     (ROOT / 'sitemap-representation.xml').write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-        + '\n'.join(f'  <url><loc>{HOST}{p}</loc></url>' for p in paths) + '\n</urlset>\n', encoding='utf-8')
+        + '\n'.join(f'  <url><loc>{HOST}{path(r)}</loc></url>' for r in rows if r['n'] not in OVERLAPS) + '\n</urlset>\n', encoding='utf-8')
     print(f'Built {len(done)}/100 pages')
 
 
