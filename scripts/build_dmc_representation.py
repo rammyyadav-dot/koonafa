@@ -73,7 +73,7 @@ def path(r): return f"{BASE}/{r['silo_slug']}/{r['slug']}/"
 
 
 def siblings(r, rows):
-    same = sorted((x for x in rows if x['silo'] == r['silo'] and x['n'] != r['n']), key=lambda x: (x['n'] - r['n']) % 1000)
+    same = sorted((x for x in rows if x['silo'] == r['silo'] and x['n'] not in (r['n'], DIRECTORY_N)), key=lambda x: (x['n'] - r['n']) % 1000)
     return same[:4]
 
 
@@ -96,7 +96,7 @@ def render(r, rows):
         {'@type': 'Service' if r['intent'] != 'Informational' else 'Article', 'name': title, 'url': url, 'description': desc,
          **({'provider': {'@id': org}, 'serviceType': r['silo']} if r['intent'] != 'Informational' else {'author': {'@id': org}, 'headline': title})},
         {'@type': 'BreadcrumbList', 'itemListElement': [{'@type': 'ListItem', 'position': i, 'name': nme, 'item': HOST + h} for i, (nme, h) in enumerate(
-            [('Global', '/global'), ('Representation', path(directory)), (r['silo'], path(first_in_silo)), (title, path(r))], 1)]},
+            [('Global', '/global'), (title, path(r))], 1)]},
         {'@type': 'FAQPage', 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in c['faq']]},
     ]
     schema = json.dumps({'@context': 'https://schema.org', '@graph': graph}, ensure_ascii=False).replace('<', '\\u003c')
@@ -110,7 +110,6 @@ def render(r, rows):
     checks = ''.join(f'<li>{e(x)}</li>' for x in c['checks'])
     faq = ''.join(f'<details><summary>{e(q)}</summary><p>{e(a)}</p></details>' for q, a in c['faq'])
     links = ''.join(f'<li><a href="{href(x)}"><span>{e(x["silo"])}</span>{e(short(x))} <i>↗</i></a></li>' for x in siblings(r, rows))
-    links += f'<li><a href="{path(directory)}"><span>Directory</span>All representation services <i>↗</i></a></li>'
     if r['n'] in OVERLAPS:
         links += f'<li><a href="{OVERLAPS[r["n"]]}"><span>Primary page</span>Our main page on this topic <i>↗</i></a></li>'
     facts = ''
@@ -169,8 +168,7 @@ def render(r, rows):
         body += f'<section class="rp-sec"><div class="wrap"><p class="rp-kick">Directory</p><h2>All representation services</h2><div class="rp-dir">{listing}</div></div></section>'
     cta = f'<section class="rp-cta-band" id="brief"><div class="wrap"><div><h2>Share your brief</h2><p>Tell Koonafa Global your product, target markets and timeline. We reply with a proposed scope.</p></div><a class="rp-btn" href="{mail}">Email Hello@koonafa.com</a></div></section>'
     nav = (f'<header class="mast"><div class="wrap mast-inner"><a class="brand" href="/global">KOONAFA<small>Hospitality Marketing &amp; Representation</small></a>'
-           f'<nav class="primary-nav" aria-label="Primary"><a href="/global">Global</a><a href="/india">India</a><a href="{path(directory)}">Representation</a>'
-           f'<a href="/reports-and-resources/">Reports &amp; Resources</a><a class="nav-contact" href="#brief">Contact</a></nav></div></header>')
+           f'<nav class="primary-nav" aria-label="Primary"><a href="/global">Global</a><a href="/india">India</a><a href="/reports-and-resources/">Reports &amp; Resources</a><a class="nav-contact" href="#brief">Contact</a></nav></div></header>')
     robots = 'noindex,follow' if r['n'] in OVERLAPS else 'index,follow,max-image-preview:large'
     return f'''<!doctype html>
 <html lang="en">
@@ -205,7 +203,7 @@ def render(r, rows):
 <a class="skip" href="#main-content">Skip to main content</a>
 {nav}
 <main id="main-content">
-<nav class="rp-crumbs" aria-label="Breadcrumb"><ol class="wrap"><li><a href="/global">Global</a></li><li><a href="{path(directory)}">Representation</a></li><li>{e(r["silo"])}</li><li aria-current="page">{e(r["kw"])}</li></ol></nav>
+<nav class="rp-crumbs" aria-label="Breadcrumb"><ol class="wrap"><li><a href="/global">Global</a></li><li>{e(r["silo"])}</li><li aria-current="page">{e(r["kw"])}</li></ol></nav>
 <article>
 {hero}
 {body}
@@ -224,7 +222,7 @@ def build():
     missing = [r['n'] for r in rows if r['n'] not in RC.CONTENT or 'deep' not in RC.CONTENT[r['n']]]
     if missing and '--partial' not in sys.argv:
         raise SystemExit(f'Missing content for pages: {missing}')
-    done = [r for r in rows if r['n'] in RC.CONTENT]
+    done = [r for r in rows if r['n'] in RC.CONTENT and r['n'] != DIRECTORY_N]  # directory page removed
     paths = [path(r) for r in rows]
     assert len(set(paths)) == 100 and len({r['kw'] for r in rows}) == 100
     for r in done:
@@ -233,7 +231,7 @@ def build():
         out.write_text(render(r, rows), encoding='utf-8')
     (ROOT / 'sitemap-representation.xml').write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-        + '\n'.join(f'  <url><loc>{HOST}{path(r)}</loc></url>' for r in rows if r['n'] not in OVERLAPS) + '\n</urlset>\n', encoding='utf-8')
+        + '\n'.join(f'  <url><loc>{HOST}{path(r)}</loc></url>' for r in rows if r['n'] not in OVERLAPS and r['n'] != DIRECTORY_N) + '\n</urlset>\n', encoding='utf-8')
     print(f'Built {len(done)}/100 pages')
 
 

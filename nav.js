@@ -13,7 +13,6 @@
     { label: 'Packages',   href: 'https://www.koonafa.com/packages'  },
     { label: 'About',      href: 'https://www.koonafa.com/About' },
     { label: 'Reports',   href: 'https://www.koonafa.com/reports-and-resources/' },
-    { label: 'Representation', href: 'https://www.koonafa.com/global/representation/corporate-and-partner-portal/koonafa-global-100-hospitality-and-travel-services/' },
     { label: 'News',       href: 'https://www.koonafa.com/#news'     },
   ];
 
