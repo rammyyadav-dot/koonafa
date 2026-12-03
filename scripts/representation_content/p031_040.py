@@ -1,0 +1,211 @@
+C = {}
+
+C[31] = dict(
+    lead=[
+        "Sourcing a conference venue overseas means comparing capacity, air access, hotel blocks, technical capability and cost across several cities, usually on a tight timeline. Corporate planners in India and the UAE often do this alongside their day jobs and welcome help that saves time.",
+        "Koonafa Global sources and shortlists overseas conference venues for corporate buyers, coordinating RFPs, contracted group rates and site visits through partner hotels, convention centres and DMCs. We aim for fast, comparable proposals.",
+    ],
+    pull="A good venue search ends with three comparable proposals, not thirty brochures.",
+    why=("Comparable proposals save weeks", "Venues quote in different formats, which makes comparison slow. A structured RFP, with the same questions answered by every venue, lets decision-makers compare cost and fit quickly and move to contract."),
+    steps=[("Capture the requirement", "Record delegate numbers, dates, session formats, accommodation and budget, and decide what is essential versus flexible."),
+           ("Issue a structured RFP", "Send a consistent brief to shortlisted venues, track responses and normalise proposals into a clear comparison."),
+           ("Inspect and contract", "Arrange site visits where useful, negotiate group rates and concessions, and support contracting until signature.")],
+    matrix=[("Ideal buyer", "Corporate event teams and agencies in India and the UAE planning overseas conferences."),
+            ("Venue types", "Convention centres, conference hotels and unique venues."),
+            ("Typical activity", "Brief capture, RFP management, comparisons, inspections and negotiation."),
+            ("Engagement model", "Typically supplier-funded or project fee, agreed before work begins.")],
+    checks=["Delegate numbers and dates", "Session formats", "Budget range", "Accommodation needs", "Decision timeline"],
+    faq=[("How does overseas conference venue sourcing work?", "A planner shares requirements, the sourcing partner issues a structured RFP to suitable venues, compares responses and supports site visits and negotiation. This reduces the time and effort needed to reach a decision."),
+         ("What should a conference RFP include?", "Dates, delegate numbers, session formats, room and AV needs, catering, accommodation, budget and decision timeline. Clear requirements produce more accurate and comparable proposals."),
+         ("Is there a cost to the buyer?", "Arrangements vary. Sourcing is often funded by venues through commission or fees, but the terms should be disclosed so buyers understand how recommendations are made."),
+         ("How far ahead should venues be booked?", "Large conferences are often booked a year or more ahead. Smaller meetings may have shorter windows, but availability in peak seasons can be tight.")],
+)
+
+C[32] = dict(
+    lead=[
+        "Travel management companies sit between corporate travellers and the suppliers they book. A TMC’s preferred supplier list shapes where thousands of business trips are booked, so airlines, hotels and technology providers want to be on it.",
+        "Koonafa Global represents airlines, hotel groups, ground suppliers and travel technology platforms to TMCs and corporate travel desks in India and the UAE. We support introductions, content integration, corporate programmes and ongoing account management.",
+    ],
+    pull="Being on a TMC’s preferred list is a commercial decision made well before the traveller books.",
+    why=("How TMCs choose suppliers", "TMCs evaluate content, price, service, technology integration and support. Suppliers that provide clear corporate programmes, accessible distribution and responsive contacts are better placed to be included."),
+    steps=[("Understand the TMC’s needs", "Learn which corporate accounts, destinations and services matter most to each TMC and align the supplier’s offer."),
+           ("Present and integrate", "Share corporate programmes, rates and distribution options, and support technical or content integration where required."),
+           ("Maintain the account", "Hold regular reviews, resolve service issues and share updates on new products and promotions.")],
+    matrix=[("Ideal principal", "Airlines, hotels, ground suppliers and travel technology providers."),
+            ("Buyer segments", "TMCs, corporate travel managers and procurement teams."),
+            ("Typical activity", "Introductions, programme proposals, integration support and reviews."),
+            ("Engagement model", "Retainer or project-based arrangement agreed with the principal.")],
+    checks=["Corporate rate programme", "Distribution and content options", "Service level commitments", "Key account contact", "Reporting available to TMCs"],
+    faq=[("What does TMC representation involve?", "It involves introducing suppliers to travel management companies and corporate travel managers, presenting corporate programmes and supporting integration and account management. The aim is to secure inclusion in preferred supplier lists."),
+         ("Why do suppliers target TMCs?", "TMCs influence large volumes of business travel, so winning their support can produce steady demand. Corporate customers often follow the TMC’s recommended suppliers."),
+         ("What do TMCs expect from suppliers?", "Competitive and transparent rates, reliable content, quick support and technology integration where required. Clear reporting also helps TMCs manage corporate programmes."),
+         ("Can representation help with technology platforms?", "Yes. Technology providers can be introduced to TMCs and corporate travel teams, with representation supporting demonstrations, pilots and feedback.")],
+)
+
+C[33] = dict(
+    lead=[
+        "Religious and spiritual travel is one of India’s largest and steadiest forms of domestic tourism and a significant draw for international visitors. Circuits through Varanasi, Ayodhya, Bodh Gaya, Tirupati and the Char Dham serve millions of pilgrims each year.",
+        "Koonafa Global supports DMCs and operators who serve this market on a B2B basis, helping them present organised pilgrimage circuits to tour operators, group leaders and travel agencies. We emphasise accuracy, respect and logistics.",
+    ],
+    pull="Pilgrimage groups depend on logistics that work, so operators who plan carefully earn repeat groups.",
+    why=("A logistics-heavy segment", "Pilgrim groups are often large, elderly or travelling with families, and they follow fixed ritual calendars. Success depends on reliable transport, suitable accommodation, appropriate meals and respectful handling of sacred sites."),
+    steps=[("Design reliable circuits", "Build itineraries around temple timings, travel distances and seasonal conditions, with accommodation and meals suited to group needs."),
+           ("Reach group organisers", "Present circuits to operators, temple trusts, community organisers and agencies, supported by clear itineraries and pricing."),
+           ("Support departures", "Provide ground coordination, contingency planning and feedback loops so groups return and recommend the operator.")],
+    matrix=[("Ideal principal", "DMCs and operators handling pilgrimage and spiritual circuits in India."),
+            ("Buyer segments", "Tour operators, group organisers, community leaders and agencies."),
+            ("Typical activity", "Itinerary design, trade introductions, series planning and coordination."),
+            ("Engagement model", "Retainer or project-based fee, aligned to departure seasons.")],
+    checks=["Circuit itineraries", "Temple timing and access notes", "Accommodation categories", "Meal arrangements", "Group size capacity"],
+    faq=[("What is religious tourism in India?", "It is travel for worship, pilgrimage and spiritual experience to sites sacred to Hindu, Buddhist, Sikh, Muslim, Jain and Christian traditions. It forms a large share of domestic travel and attracts international pilgrims."),
+         ("Which circuits are most popular?", "Varanasi, Ayodhya, Tirupati, the Char Dham, Bodh Gaya and Amritsar are among the best known. Demand varies with festivals, weather and travel infrastructure."),
+         ("Can international groups use B2B pilgrimage packages?", "Yes. Operators in Southeast Asia, East Asia and the diaspora organise groups to Indian sacred sites, and DMCs with experience in these circuits can serve them."),
+         ("How are temple access arrangements handled?", "Arrangements follow the rules of each temple and local authorities. Operators should confirm what can be arranged and communicate limits clearly to groups.")],
+)
+
+C[34] = dict(
+    lead=[
+        "The Buddhist Circuit across Bihar, Uttar Pradesh and Nepal includes Bodh Gaya, Rajgir, Nalanda, Sarnath, Kushinagar and Lumbini. Pilgrim groups from Southeast and East Asia travel here seasonally, usually via organised tours.",
+        "Koonafa Global supports Buddhist circuit operators with B2B representation to tour operators and temple groups in Asia and the Gulf. We highlight specialised inbound handling: language support, meal needs, ritual schedules and cross-border logistics between India and Nepal.",
+    ],
+    pull="Buddhist pilgrim groups travel on trust, so operators earn bookings by understanding their needs.",
+    why=("Cross-border and cultural detail", "Groups often combine India and Nepal and have specific requirements for vegetarian meals, meditation time and visits to monasteries. Operators who prepare for these details stand apart from generalist DMCs."),
+    steps=[("Prepare the circuit", "Develop itineraries covering key sites with realistic travel times, suitable hotels and time for rituals and meditation."),
+           ("Connect with group organisers", "Introduce the operator to monasteries, associations and tour operators who organise pilgrimages from Asia."),
+           ("Coordinate delivery", "Provide language support, meal arrangements and border logistics, with clear communication before arrival.")],
+    matrix=[("Ideal principal", "DMCs and operators handling Buddhist pilgrimage in India and Nepal."),
+            ("Buyer segments", "Tour operators, monastery and association leaders, and group organisers."),
+            ("Typical activity", "Itinerary design, introductions, series planning and ground coordination."),
+            ("Engagement model", "Retainer or project-based agreement, seasonal in structure.")],
+    checks=["Circuit itineraries", "Language support options", "Meal and dietary arrangements", "India–Nepal logistics", "Monastery and site contacts"],
+    faq=[("What is the Buddhist Circuit?", "A set of sacred sites associated with the Buddha’s life, including Lumbini, Bodh Gaya, Sarnath and Kushinagar, across Nepal and India. Pilgrims visit them for worship, meditation and learning."),
+         ("Who organises Buddhist pilgrimage groups?", "Monasteries, associations, specialist tour operators and community leaders, mainly from East and Southeast Asia and diaspora communities. They choose operators on reliability and cultural understanding."),
+         ("Do groups need language-speaking guides?", "Often yes. Language support significantly improves the experience, so operators should state which languages they can offer and how guides are selected."),
+         ("What is the best time to visit?", "Cooler months generally suit pilgrimage travel, though schedules also follow religious calendars. Operators should advise groups on conditions and festivals.")],
+)
+
+C[35] = dict(
+    lead=[
+        "Umrah and religious travel to Makkah and Madinah is arranged for Indian pilgrims by licensed operators, with accommodation, transport and ground services provided by suppliers in Saudi Arabia. Reliability and compliance are central to this segment.",
+        "Koonafa Global supports suppliers and ground handlers in the religious travel space with B2B representation to Indian travel agencies, within the regulatory framework of Saudi Arabia and India. We focus on hotel contracting, ground logistics and clear communication.",
+    ],
+    pull="In religious travel, reliable logistics and regulatory compliance come before anything else.",
+    why=("Compliance and trust", "Operators and suppliers must follow Saudi and Indian regulations for pilgrim travel, and agencies value partners who are transparent and responsive. Representation concentrates on legitimate, well-documented arrangements."),
+    steps=[("Verify and document the offer", "Confirm licences, hotel contracts, transport and services, and prepare clear information for agencies."),
+           ("Engage Indian agencies", "Introduce suppliers to agencies handling Umrah and religious travel, and explain availability, rates and procedures."),
+           ("Support operations", "Coordinate communications between agencies and suppliers, address issues promptly and maintain records.")],
+    matrix=[("Ideal principal", "Licensed hotel, transport and ground service providers in Makkah and Madinah."),
+            ("Buyer segments", "Indian travel agencies and operators arranging Umrah and religious travel."),
+            ("Typical activity", "Introductions, rate communication, coordination and reporting."),
+            ("Engagement model", "Retainer or project basis, subject to regulatory requirements.")],
+    checks=["Valid licences", "Hotel contract details", "Transport arrangements", "Group handling procedures", "Emergency contacts"],
+    faq=[("How does B2B Umrah travel work for Indian agencies?", "Licensed Indian operators and agencies arrange pilgrim travel in cooperation with suppliers in Saudi Arabia that provide accommodation, transport and services, following official procedures. Suppliers must comply with relevant regulations."),
+         ("Can Koonafa Global arrange visas?", "Visa and permit procedures follow official channels and approved operators. Koonafa Global focuses on commercial representation and coordination, and advises partners to follow current regulations."),
+         ("What do agencies look for in suppliers?", "Reliability, clear communication, transparent pricing, good locations and prompt resolution of issues. Documentation and accountability are essential."),
+         ("Does this cover Hajj?", "Hajj arrangements for Indian pilgrims follow separate official frameworks. Principals should confirm applicable rules, and scope is agreed case by case.")],
+)
+
+C[36] = dict(
+    lead=[
+        "Ayodhya and Varanasi have become two of India’s most visited spiritual destinations. Improved infrastructure and new connectivity have increased demand from domestic travellers, diaspora groups and corporate organisers.",
+        "Koonafa Global supports B2B operators with package representation for Ayodhya and Varanasi, helping tour partners offer heritage stays, ritual experiences and group logistics. We emphasise respectful experiences, realistic expectations and tested arrangements.",
+    ],
+    pull="Spiritual travel works when logistics are quiet, so the experience can be the focus.",
+    why=("Packaging for different groups", "Corporate groups, family pilgrims and diaspora travellers each have different needs. Packages should clarify accommodation, transport, guides, meals and temple access policies so agents can match them to clients."),
+    steps=[("Design considered packages", "Create itineraries that combine temple visits, ghat and heritage experiences, meals and rest, with options for luxury and standard stays."),
+           ("Introduce to B2B partners", "Present packages to operators, corporate planners and diaspora organisers, with clear terms and sample timelines."),
+           ("Coordinate on the ground", "Manage transport, guides and local arrangements in line with temple and administration rules.")],
+    matrix=[("Ideal principal", "DMCs and operators offering Ayodhya and Varanasi packages."),
+            ("Buyer segments", "Tour operators, corporate planners, community organisers and travel agencies."),
+            ("Typical activity", "Package design, trade introductions and ground coordination."),
+            ("Engagement model", "Retainer or project-based arrangement.")],
+    checks=["Package itineraries", "Hotel and heritage stay options", "Transport details", "Temple rules and timings", "Guide credentials"],
+    faq=[("What do B2B Ayodhya and Varanasi packages include?", "Typically accommodation, transport, guided temple and heritage visits, ritual experiences and meals. Exact inclusions vary by operator, and access to specific rituals follows local rules."),
+         ("Can VIP arrangements be made?", "Some access arrangements may be possible through official channels, but they depend on temple authorities and administration. Operators should confirm what can be arranged and avoid promising specific access."),
+         ("What is the best time to travel?", "Cooler months are popular for pilgrimage, while festivals draw large crowds. Planning around crowds and weather helps groups enjoy the visit."),
+         ("Do packages suit corporate groups?", "Yes, with planning. Corporate spiritual and heritage trips need well-organised logistics and respectful programming, which representation helps present to planners.")],
+)
+
+C[37] = dict(
+    lead=[
+        "International patients travel for care when they trust the hospital, understand the process and have support for logistics. Hospitals that want to attract patients from the Gulf or India need marketing that is accurate, ethical and compliant.",
+        "Koonafa Global provides medical tourism marketing and representation for hospitals and clinics in India and the UAE, focusing on trade relationships with facilitators and travel partners, clear communication and responsible, non-misleading promotion.",
+    ],
+    pull="Medical travel marketing must be honest first, because patients and regulators will check.",
+    why=("Marketing in a regulated space", "Healthcare marketing must avoid exaggerated claims and respect patient privacy and local regulation. Representation concentrates on factual descriptions of services, credentials and processes, and on building relationships with legitimate facilitators."),
+    steps=[("Prepare compliant content", "Develop factual materials on specialties, accreditation, facilities and international patient services, reviewed by the hospital."),
+           ("Build referral relationships", "Introduce the hospital to facilitators, agencies and partner clinics, and clarify roles and responsibilities."),
+           ("Support the patient journey", "Coordinate communication, logistics and follow-up with the hospital’s international patient team, respecting privacy.")],
+    matrix=[("Ideal principal", "Hospitals and clinics in India and the UAE with international patient services."),
+            ("Buyer segments", "Medical facilitators, travel agencies, insurers and partner clinics."),
+            ("Typical activity", "Content, introductions, trade events and coordination."),
+            ("Engagement model", "Retainer or project basis, subject to hospital compliance review.")],
+    checks=["Accreditations and credentials", "Specialty and service descriptions", "International patient desk contacts", "Pricing and package policy", "Privacy and consent processes"],
+    faq=[("What is medical tourism marketing?", "It is communication and relationship-building by hospitals and clinics aimed at international patients and their facilitators. It should present services factually and comply with healthcare advertising and privacy rules."),
+         ("Do you provide medical advice?", "No. Koonafa Global provides marketing and representation. Medical decisions and advice come from qualified doctors and the treating hospital."),
+         ("How are facilitators selected?", "Hospitals should vet facilitators carefully for transparency, compliance and quality. Representation helps with introductions but the hospital decides whom to work with."),
+         ("Can you guarantee patient numbers?", "No. Patient numbers depend on many factors outside marketing, so engagements focus on defined activity such as introductions, content and events, not guaranteed volumes.")],
+)
+
+C[38] = dict(
+    lead=[
+        "Cross-border patient care depends on coordination between hospitals, referring clinics and the people who arrange travel and stay. Gulf patients seeking treatment in India, and Indian patients accessing services in the UAE, need dependable, transparent processes.",
+        "Koonafa Global supports hospitals and clinics in establishing referral partnerships between the UAE and India, with attention to visa assistance, accommodation and recovery hospitality. All partnerships are structured around consent, transparency and the hospital’s own clinical decisions.",
+    ],
+    pull="A referral partnership is only as strong as its ethics and its follow-through.",
+    why=("Roles must be clear", "Referral arrangements work when each party’s role is documented: the referring clinic, the treating hospital, the facilitator and the hospitality provider. Clarity protects patients and makes coordination faster."),
+    steps=[("Define the partnership", "Agree the services, referral pathways, communication channels, fees and data-sharing rules in writing."),
+           ("Coordinate logistics", "Support visa guidance, accommodation near the hospital and recovery stays, working with licensed providers."),
+           ("Review and improve", "Collect feedback, review cases for process improvement and adjust the arrangement with the partners’ consent.")],
+    matrix=[("Ideal principal", "Hospitals, clinics and recovery hospitality providers in the UAE and India."),
+            ("Partners", "Referring clinics, facilitators, insurers and accommodation providers."),
+            ("Typical activity", "Partnership design, introductions, coordination and review."),
+            ("Engagement model", "Project or retainer, subject to regulatory and compliance review.")],
+    checks=["Referral process documentation", "Consent and privacy practices", "Fee transparency", "Accommodation options", "Escalation contacts"],
+    faq=[("What is a hospital patient referral partnership?", "An agreement under which clinics or facilitators refer patients to a hospital for treatment, with defined responsibilities for communication, logistics and fees. It must comply with healthcare and data protection rules."),
+         ("How do you ensure ethical practice?", "By insisting on transparent fees, informed patient consent, accurate information and compliance with regulations. Partners that cannot meet these standards should not be included."),
+         ("Do you handle medical visas?", "Visa processes follow official procedures. Koonafa Global can provide general guidance and coordination, but applicants and hospitals must use official channels and current rules."),
+         ("What recovery hospitality is available?", "Options range from serviced apartments to hotels near hospitals, with support such as transport and meals. Recommendations depend on the patient’s needs and the hospital’s advice.")],
+)
+
+C[39] = dict(
+    lead=[
+        "Ayurveda and wellness retreats appeal to travellers seeking rest, tradition and personal care. Kerala’s Ayurveda centres, Himalayan retreats and new longevity clinics in the UAE compete for the same discerning guests.",
+        "Koonafa Global represents wellness retreats and clinics to travel designers and wellness agents in India, the UAE and internationally. We help properties explain their programmes accurately, present qualifications and build relationships with advisors who understand the field.",
+    ],
+    pull="Wellness buyers recommend programmes they understand, so explaining the method matters as much as the setting.",
+    why=("Substance behind the setting", "Experienced advisors ask about practitioners, programme length, diet, medical screening and results. Retreats that explain these points clearly, without overstating benefits, earn lasting trust."),
+    steps=[("Explain the programme", "Document therapies, practitioners’ qualifications, daily structure, diet and suitable guest profiles in clear, factual language."),
+           ("Brief the advisors", "Introduce the retreat to wellness and luxury advisors through briefings, FAMs and sample itineraries."),
+           ("Keep communication open", "Provide seasonal updates, handle questions and collect feedback from advisors and guests.")],
+    matrix=[("Ideal principal", "Ayurveda centres, wellness resorts and longevity clinics."),
+            ("Buyer segments", "Wellness agents, luxury designers and corporate wellness planners."),
+            ("Typical activity", "Advisor briefings, FAMs, content and offers."),
+            ("Engagement model", "Retainer with curated activity budget.")],
+    checks=["Practitioner credentials", "Programme descriptions", "Medical screening policy", "Seasonal timing", "Net rates and commission"],
+    faq=[("How do wellness retreats reach travel advisors?", "Through representation that introduces the retreat to relevant agents, arranges briefings and FAMs and supplies clear programme information. Advisors value factual, well-documented offerings."),
+         ("Can retreats promote health benefits?", "Claims must be accurate and comply with advertising regulations. Retreats should avoid medical promises and describe programmes factually, leaving health advice to qualified professionals."),
+         ("Which guests book Ayurveda retreats?", "Leisure travellers seeking rest and tradition, long-stay wellness guests and, increasingly, corporate wellness groups. Marketing should match each audience."),
+         ("Does representation include India and the UAE?", "Yes. Indian retreats may attract Gulf-based guests, and UAE clinics may attract advisors in India, so representation can coordinate across both markets.")],
+)
+
+C[40] = dict(
+    lead=[
+        "Corporate wellness retreats have moved beyond team-building to deliberate recovery: leadership offsites that include rest, movement and reflection. The venue and its programming determine whether participants return refreshed.",
+        "Koonafa Global represents venues and retreat providers to corporate planners and HR teams in India and the UAE, curating leadership offsites at Himalayan, Kerala and Arabian desert retreats and presenting them as structured programmes.",
+    ],
+    pull="A restorative offsite is designed, not just booked.",
+    why=("Programming matters more than location", "Corporate buyers need clear agendas that balance business objectives and restorative time. Retreat providers that offer facilitated sessions, flexible spaces and sensible schedules are easier to recommend to HR."),
+    steps=[("Shape the retreat concept", "Define the intended outcomes, participants and duration, and design a balanced agenda with the venue."),
+           ("Pitch to corporate buyers", "Present programmes to HR, L&D and event teams with sample agendas, pricing and testimonials where available."),
+           ("Deliver and follow up", "Coordinate logistics, gather feedback and provide a summary the organiser can share internally.")],
+    matrix=[("Ideal principal", "Retreat venues, wellness resorts and facilitators serving corporate groups."),
+            ("Buyer segments", "HR, L&D and executive event teams, MICE planners and agencies."),
+            ("Typical activity", "Programme design, buyer introductions, site visits and coordination."),
+            ("Engagement model", "Retainer or project-based arrangement.")],
+    checks=["Sample agendas", "Facilitator credentials", "Space and technology options", "Dietary and accessibility support", "Group size range"],
+    faq=[("What is a corporate wellness retreat?", "A multi-day programme for employees or leaders combining rest, movement, reflection and sometimes facilitated sessions, designed to support wellbeing and performance."),
+         ("How do retreat venues reach corporate buyers?", "By presenting clear programme options to HR and event planners, offering site visits and maintaining contact. Representation can introduce venues to the right decision-makers."),
+         ("Are these retreats suitable for large groups?", "It depends on the venue. Many retreats suit smaller groups, while some can accommodate larger teams with appropriate facilities and staffing."),
+         ("How long should a retreat last?", "Typically two to five days, depending on objectives and budget. Longer retreats allow deeper restoration but require more planning and commitment.")],
+)

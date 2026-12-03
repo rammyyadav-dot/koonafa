@@ -1,0 +1,211 @@
+C = {}
+
+C[11] = dict(
+    lead=[
+        "Thailand, Vietnam, Bali and Singapore are among the most booked short-haul destinations for Indian travellers: close, good value and easy to sell in a range of price points. Southeast Asian DMCs that quote fast and package for Indian preferences win repeat business from the same agents each season.",
+        "Koonafa Global represents Southeast Asian DMCs to Indian wholesalers, retail agents and MICE planners, handling introductions, rate distribution and the quotation follow-up that determines whether an enquiry converts. Our offices in Bangkok and across India keep both ends of the conversation covered.",
+    ],
+    pull="Short-haul volume rewards the DMC that answers first and quotes clearly.",
+    why=("Speed is the product", "Indian agents often compare several destinations for the same client in a single day. A DMC that returns a clear, India-friendly quotation quickly is far more likely to be chosen, so representation focuses on turnaround, clarity and consistent follow-up."),
+    steps=[("Package for Indian preferences", "Prepare itineraries with vegetarian and Jain meal options, family-friendly activities, shopping time and visa-on-arrival or e-visa guidance."),
+           ("Contract with volume buyers", "Introduce the DMC to wholesalers and series operators, agree seasonal net rates and set a shared quotation template to speed responses."),
+           ("Keep agents selling", "Run short product trainings, circulate festival and school-holiday offers and review conversion by account.")],
+    matrix=[("Ideal principal", "DMCs in Thailand, Vietnam, Bali, Singapore and neighbouring destinations."),
+            ("Buyer segments", "Wholesalers, retail agents, honeymoon and family specialists and MICE planners."),
+            ("Typical activity", "Contracting, trainings, quotation support, roadshows and seasonal offers."),
+            ("Engagement model", "Retainer with optional performance incentive tied to qualified quotations.")],
+    checks=["Quotation turnaround under 24 hours", "India meal support", "Visa guidance sheet", "Group and FIT rate cards", "Festival-season offers"],
+    faq=[("How does a Southeast Asian DMC reach Indian agents?", "By appointing a representative who introduces the DMC to wholesalers and retail agents, supports quotations and runs trainings. Koonafa Global provides this coverage across India’s main outbound cities and supports Southeast Asian DMCs with consistent follow-up."),
+         ("Why is quotation speed so important for Indian buyers?", "Indian agents often shop several destinations for one client at the same time. The first clear, competitive quotation usually receives attention, so fast and structured responses directly influence conversion."),
+         ("Which Southeast Asian products sell well from India?", "Beach and island holidays, honeymoons, family city breaks and incentive trips are consistent sellers. Product popularity changes with flight capacity and visa conditions, which representation helps interpret."),
+         ("Do Southeast Asian DMCs need a local entity in India?", "Generally no. Representation provides sales and marketing coverage without a legal entity, while the DMC contracts and invoices directly. Tax and legal advice should be taken for specific commercial structures.")],
+)
+
+C[12] = dict(
+    lead=[
+        "Azerbaijan, Georgia, Armenia, Kazakhstan and Uzbekistan have become practical, affordable alternatives for Indian and UAE-based travellers looking for something different from standard European or Asian itineraries. Visa conditions, direct connections and growing hospitality capacity have all contributed.",
+        "Koonafa Global represents DMCs from the region to Indian and UAE buyers, helping suppliers who are new to these source markets present clear products, price points and visa guidance. We focus on building agent familiarity so destinations are quoted confidently.",
+    ],
+    pull="New destinations need agents who understand them well enough to sell them.",
+    why=("Educating the trade first", "Many agents know little about the practicalities of Central Asian and Caucasus destinations. Representation therefore begins with education: seasonality, entry requirements, flight routes, food and sample itineraries that agents can adapt for their clients."),
+    steps=[("Create sellable itineraries", "Build short, clear itineraries combining capitals and regional highlights, with transparent inclusions and options for different budgets."),
+           ("Educate and engage agents", "Host trainings, webinars and FAM invitations that let agents experience the destination and learn how to position it."),
+           ("Track enquiries and refine", "Monitor which products generate enquiries, adjust positioning and share feedback from buyers with the DMC.")],
+    matrix=[("Ideal principal", "DMCs in Azerbaijan, Georgia, Armenia, Kazakhstan, Uzbekistan and neighbouring markets."),
+            ("Buyer segments", "Leisure agents, wholesalers, honeymoon and group specialists, and corporate planners."),
+            ("Typical activity", "Trainings, webinars, FAM trips, quotation support and trade campaigns."),
+            ("Engagement model", "Retainer with scoped events and optional performance component.")],
+    checks=["Visa and entry information", "Direct flight details", "Sample itineraries by budget", "Food and dietary notes", "Seasonal highlights"],
+    faq=[("Why are Central Asia and CIS destinations growing for Indian and UAE travellers?", "Easier entry procedures, affordable pricing and new flight links have made them attractive alternatives to traditional destinations. Travellers also value new experiences, which encourages agents to explore these markets."),
+         ("What do DMCs from these countries need to succeed?", "Clear, tested itineraries, reliable communication in English, transparent pricing and support in educating agents. Representation provides the market-facing activity that builds awareness and confidence."),
+         ("Can representation include FAM trips?", "Yes. FAM trips are often the most effective way to convince agents, and Koonafa Global helps select and invite participants, design the itinerary and follow up after the trip."),
+         ("How are visa rules handled in representation?", "Entry rules change, so representatives share current guidance sourced from official channels and advise agents to confirm requirements before travel. The DMC remains responsible for the accuracy of its published information.")],
+)
+
+C[13] = dict(
+    lead=[
+        "A safari is a considered purchase. Travellers from India and the Gulf research lodges, seasons and routes carefully, and the agents who design these trips want suppliers who understand the product as well as they do.",
+        "Koonafa Global represents East and Southern African safari DMCs and lodges to luxury travel designers, wedding and honeymoon specialists and family-travel agents in India and the UAE. We present the product with accuracy and help agents learn how to price and propose it.",
+    ],
+    pull="Safaris sell through trust: agents who know the lodge sell the lodge.",
+    why=("Designing for two source markets", "Indian and Gulf travellers differ in budgets, travel dates and expectations. Indian families often travel in school holidays and value cuisine support, while Gulf clients may seek private, higher-end experiences, so safari products need tailored messaging."),
+    steps=[("Position the product", "Define the lodge or DMC’s unique selling points, seasonality and ideal guest profile, then create agent-friendly fact sheets."),
+           ("Educate the designers", "Host webinars and in-person briefings with luxury and family travel agents, supported by visuals and sample itineraries."),
+           ("Nurture and convert", "Offer FAM invitations to the most engaged agents, monitor enquiries and follow up with tailored offers.")],
+    matrix=[("Ideal principal", "Safari DMCs, lodges and camps in Kenya, Tanzania, South Africa, Botswana and neighbours."),
+            ("Buyer segments", "Luxury designers, honeymoon and family specialists, and incentive planners."),
+            ("Typical activity", "Agent briefings, FAM trips, trade events and quotation support."),
+            ("Engagement model", "Retainer with optional performance incentives and event budgets.")],
+    checks=["Lodge fact sheets", "Seasonality and migration notes", "Child and age policies", "Vegetarian meal support", "Net rates and commission terms"],
+    faq=[("How do African safari DMCs reach Indian and UAE buyers?", "Through representation that introduces them to luxury designers and family-travel agents, runs briefings and supports quotations. Koonafa Global offers this coverage in India and the UAE with an emphasis on product education."),
+         ("Which buyers book safaris most often?", "Luxury travel designers, honeymoon specialists, family-travel agents and corporate incentive planners. Each group has different needs, so safari suppliers benefit from segment-specific materials."),
+         ("Do safari suppliers need to offer vegetarian options?", "Many Indian travellers do, so clear information on vegetarian, Jain and other dietary options helps agents sell with confidence. Suppliers should state what can be arranged at each lodge."),
+         ("What makes a safari quotation easy for agents to use?", "Clear net rates, validity dates, inclusions, child policies and transfer details in one document. Representation helps standardise these so agents can respond to clients quickly.")],
+)
+
+C[14] = dict(
+    lead=[
+        "A roadshow puts a supplier in front of many buyers in a short time, but only when the guest list is right. The value of a B2B roadshow in India comes from pre-qualifying attendees, scheduling meaningful conversations and following up afterwards.",
+        "Koonafa Global organises multi-city B2B roadshows for DMCs, hotels, airlines and tourism boards, covering venue selection, invitation, registration, programme design and post-event follow-up. We focus on the quality of buyers in the room rather than headcount.",
+    ],
+    pull="A good roadshow is judged by the meetings it creates after the event, not the number of chairs filled.",
+    why=("Choosing the cities", "Delhi NCR, Mumbai, Ahmedabad, Bengaluru and Kolkata each have distinct buyer profiles. Selecting cities based on the supplier’s product and target segments prevents wasted spend and ensures the programme meets the right audiences."),
+    steps=[("Plan the programme", "Define target buyers, cities, formats (table-top meetings, presentations or networking dinners) and desired outcomes before booking venues."),
+           ("Invite and qualify", "Build the invitation list from active agents and operators, confirm attendance and brief the supplier on who will be present."),
+           ("Follow up consistently", "Send quotations, collateral and thank-you notes within days, then track meetings and enquiries in a post-event report.")],
+    matrix=[("Ideal principal", "DMCs, hotels, airlines and tourism boards seeking multi-city trade visibility."),
+            ("Formats", "Table-top meetings, workshops, product launches and private dinners."),
+            ("Typical activity", "Venue, invitations, registrations, programme management and reports."),
+            ("Engagement model", "Project fee covering planning and delivery, with pass-through event costs.")],
+    checks=["Priority cities and dates", "Target buyer profile", "Speaker and presenter availability", "Collateral and giveaways", "Follow-up resources"],
+    faq=[("What is a B2B travel trade roadshow?", "It is a series of events in several cities where a supplier meets travel agents, operators and planners to build relationships and generate business. Formats vary from short presentations to scheduled one-to-one meetings."),
+         ("How many cities should a roadshow cover?", "That depends on budget and goals. Many suppliers begin with three to four cities, such as Delhi NCR, Mumbai and Ahmedabad, then extend to Bengaluru and Kolkata if results justify it."),
+         ("How do you make sure the right buyers attend?", "By building the guest list from known active accounts, confirming attendance in advance and personally inviting priority buyers. Quality of invitation matters more than the size of the mailing list."),
+         ("What happens after the roadshow?", "Follow-up is essential. Koonafa Global sends quotations, collateral and thank-you messages quickly, tracks the conversations that begin and reports meetings and enquiries so the supplier can judge return on investment.")],
+)
+
+C[15] = dict(
+    lead=[
+        "A familiarisation trip lets agents and buyers experience a destination first-hand, and when planned well it is among the most effective sales tools in travel. When planned poorly it is an expensive holiday for people who never sell the destination.",
+        "Koonafa Global manages FAM trips for DMCs, hotels and tourism boards, from selecting participants to designing itineraries and following up after return. We apply selection criteria and post-trip accountability so every seat has a commercial purpose.",
+    ],
+    pull="Every FAM seat should have a reason, a target and a follow-up.",
+    why=("Selecting the right guests", "A FAM works when participants actively sell travel. Selection looks at buyer activity, destination fit and willingness to share feedback and quotations after the trip, so invitations go to those most likely to generate business."),
+    steps=[("Define objectives and guests", "Set goals such as promoting a new product, building a series or training agents, then choose participants who can influence that outcome."),
+           ("Design a selling itinerary", "Balance hotel inspections, experiences and meetings with local suppliers, leaving time for networking and content creation."),
+           ("Follow up for bookings", "Send participants quotation tools and offers, call within days of return and track quotations and bookings that follow.")],
+    matrix=[("Ideal principal", "DMCs, hotels, airlines, attractions and tourism boards hosting trade guests."),
+            ("Participants", "Agents, operators, MICE planners and, where relevant, media and creators."),
+            ("Typical activity", "Guest selection, itinerary design, logistics coordination and follow-up."),
+            ("Engagement model", "Project fee with pass-through costs; optional sponsorship partners.")],
+    checks=["Trip objective", "Participant criteria", "Sponsor or partner contributions", "Content and feedback expectations", "Post-trip offer"],
+    faq=[("What is a FAM trip?", "A familiarisation trip is a hosted visit for travel professionals to experience a destination, hotel or product so they can sell it with confidence. Success depends on selecting the right participants and following up afterwards."),
+         ("How do you select participants for a FAM?", "By reviewing agent activity, relevance to the destination, ability to influence group sales and willingness to commit to post-trip actions. Koonafa Global helps screen and invite participants accordingly."),
+         ("Can FAM trips include media or influencers?", "They can, but trade and media objectives differ. Where both are needed, itineraries and expectations should be designed separately so each group receives appropriate content and access."),
+         ("How do you measure a FAM trip’s return?", "By tracking quotations, bookings and trainings that result from participants after return, alongside feedback and content. Measurement depends on participants sharing information, so expectations are set before the trip.")],
+)
+
+C[16] = dict(
+    lead=[
+        "A general sales agent represents an airline in a market where it has no, or limited, direct presence. In India the role covers trade relations with agencies, support for ticketing and BSP processes, corporate sales and local marketing that keeps the carrier visible between campaigns.",
+        "Koonafa Global provides airline GSA representation across India, supporting passenger sales and trade marketing with a team experienced in agent relationships and airline-agent workflows. We scope the mandate to the carrier’s routes, fares and commercial priorities.",
+    ],
+    pull="A GSA makes a foreign airline a familiar name for the agents who actually sell the tickets.",
+    why=("What an airline needs in India", "Carriers need agent awareness, clear fare and policy guidance, responsive support on ticketing queries and local intelligence on competitors and seasonality. GSA representation provides these functions without a full local airline office."),
+    steps=[("Establish the mandate", "Agree routes, fare products, responsibilities for ticketing support and the distinction between GSA and airline decisions."),
+           ("Activate the agent network", "Visit and train priority agencies, support corporate accounts, run agent incentives where approved and keep schedules and fares clearly communicated."),
+           ("Report and adjust", "Provide sales and market reports, flag issues early and recommend adjustments in campaigns and agent focus.")],
+    matrix=[("Ideal principal", "International airlines seeking sales presence in India."),
+            ("Buyer segments", "Travel agencies, consolidators, corporate accounts and tour operators."),
+            ("Typical activity", "Agent visits, trainings, corporate pitches, trade marketing and reporting."),
+            ("Engagement model", "Defined GSA agreement with fee or commission structure; financial obligations agreed in advance.")],
+    checks=["Route and schedule summary", "Fare and commission policies", "Ticketing and BSP arrangements", "Escalation contacts", "Marketing support budget"],
+    faq=[("What does an airline GSA do in India?", "A GSA promotes and sells an airline’s services in a defined market, building relationships with travel agents and corporate accounts, supporting ticketing and distribution and providing local market intelligence. Exact duties depend on the agreement between airline and GSA."),
+         ("Is a GSA the same as the airline’s own office?", "No. A GSA is an external partner appointed for a territory, whereas a local airline office is staffed and managed by the carrier. GSAs offer flexibility and lower fixed costs, especially for smaller operations."),
+         ("What financial arrangements are involved in a GSA contract?", "These typically include commission, fees, financial guarantees and settlement processes. Terms vary by airline, and Koonafa Global’s guide to GSA contracts outlines the common elements to consider."),
+         ("Can a GSA cover cargo as well?", "Some mandates include cargo; others separate it. Koonafa Global handles cargo representation as a dedicated service, so principals can choose a combined or separate approach.")],
+)
+
+C[17] = dict(
+    lead=[
+        "The UAE is a major aviation hub and a competitive market, with many airlines competing for corporate accounts, expatriate travel and transit passengers. A GSA in Dubai gives an airline a trade-facing team in a market where relationships and responsiveness matter.",
+        "Koonafa Global provides airline GSA representation in the UAE and across the GCC, with commercial support from Dubai and contacts in Riyadh. We help carriers raise awareness among agents and corporate buyers and maintain communication with the trade throughout the year.",
+    ],
+    pull="In a crowded hub, a visible local team keeps a carrier on the agent’s shortlist.",
+    why=("A market of repeat travellers", "UAE-based travellers fly frequently for work, family and holidays. Corporate accounts and expatriate communities provide steady demand, but competition is intense, so airlines need active trade engagement and clear communication of products and promotions."),
+    steps=[("Define the commercial scope", "Agree routes, target segments, corporate priorities and responsibilities with the airline’s regional management."),
+           ("Engage agents and corporates", "Meet agents and travel managers, run agent trainings, support RFPs and share promotions through direct calls and trade communications."),
+           ("Monitor and report", "Report on accounts visited, competitor activity and sales feedback, adjusting plans seasonally.")],
+    matrix=[("Ideal principal", "International airlines and regional carriers serving or entering the UAE."),
+            ("Buyer segments", "Travel agencies, corporate travel managers, TMCs and community groups."),
+            ("Typical activity", "Agent visits, corporate pitches, trade events and promotions."),
+            ("Engagement model", "GSA agreement with scope, fee or commission and reporting requirements.")],
+    checks=["Schedules and capacity", "Corporate fare programmes", "Promotion calendar", "Ticketing support arrangements", "Airline decision-makers"],
+    faq=[("What is an airline GSA in the UAE?", "An appointed representative who promotes an airline’s services to UAE travel agents and corporate buyers, supports ticketing and trade relationships and provides local market insight. The scope depends on the airline’s requirements."),
+         ("Do UAE airlines still need GSAs?", "Foreign carriers and smaller airlines often use GSAs to maintain presence without full offices. A GSA provides local relationships and responsiveness at a lower fixed cost."),
+         ("Can a GSA support corporate accounts?", "Yes, within the agreed mandate. GSAs can introduce the airline to travel managers and TMCs, support RFP responses and coordinate with the airline for corporate fares."),
+         ("Does the UAE GSA also cover other Gulf countries?", "It can. Coverage across the GCC is scoped according to the airline’s priorities and the availability of local contacts, so each country’s requirements are addressed separately.")],
+)
+
+C[18] = dict(
+    lead=[
+        "Rail is a major component of European and scenic travel, and Indian and UAE agents increasingly sell rail passes and journeys alongside flights and hotels. Rail operators and scenic train brands benefit from representation that explains products and fits them into agent workflows.",
+        "Koonafa Global represents international rail passes, scenic trains and luxury rail journeys to travel agencies in India and the UAE. We support agent education, booking pathways and marketing that positions rail as part of a complete itinerary.",
+    ],
+    pull="Rail products need explaining, and agents sell what they understand.",
+    why=("Product knowledge drives sales", "Rail passes, reservations and scenic journeys involve rules agents may not know. Clear training, quotation tools and examples of itineraries make it easier for agents to include rail confidently and avoid errors."),
+    steps=[("Simplify the product", "Prepare concise guides on passes, reservations, classes and typical routes, with examples of itineraries that include rail."),
+           ("Educate the agents", "Run webinars, trainings and one-to-one visits to explain products and booking processes to agents and operators."),
+           ("Support bookings and promotion", "Provide quotation support, share promotions and monitor agent activity to identify who is selling and who needs help.")],
+    matrix=[("Ideal principal", "Rail pass distributors, scenic train operators and luxury rail brands."),
+            ("Buyer segments", "Retail agents, wholesalers, luxury designers and honeymoon specialists."),
+            ("Typical activity", "Trainings, product guides, promotions and booking support."),
+            ("Engagement model", "Retainer or project-based, with commission arrangements defined by the principal.")],
+    checks=["Product and pass guides", "Booking channel details", "Commission structure", "Sample itineraries", "Support contact"],
+    faq=[("How are rail products distributed through travel agents?", "Rail operators and distributors provide agents with booking access, rates and commission, supported by training and materials. Representation helps agents understand and sell these products accurately."),
+         ("Which travellers buy international rail journeys?", "Leisure and honeymoon travellers, families and luxury clients, especially those planning multi-city Europe itineraries. Scenic and luxury trains attract higher-spending niche audiences."),
+         ("Is rail best sold alone or with flights and hotels?", "Often with them. Agents who bundle rail with flights, hotels and experiences create more complete itineraries, which representation encourages through sample programmes."),
+         ("Can Koonafa Global handle bookings directly?", "Booking arrangements depend on the principal. Koonafa Global typically supports sales and marketing, while bookings follow the principal’s own systems or appointed distributors.")],
+)
+
+C[19] = dict(
+    lead=[
+        "Cruise holidays have grown in popularity among Indian and Gulf travellers, and the product is complex: ships, itineraries, cabin categories and shore excursions require explanation. Agents who understand cruises sell them more confidently and at higher value.",
+        "Koonafa Global represents cruise lines and cruise-related suppliers to agents, charter groups and MICE planners in India and the UAE, combining trade education, promotions and support for group enquiries.",
+    ],
+    pull="A cruise is a package of decisions, and agents need help making them easily.",
+    why=("Groups, families and charters", "Cruises suit extended families, incentive groups and charters, and each requires different information. Representation helps principals present cabin options, group policies and onboard services clearly to the right buyers."),
+    steps=[("Educate the trade", "Provide training on ships, itineraries and cabin choices, along with practical guidance on documents, embarkation and shore options."),
+           ("Support group and charter sales", "Assist agents with group quotations, charter enquiries and special requirements such as dietary needs and celebrations."),
+           ("Promote and track", "Share departure promotions, monitor agent engagement and report enquiries and bookings where data is available.")],
+    matrix=[("Ideal principal", "Ocean, river and expedition cruise lines and related suppliers."),
+            ("Buyer segments", "Cruise specialists, retail agents, family and group planners, incentive and MICE organisers."),
+            ("Typical activity", "Trainings, trade events, promotions and group sales support."),
+            ("Engagement model", "GSA-style or project-based agreement with commission and reporting defined by the principal.")],
+    checks=["Ship and itinerary guides", "Cabin and group policies", "Embarkation ports and flights", "Dietary and cultural services", "Commission and incentives"],
+    faq=[("What does cruise line GSA representation involve?", "A GSA promotes the cruise line to travel agents and group buyers in a territory, providing training, marketing, sales support and market feedback. Details vary by agreement."),
+         ("Who books cruises in India and the UAE?", "Families, couples, multigenerational groups and corporate incentive planners. Specialist agents and larger retail agencies drive much of the volume, so education focuses on them."),
+         ("Are cruise charters a good fit for MICE?", "They can be, particularly for large incentive groups that want a self-contained experience. Charters require long lead times, so planning and early conversations are important."),
+         ("How do you handle dietary needs for Indian guests?", "By clarifying onboard options in advance and sharing them with agents. Cruise lines should state what can be arranged so agents can set accurate expectations with clients.")],
+)
+
+C[20] = dict(
+    lead=[
+        "Ground transport is a small line on an itinerary and a large part of the guest’s experience. International car rental, chauffeur and transfer providers need agents to include them in packages, which means making them easy to find, price and book.",
+        "Koonafa Global represents car rental brands, chauffeur services and airport transfer networks to travel agents, DMCs and corporate travel desks in India and the UAE, focusing on product clarity and booking convenience.",
+    ],
+    pull="Transport that is easy to quote is transport that gets booked.",
+    why=("Why transport is under-sold", "Agents often treat transfers and rentals as afterthoughts because rates and rules are unclear. Representation addresses this with simple price guides, coverage maps and reliable contacts so transport becomes part of the standard quotation."),
+    steps=[("Clarify the product", "Document vehicle types, coverage, pricing, deposits, insurance and driver standards in an agent-friendly format."),
+           ("Integrate into agent workflows", "Show agents and DMCs how to quote and book, and where possible connect through portals or APIs."),
+           ("Promote and support", "Run seasonal offers, support corporate and VIP accounts and collect feedback from agents about service quality.")],
+    matrix=[("Ideal principal", "Car rental companies, chauffeur services and airport transfer networks."),
+            ("Buyer segments", "Agents, DMCs, wedding planners, corporate travel desks and luxury designers."),
+            ("Typical activity", "Product guides, trainings, offers and corporate pitches."),
+            ("Engagement model", "Retainer or commission arrangement agreed with the principal.")],
+    checks=["Rate cards", "Coverage map", "Insurance and deposit terms", "Booking method", "Service standards"],
+    faq=[("How can car rental and transfer companies reach travel agents?", "By appointing a representative who explains the product, supplies quotation tools and builds relationships with agents and DMCs. Clear rates and reliable service are crucial for repeat use."),
+         ("What do agents look for in a chauffeur or transfer provider?", "Dependability, transparent pricing, clear vehicle categories, English-speaking drivers and prompt support. Representation helps communicate these strengths consistently."),
+         ("Can transport suppliers sell to corporate accounts?", "Yes. Corporate travel desks and TMCs often need chauffeur and airport services, and representation can introduce suppliers and support proposals."),
+         ("Is online booking necessary?", "It helps but is not mandatory. Many agents book by email or WhatsApp, so providers can start with simple workflows and add portals or APIs when volumes justify it.")],
+)

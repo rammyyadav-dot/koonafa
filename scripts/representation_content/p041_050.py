@@ -1,0 +1,211 @@
+C = {}
+
+C[41] = dict(
+    lead=[
+        "Adventure travel runs on credibility: guides, safety standards, equipment and honest descriptions of difficulty. Himalayan treks, desert safaris and soft-adventure itineraries are all sold by agents who need to trust the operator behind them.",
+        "Koonafa Global represents adventure and active tourism operators in India and the UAE to global operators and outbound agents, helping suppliers present safety practices, grading and logistics clearly. We favour well-documented operators over the loudest marketing.",
+    ],
+    pull="In adventure travel, safety documentation is a sales tool.",
+    why=("Safety and grading sell the trip", "Agents want to know how difficult a trek is, who leads it, what the emergency plan is and what insurance applies. Operators that answer these questions in writing win repeat business and avoid costly misunderstandings."),
+    steps=[("Document the product", "Describe itineraries, grading, altitude profiles, guide qualifications, equipment and emergency procedures clearly."),
+           ("Introduce to buyers", "Present the operator to adventure specialists, family and corporate activity planners and global operators, with FAMs where practical."),
+           ("Maintain standards", "Gather feedback after departures, update information and share changes in conditions with partners.")],
+    matrix=[("Ideal principal", "Trekking, desert, water and soft-adventure operators in India and the UAE."),
+            ("Buyer segments", "Adventure specialists, tour operators, corporate team planners and schools."),
+            ("Typical activity", "Product documentation, introductions, FAMs and trade promotions."),
+            ("Engagement model", "Retainer or project basis with seasonal activity.")],
+    checks=["Itinerary grading", "Guide qualifications", "Safety and emergency plan", "Insurance requirements", "Seasonal operating windows"],
+    faq=[("How do adventure operators reach international buyers?", "By presenting well-documented products to specialist agents and operators, supported by FAMs and trade events. Representation provides introductions and follow-up in the target markets."),
+         ("What information do agents need about adventure products?", "Grading, duration, altitude, guide credentials, equipment, safety plans, insurance and cancellation terms. Complete information reduces risk and builds confidence."),
+         ("Are desert and Himalayan products sold the same way?", "The principles are similar, but conditions and seasons differ. Himalayan products depend on weather and acclimatisation, while desert experiences depend on heat and permits."),
+         ("Can corporate groups book adventure activities?", "Yes. Corporate team events often include soft adventure, provided operators can manage group sizes and safety requirements.")],
+)
+
+C[42] = dict(
+    lead=[
+        "India’s national park lodges and eco-resorts attract travellers who value wildlife, quiet and conservation. These guests often book through specialist advisors who understand tiger reserves, seasons and responsible practices.",
+        "Koonafa Global represents wildlife lodges and eco-tourism properties to international conservation-minded travellers via advisors, DMCs and operators. We help lodges communicate their conservation work factually and avoid overstating sustainability claims.",
+    ],
+    pull="Eco-credentials must be evidenced, not asserted.",
+    why=("Credibility with conservation travellers", "Experienced wildlife travellers ask about park rules, guiding standards, community benefit and environmental practice. Lodges that document what they do, and do not claim more than they deliver, earn long-term advocates."),
+    steps=[("Document the conservation story", "Describe community partnerships, energy and water practices, guide training and park permissions accurately."),
+           ("Brief wildlife advisors", "Introduce the lodge to wildlife and luxury advisors, with seasonal guidance and sample itineraries."),
+           ("Support bookings", "Provide clear availability, permit lead times and policies, and share updates from the lodge.")],
+    matrix=[("Ideal principal", "Jungle lodges, tented camps and eco-resorts near national parks."),
+            ("Buyer segments", "Wildlife advisors, luxury designers, photography tour operators and DMCs."),
+            ("Typical activity", "Product documentation, introductions, FAMs and trade updates."),
+            ("Engagement model", "Retainer with seasonal focus.")],
+    checks=["Park and permit information", "Conservation practices", "Guide credentials", "Seasonal wildlife notes", "Net rates and policies"],
+    faq=[("How do wildlife lodges reach international guests?", "Through advisors, DMCs and specialist operators who plan wildlife trips. Representation introduces the lodge, supports communication and keeps the trade informed about seasons and availability."),
+         ("What do conservation-minded travellers expect?", "Responsible practices, knowledgeable guides, respect for park rules and visible community benefit. They also expect honesty about wildlife sightings, which cannot be guaranteed."),
+         ("Can lodges promote tiger sightings?", "Lodges should avoid guarantees, since wildlife sightings are never certain. Messaging should focus on the experience, guiding quality and conservation context."),
+         ("Do permits affect booking?", "Yes. Park entry permits often have limited availability and booking windows, so advisors need clear guidance on timing and process.")],
+)
+
+C[43] = dict(
+    lead=[
+        "Sports travel has become a major driver of premium hospitality. Cricket, golf, marathons and large international events attract corporate hosts and fans who want guaranteed access, comfortable stays and well-run logistics.",
+        "Koonafa Global represents sports tourism and VIP event travel suppliers in India and the UAE, helping DMCs and hospitality providers present official or authorised packages to corporate and leisure buyers. We emphasise authorised inventory and clear terms.",
+    ],
+    pull="Event hospitality is built on authorised access and logistics that never fail on match day.",
+    why=("Authorised inventory matters", "Event tickets and hospitality should come from authorised sellers. Buyers need assurance that packages are legitimate, with clear terms around cancellation, transfer and what is actually included."),
+    steps=[("Confirm what can be sold", "Verify authorisations, inventory and terms for each event, and prepare clear packages and pricing."),
+           ("Reach corporate and leisure buyers", "Present packages to corporate hosts, travel agents and event planners, with timelines for booking."),
+           ("Deliver the experience", "Coordinate travel, accommodation, transfers and hospitality on the day, with a contingency plan.")],
+    matrix=[("Ideal principal", "DMCs and hospitality providers offering authorised sports and event travel."),
+            ("Buyer segments", "Corporate hosts, travel agents, sports clubs and event planners."),
+            ("Typical activity", "Package design, trade introductions, sales support and delivery coordination."),
+            ("Engagement model", "Project-based or retainer, depending on event calendar.")],
+    checks=["Proof of authorisation", "Package inclusions", "Cancellation and transfer rules", "Accommodation and transfers", "Corporate hosting options"],
+    faq=[("What is sports tourism?", "Travel undertaken to attend or take part in sporting events, such as cricket matches, golf tournaments and marathons. It often includes accommodation, tickets and hospitality packages."),
+         ("How can corporates use sports travel?", "As client entertainment, employee rewards or incentives. Corporate hosts value reliable access, hospitality and professional logistics."),
+         ("Are tickets always available?", "Not always. Inventory is limited and often controlled by official partners, so early booking and authorised suppliers are important."),
+         ("Do you sell tickets directly?", "Koonafa Global focuses on representation and trade support. Tickets and hospitality are sold by authorised suppliers, and any arrangement should be confirmed in writing.")],
+)
+
+C[44] = dict(
+    lead=[
+        "Restaurants and nightlife venues attract tourists when the right people recommend them. Tour operators, concierges and corporate planners influence where groups eat, and those who are known to them benefit from steady group bookings.",
+        "Koonafa Global provides marketing and representation for restaurants and F&B venues in Dubai and India, connecting them with tour operators, DMCs, hotel concierges and event planners. We focus on group dining, private events and visible, verifiable PR.",
+    ],
+    pull="Group dining follows recommendations, and recommendations follow relationships.",
+    why=("Tourists eat where trade partners send them", "Many visitors choose restaurants based on their guide, hotel concierge or planner. Venues that make themselves easy to book for groups, with clear menus and policies, become default choices."),
+    steps=[("Prepare the trade offer", "Create group menus, private dining options, pricing and booking rules in a concise partner pack."),
+           ("Engage the recommenders", "Introduce the venue to DMCs, concierges, wedding and corporate planners, with tasting invitations."),
+           ("Promote and report", "Run PR and social campaigns, share seasonal menus and report group enquiries and bookings.")],
+    matrix=[("Ideal principal", "Restaurants, lounges and F&B venues with tourist or group appeal."),
+            ("Buyer segments", "DMCs, tour operators, hotel concierges and event planners."),
+            ("Typical activity", "Partner packs, tastings, PR and campaigns."),
+            ("Engagement model", "Retainer or project-based arrangement.")],
+    checks=["Group menus", "Private dining capacities", "Booking and deposit rules", "Dietary options", "Photography and PR assets"],
+    faq=[("How do restaurants attract tour groups?", "By offering group menus, clear policies and easy booking, and by building relationships with DMCs and concierges who recommend venues. Representation helps establish these connections."),
+         ("Can representation include PR?", "Yes. Koonafa Global can support press outreach and creator invitations as part of a marketing plan, always with the venue’s approval."),
+         ("Does the service cover India and Dubai?", "Yes. Both markets have strong dining and nightlife sectors, and representation can promote venues to trade and travellers in either."),
+         ("Do alcohol rules affect marketing?", "Yes. Marketing must comply with local regulations on alcohol and advertising, which differ between markets. Venues should confirm requirements before campaigns.")],
+)
+
+C[45] = dict(
+    lead=[
+        "Attractions earn when trade partners include them in packages. A theme park, tower, observatory or museum that is easy to contract and ticket becomes part of standard itineraries for DMCs, agents and OTAs.",
+        "Koonafa Global represents attractions to B2B buyers in India and the UAE, supporting wholesale ticket contracting, distribution and agent education. We help attractions present clear rates, validity and access conditions, and integrate with the buyer’s booking process.",
+    ],
+    pull="Attractions fill when they are easy to quote, easy to book and easy to redeem.",
+    why=("Distribution decides visibility", "Agents add attractions to quotations if rates are clear and tickets can be booked and delivered without friction. Attractions with wholesale rates and simple redemption are included more often than those requiring manual processes."),
+    steps=[("Structure the trade offer", "Define wholesale rates, validity rules, group and combo options and redemption procedures."),
+           ("Set up distribution", "Contract with DMCs, OTAs and agents, with API or portal access where available."),
+           ("Promote and support", "Train sellers, share seasonal offers and resolve ticketing issues quickly.")],
+    matrix=[("Ideal principal", "Theme parks, towers, museums, observatories and sightseeing pass providers."),
+            ("Buyer segments", "DMCs, OTAs, agents and corporate planners."),
+            ("Typical activity", "Contracting, distribution support, trainings and promotions."),
+            ("Engagement model", "Retainer or commission-based, defined with the attraction.")],
+    checks=["Wholesale rate card", "Ticket validity rules", "Redemption process", "Group and combo options", "API or portal details"],
+    faq=[("How do attractions sell through travel trade?", "By offering wholesale rates and easy booking to DMCs, OTAs and agents, who then include tickets in packages. Clear terms and reliable fulfilment are key."),
+         ("What is wholesale ticket contracting?", "An arrangement where a trade partner purchases tickets at agreed net rates, often with defined validity and cancellation rules, to resell in packages or to clients."),
+         ("Do attractions need an API?", "It helps larger partners, but smaller buyers can work with portals or manual processes. Attractions can start simply and add technology as volumes grow."),
+         ("Does representation cover both India and the UAE?", "Yes. Attractions in either country can be introduced to trade in both, and Dubai attractions in particular are of strong interest to Indian buyers.")],
+)
+
+C[46] = dict(
+    lead=[
+        "Event venues, from convention halls and palace courtyards to private beach clubs, are chosen by planners who need to picture the space and trust the team. Venues without an active relationship with planners often receive only chance enquiries.",
+        "Koonafa Global represents venues to MICE, wedding and corporate event planners in India and the UAE, preparing venue packs, hosting inspections and managing proposals so venues are considered for international events.",
+    ],
+    pull="A venue becomes a first choice when planners know exactly what it can do.",
+    why=("Planners need specifics", "Capacity, layout flexibility, technical capability, catering rules, licences and accommodation links are the details planners ask for. Venues that publish them clearly shorten the decision cycle."),
+    steps=[("Prepare the venue pack", "Document spaces, capacities, layouts, services, restrictions and sample packages with high-quality visuals."),
+           ("Meet and host planners", "Introduce the venue through briefings and inspections, and invite planners to relevant events."),
+           ("Manage proposals", "Respond quickly with tailored proposals, hold dates and support negotiation to contract.")],
+    matrix=[("Ideal principal", "Convention halls, heritage palaces, banquet venues and private clubs."),
+            ("Buyer segments", "MICE planners, wedding planners, corporate event teams and agencies."),
+            ("Typical activity", "Venue packs, planner introductions, inspections and proposals."),
+            ("Engagement model", "Retainer with optional performance component for confirmed events.")],
+    checks=["Space and capacity table", "Layout plans", "Technical specifications", "Catering and licensing rules", "Nearby accommodation"],
+    faq=[("How do event venues attract international planners?", "By presenting clear venue information, building relationships with planners and responding quickly to enquiries. Representation provides introductions, inspections and proposal support."),
+         ("What should a venue pack include?", "Capacities, floor plans, technical specifications, catering options, restrictions, accommodation and sample packages, with strong imagery."),
+         ("Can heritage venues host MICE groups?", "Yes, many do. They should clarify constraints such as access, noise and staffing so planners can judge suitability."),
+         ("Do venues need on-site accommodation?", "Not necessarily, but planners need clarity about nearby hotels and transport. Venues can partner with hotels to present combined offers.")],
+)
+
+C[47] = dict(
+    lead=[
+        "Hotel contracting is the process of negotiating, loading and maintaining rates and availability. For bedbanks, OTAs and DMCs, it demands specialist knowledge and constant attention, and many prefer to outsource part of it.",
+        "Koonafa Global provides hotel contracting and rate-loading teams, experienced in Dubai and India, to support bedbanks and OTAs that need to expand inventory without recruiting and training new staff. We work to the client’s systems and standards.",
+    ],
+    pull="Good contracting is invisible when it works: rates are loaded, accurate and current.",
+    why=("Accuracy is the product", "Wrong rates or stale availability lead to disputes, lost sales and refunds. Contracting teams therefore follow structured checks, documenting each contract, load and update so errors are caught early."),
+    steps=[("Define the scope", "Agree destinations, hotel segments, systems, rate formats, service levels and reporting before work begins."),
+           ("Contract and load", "Negotiate with hotels as needed, load rates and inventory into the client’s system and verify against contract terms."),
+           ("Maintain and audit", "Update rates and availability, handle queries and run regular audits to keep inventory accurate.")],
+    matrix=[("Ideal client", "Bedbanks, OTAs, DMCs and wholesalers needing contracting support."),
+            ("Services", "Hotel contracting, rate loading, inventory updates and audits."),
+            ("Systems", "Works within the client’s extranet or system, with agreed access controls."),
+            ("Engagement model", "Monthly team fee or per-volume pricing, agreed in advance.")],
+    checks=["Target destinations", "System access arrangements", "Rate format and rules", "Service level targets", "Escalation contacts"],
+    faq=[("What is hotel contracting outsourcing?", "It is the delegation of hotel negotiation, rate loading and inventory maintenance to an external team that works within the client’s systems and rules, reducing internal workload."),
+         ("Which systems can your team work with?", "Teams can adapt to client-defined systems and formats, subject to access and training. Details are confirmed at the start of the engagement."),
+         ("How is accuracy controlled?", "Through documented procedures, double checks, periodic audits and clear escalation routes. Clients receive reports on loads and issues."),
+         ("Does outsourcing include negotiation?", "It can. Scope may cover negotiation with hotels or only loading and maintenance, depending on the client’s needs and authority.")],
+)
+
+C[48] = dict(
+    lead=[
+        "Travel agencies and DMCs spend large amounts of time on reservations, quotations, ticketing and itinerary preparation. Outsourcing part of this workload frees senior staff for sales and service, and extends coverage beyond office hours.",
+        "Koonafa Global provides dedicated back-office teams for travel agencies and DMCs, handling reservations, quotations, ticketing support and itinerary preparation to the client’s procedures. We aim to reduce operational overhead while protecting service quality.",
+    ],
+    pull="Back-office support is about consistency: the same standards, every day.",
+    why=("Process before people", "Outsourcing succeeds when procedures are documented and quality is monitored. Clients should define templates, approval steps and escalation routes so the team can work reliably without constant supervision."),
+    steps=[("Document the process", "Record workflows, templates, supplier lists and approval rules, and train the team accordingly."),
+           ("Run daily operations", "Handle reservations, quotations and itineraries within agreed turnaround times, with queries escalated promptly."),
+           ("Monitor and improve", "Review quality, turnaround and errors regularly, and update procedures as needs change.")],
+    matrix=[("Ideal client", "Travel agencies, tour operators and DMCs seeking operational support."),
+            ("Services", "Reservations, quotations, ticketing support and itinerary preparation."),
+            ("Coverage", "Agreed hours, including extended or overnight cover where required."),
+            ("Engagement model", "Dedicated team fee or volume-based pricing.")],
+    checks=["Process documentation", "Templates and branding", "Supplier and system access", "Turnaround targets", "Escalation contacts"],
+    faq=[("What is travel back-office outsourcing?", "It is the delegation of administrative and operational tasks such as reservations, quotations and itinerary preparation to an external team that works to the client’s procedures."),
+         ("Can outsourcing cover overnight hours?", "Often yes. Teams can be arranged to cover extended hours, which suits agencies serving multiple time zones."),
+         ("How is data security handled?", "Through access controls, confidentiality agreements and clear rules about system use. Clients should specify requirements, and Koonafa Global follows them."),
+         ("How much can outsourcing save?", "Savings depend on the volume and nature of work. Clients should compare the cost of an external team with internal costs and the value of freed staff time.")],
+)
+
+C[49] = dict(
+    lead=[
+        "Bedbanks and wholesale hotel platforms give travel agents access to contracted net rates through portals or APIs. For agents in India and the UAE, they are a quick route to inventory across many destinations.",
+        "Koonafa Global connects hotels, agents and platforms in the B2B accommodation space, representing wholesale partners and supporting agents who need reliable inventory. We help hotels and suppliers understand how wholesale distribution fits alongside direct and OTA channels.",
+    ],
+    pull="Wholesale distribution works best when rates, availability and rules are consistent across channels.",
+    why=("Balancing channels", "Hotels must manage wholesale, OTA and direct channels without breaking parity or undercutting themselves. Clear contracts, defined rate types and monitoring protect both revenue and relationships."),
+    steps=[("Define distribution policy", "Decide which rates and inventory go to wholesale partners, under what conditions and with what restrictions."),
+           ("Contract and connect", "Sign agreements, set up API or portal access and test rates, availability and booking flows."),
+           ("Monitor and optimise", "Track production, parity and conversion, and adjust rates and allocations by season.")],
+    matrix=[("Ideal principal", "Hotels, wholesalers and platforms engaged in B2B accommodation."),
+            ("Buyer segments", "Travel agents, OTAs, DMCs and corporate travel desks."),
+            ("Typical activity", "Introductions, contracting support, integration help and monitoring."),
+            ("Engagement model", "Retainer or commission arrangement defined with each party.")],
+    checks=["Net rate structure", "Parity rules", "API or portal specifications", "Cancellation terms", "Allocation policy"],
+    faq=[("What is a bedbank?", "A bedbank is a wholesaler that contracts hotel rooms in bulk and distributes them to travel agents and other intermediaries via portals or APIs, typically at net rates."),
+         ("How does a bedbank differ from an OTA?", "A bedbank sells mainly to travel trade at net rates, while an OTA sells directly to consumers at retail rates. Their roles and customers differ."),
+         ("Can hotels work with several bedbanks?", "Yes, but policies should avoid conflict and maintain rate parity. Hotels should track production and manage allocations carefully."),
+         ("Do agents need technical skills to use APIs?", "Not usually. Most agents use portals or a booking engine provided by the platform, while technical teams handle API integration.")],
+)
+
+C[50] = dict(
+    lead=[
+        "Suppliers selling to the travel trade need to know who the decision-makers are. A verified directory of tour operators, MICE planners, wholesalers and hoteliers can shorten prospecting, but only if the data is current and lawfully used.",
+        "Koonafa Global offers curated B2B contact intelligence and lead generation for hospitality principals in India and the UAE, drawing on its trade relationships and verified sources. We emphasise accuracy, consent and compliance with data protection rules.",
+    ],
+    pull="A short list of verified decision-makers is worth more than a long list of stale emails.",
+    why=("Data quality and compliance", "Outreach should rely on accurate, lawfully obtained contact details and respect opt-outs. Clean data reduces bounce rates and protects the principal’s reputation, and a targeted list generates better conversations."),
+    steps=[("Define the target", "Specify buyer type, geography, size and products to build a focused target list."),
+           ("Verify and enrich", "Check contact details, roles and activity, and record the source and consent status for each entry."),
+           ("Activate outreach", "Run introductions, emails and calls to the list, tracking responses and updating records.")],
+    matrix=[("Ideal principal", "DMCs, hotels, airlines and suppliers seeking trade contacts."),
+            ("Data covered", "Tour operators, agents, MICE planners, TMCs and hoteliers."),
+            ("Typical activity", "List building, verification, outreach and reporting."),
+            ("Engagement model", "Project fee or retainer, with data protection terms agreed.")],
+    checks=["Target segments and cities", "Data protection requirements", "Outreach channels", "Success metrics", "CRM integration needs"],
+    faq=[("How do you verify travel trade contacts?", "By checking sources, confirming roles and activity through direct contact and removing outdated entries. Each record notes its source and any consent or opt-out status."),
+         ("Can I buy a list of Indian travel agents?", "Koonafa Global provides curated, verified target lists as part of lead-generation services rather than selling raw databases. Use of data must follow applicable privacy laws."),
+         ("How is data protection handled?", "Contact data is processed in line with applicable privacy regulations and the agreed terms. Recipients can opt out, and records are updated accordingly."),
+         ("What results can lead generation deliver?", "Typically meetings, responses and qualified introductions. Bookings depend on pricing and product fit, so campaigns are measured on engagement first.")],
+)

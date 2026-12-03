@@ -1,0 +1,211 @@
+C = {}
+
+C[21] = dict(
+    lead=[
+        "Group travel depends on coaches. For European tours, Gulf excursions and Indian group departures, the coach operator is a key supplier whose reliability determines whether a tour runs smoothly. Operators that agents trust receive repeat contracts.",
+        "Koonafa Global represents coach and bus charter operators to DMCs, tour operators and group planners in India and the UAE, helping fleet owners present capacity, safety standards and pricing clearly, and secure contracts for outbound group departures.",
+    ],
+    pull="For group departures, a trusted coach partner is worth more than a low rate.",
+    why=("What group buyers check first", "Planners look at fleet age, licences, driver experience, vehicle capacity and ability to handle peak-season demand. Operators who document these points and respond quickly are far more likely to be shortlisted for series contracts."),
+    steps=[("Document the fleet", "Prepare fleet specifications, safety and licensing information, driver standards and capacity by season in a concise supplier pack."),
+           ("Contract with group buyers", "Introduce the operator to DMCs and tour operators, agree seasonal rates and responsibilities and set up a clear booking process."),
+           ("Maintain service quality", "Gather feedback after each departure, resolve issues quickly and share performance updates with key accounts.")],
+    matrix=[("Ideal principal", "Coach, minibus and bus charter operators serving group tourism."),
+            ("Buyer segments", "DMCs, tour operators, school and corporate group planners."),
+            ("Typical activity", "Supplier packs, contracting, trainings and corporate pitches."),
+            ("Engagement model", "Retainer or commission-based arrangement agreed with the operator.")],
+    checks=["Fleet list and capacity", "Licences and insurance", "Driver standards", "Seasonal rates", "Emergency support contact"],
+    faq=[("How do coach operators win group business from India and the UAE?", "By presenting reliable fleets, clear rates and responsive contacts to DMCs and tour operators. Representation provides introductions and follow-up so operators are considered for upcoming series and group departures."),
+         ("What information do group planners need from a coach operator?", "Vehicle types and capacities, safety documents, driver experience, rates, cancellation terms and contact for emergencies. A concise supplier pack helps planners evaluate operators quickly."),
+         ("Can representation help with peak-season capacity?", "It can help communicate capacity and book early. Operators should be honest about availability so agents can plan, and representation can advise on how to present peak-season policies."),
+         ("Are long-term contracts common?", "Many DMCs and operators prefer seasonal or annual agreements with reliable partners. Representation can help structure these agreements and keep communication regular.")],
+)
+
+C[22] = dict(
+    lead=[
+        "Indian outbound and inbound travel trades both matter to hotels. Overseas properties need Indian wholesalers, OTAs and wedding planners to fill room nights, and Indian properties need international and domestic corporate and leisure trade to support occupancy.",
+        "Koonafa Global provides hotel sales representation in India for international and domestic properties. We introduce hotels to the buyers who book, support rate and contract negotiations and keep accounts active with consistent follow-up.",
+    ],
+    pull="Room nights follow relationships, and relationships follow regular, useful contact.",
+    why=("Matching hotels to buyers", "A resort suits wedding planners; a city hotel suits corporate accounts and MICE; a boutique property suits luxury designers. Representation starts by identifying which buyer groups will actually book the property and prioritising them."),
+    steps=[("Position the property", "Develop concise sales materials, rate structures and packages by segment, and agree approvals and rate parity rules."),
+           ("Activate the trade", "Call on wholesalers, OTAs, wedding planners and corporate desks, support contracting and host site visits or FAM trips."),
+           ("Review production", "Track room nights, quotes and account activity, report regularly and adjust priorities by season.")],
+    matrix=[("Ideal principal", "International and Indian hotels, resorts and serviced residences."),
+            ("Buyer segments", "Wholesalers, OTAs, wedding planners, corporate desks and MICE planners."),
+            ("Typical activity", "Account mapping, sales calls, contracting support, FAMs and reporting."),
+            ("Engagement model", "Retainer with optional performance incentive linked to production.")],
+    checks=["Room inventory and categories", "Net and contract rates", "Group and wedding policies", "Segment priorities", "Parity and distribution rules"],
+    faq=[("What does hotel sales representation in India include?", "It includes presenting the property to trade and corporate buyers, supporting rate negotiations and contracts, hosting site visits and tracking enquiries and production. The hotel retains control of pricing and operations."),
+         ("Is representation suitable for independent hotels?", "Yes. Independent properties often lack large sales teams and benefit from outsourced representation that provides market coverage and reporting without full-time overheads."),
+         ("How does representation relate to the hotel’s existing sales team?", "It complements it. Roles and accounts are defined so the representative focuses on specific buyers or cities, avoiding duplicated outreach and conflicting rates."),
+         ("How is success measured?", "By meetings, quotations, contracts signed and room nights produced, reported at agreed intervals. Early-stage measurement focuses on activity and pipeline, with production following as relationships mature.")],
+)
+
+C[23] = dict(
+    lead=[
+        "Dubai’s hotel market is dense, international and highly competitive. Independent hotels, new openings and resorts in the Northern Emirates need direct relationships with agents and corporate accounts to stand out from larger chains.",
+        "Koonafa Global provides hotel representation in the UAE for independent hotels and chains, handling GCC trade contracting, corporate account management and trade communications. We operate from Dubai with market knowledge across the emirates.",
+    ],
+    pull="In a crowded market, a hotel with a dedicated trade voice is easier to book.",
+    why=("Corporate and trade, together", "UAE hotels draw from leisure travel, corporate accounts and events. Each uses different booking channels, so representation separates priorities: trade contracting for leisure and groups, and direct negotiations for corporate and event demand."),
+    steps=[("Set the sales strategy", "Define target segments, source markets, rate structures and seasonal priorities with the hotel’s management."),
+           ("Contract and engage", "Sign agreements with agents, TMCs and corporate buyers, arrange site inspections and share regular updates and offers."),
+           ("Measure and adjust", "Review production by account and segment and adjust rates, promotions and priorities.")],
+    matrix=[("Ideal principal", "Independent hotels, boutique properties, resorts and new openings in the UAE."),
+            ("Buyer segments", "Agents, wholesalers, TMCs, corporate buyers and event planners."),
+            ("Typical activity", "Contracting, account management, inspections and trade communications."),
+            ("Engagement model", "Retainer with optional performance-linked component.")],
+    checks=["Room types and rates", "Corporate rate policy", "Event spaces and packages", "Seasonal calendar", "Contact for contracting"],
+    faq=[("What is hotel representation in the UAE?", "It is outsourced sales and marketing support in which a representative promotes a hotel to trade and corporate buyers, negotiates contracts and tracks production. The representative acts under the hotel’s guidance and brand standards."),
+         ("Why would a UAE hotel use a representation company?", "To extend its sales reach without increasing headcount, especially in specific source markets or segments. Representation provides flexibility and consistent coverage."),
+         ("Can representation include corporate accounts?", "Yes. Representatives can approach corporate travel managers, TMCs and event planners, subject to the hotel’s approval of rates and terms."),
+         ("Does representation cover the whole GCC?", "Coverage can extend to GCC buyers, with scope agreed in advance. Many UAE hotels value Gulf demand for short breaks and events, which representation can address.")],
+)
+
+C[24] = dict(
+    lead=[
+        "Luxury and boutique resorts sell on atmosphere, privacy and detail, and those qualities are hard to convey through a rate sheet. The buyers who matter are luxury designers and advisors, who send a small number of high-value guests and need to trust the property.",
+        "Koonafa Global represents private island, heritage, wellness and boutique resorts to luxury trade in India and the UAE. We focus on building a small circle of well-informed advisors rather than broad, shallow distribution.",
+    ],
+    pull="For boutique resorts, ten advisors who know the property outsell a thousand who have only seen the website.",
+    why=("Depth over volume", "Luxury buyers recommend what they have experienced or can describe in detail. Representation therefore emphasises personal briefings, curated FAMs and content that lets advisors explain the property’s character."),
+    steps=[("Define the story", "Clarify the resort’s identity, ideal guest, experiences and seasonal windows, and prepare materials that help advisors tell it."),
+           ("Build advisor relationships", "Meet and brief selected luxury advisors, host small gatherings and curate FAM invitations to those who sell comparable properties."),
+           ("Nurture and track", "Maintain regular contact with updates and exclusive offers, and track enquiries and bookings by advisor.")],
+    matrix=[("Ideal principal", "Private island, heritage, wellness and boutique resorts."),
+            ("Buyer segments", "Luxury designers, honeymoon specialists, wellness advisors and private-travel firms."),
+            ("Typical activity", "Advisor briefings, curated FAMs, content support and offers."),
+            ("Engagement model", "Retainer with curated activity budget.")],
+    checks=["Brand story and images", "Signature experiences", "Seasonal windows", "Net rates and commission", "Preferred advisor profile"],
+    faq=[("How do boutique resorts reach luxury travel advisors?", "Through representation that identifies relevant advisors, arranges personal briefings and FAMs and keeps communication regular. The approach is selective and relationship-led rather than mass distribution."),
+         ("Do luxury resorts need large trade networks?", "Not necessarily. A smaller network of engaged advisors can produce strong results. Representation focuses on quality, selecting advisors whose clients match the resort’s profile."),
+         ("What content do advisors need?", "High-quality imagery, concise fact sheets, descriptions of signature experiences, seasonal information and clear commission terms. Representation helps prepare and keep these materials current."),
+         ("Can representation cover India and the UAE together?", "Yes. Many luxury advisors operate across both markets, so representation can coordinate outreach and events in Delhi, Mumbai and Dubai where appropriate.")],
+)
+
+C[25] = dict(
+    lead=[
+        "Destination weddings are planned by a small number of specialist planners who shape where hundreds of guests travel. A resort that is not on those planners’ shortlists will not be considered, however good its venue.",
+        "Koonafa Global represents wedding-ready hotels and resorts to destination wedding planners in India and the UAE. We present venues in the way planners evaluate them: capacities, spaces, vendor policies, room blocks, logistics and flexibility.",
+    ],
+    pull="Planners book venues they can picture, price and trust, and they need all three.",
+    why=("Planners buy logistics", "A wedding is a logistical project. Planners compare spaces, room availability, vendor policies, catering, licences and the hotel’s ability to coordinate. Representation answers these questions in advance, so the venue progresses to site visits."),
+    steps=[("Prepare the wedding offer", "Document venues, capacities, catering, vendor access, room blocks, timelines and sample packages in a planner-friendly format."),
+           ("Meet and host planners", "Introduce the property to planners through briefings, site visits and FAMs, and respond promptly to enquiries."),
+           ("Support the booking process", "Assist with proposals, tentative holds and room-block arrangements, then maintain the relationship for repeat events.")],
+    matrix=[("Ideal principal", "Resorts, palaces, beach hotels and venues hosting destination weddings."),
+            ("Buyer segments", "Wedding planners, event agencies, luxury travel designers and family offices."),
+            ("Typical activity", "Planner briefings, FAMs, proposals and relationship management."),
+            ("Engagement model", "Retainer with optional performance-linked fee for confirmed events.")],
+    checks=["Venue capacities", "Catering and vendor rules", "Room block policy", "Licences and noise limits", "Sample wedding packages"],
+    faq=[("How do hotels attract destination wedding planners?", "By presenting clear venue information, responding quickly to enquiries and hosting planners for site visits. Representation introduces the property to relevant planners and supports follow-up."),
+         ("What do wedding planners need from a venue?", "Capacities, spaces, catering options, vendor policies, room availability, timelines and pricing structure. Having this information ready speeds up decision-making."),
+         ("Does representation cover both India and the UAE?", "Yes. Many planners work across both markets, and families often consider venues in either, so representation can engage planners in each."),
+         ("Are weddings seasonal?", "Yes. Peak seasons depend on destination, culture and weather, and early planning is important. Representation helps hotels time outreach and offers around planning windows.")],
+)
+
+C[26] = dict(
+    lead=[
+        "MICE buyers in India, from corporate event teams to specialist incentive agencies, decide where thousands of delegates travel each year. Overseas convention centres, hotels and DMCs that are known to these buyers are invited to bid; the rest are not.",
+        "Koonafa Global represents venues, hotels and DMCs to India’s corporate MICE market, handling introductions, RFP support and follow-up. We focus on being present when buyers shortlist, and responsive when they request proposals.",
+    ],
+    pull="MICE is won at the RFP stage, so be known before the RFP arrives.",
+    why=("How Indian MICE buyers decide", "Buyers consider flight access, group visa conditions, venue capacity, budget, entertainment options and the supplier’s responsiveness. Suppliers who present these clearly and quickly are shortlisted more often."),
+    steps=[("Prepare the MICE proposition", "Document venues, capacities, packages, group concessions and sample programmes, tailored to corporate and incentive profiles."),
+           ("Build buyer relationships", "Meet incentive agencies, corporate event teams and TMCs, offer site inspections and invite them to relevant events."),
+           ("Support RFPs end to end", "Respond promptly to RFPs, coordinate with the principal for proposals and follow up until a decision is made.")],
+    matrix=[("Ideal principal", "Convention centres, hotels, DMCs and destinations targeting Indian corporate groups."),
+            ("Buyer segments", "Incentive agencies, corporate event teams, TMCs and association planners."),
+            ("Typical activity", "Introductions, RFP support, site inspection coordination and events."),
+            ("Engagement model", "Retainer with optional performance incentives on confirmed groups.")],
+    checks=["Venue and capacity details", "Group room and F&B rates", "Sample programmes", "Entertainment and gala options", "Visa support for groups"],
+    faq=[("How do overseas venues reach Indian MICE buyers?", "By appointing a representative who introduces them to corporate event teams and incentive agencies, supports RFP responses and arranges inspections. Consistent contact keeps the venue visible in buyers’ planning."),
+         ("What do Indian corporate groups look for in a destination?", "Good air connectivity, suitable venues, value for money, interesting experiences and efficient group handling. Suppliers should address these points when presenting."),
+         ("How long are MICE planning cycles?", "They vary, but many corporate groups plan several months to a year ahead. Early engagement allows suppliers to hold space and shape proposals."),
+         ("Can representation help with association congresses?", "Yes. It can support outreach to associations and event organisers, although larger bids often involve convention bureaus and require a broader stakeholder approach.")],
+)
+
+C[27] = dict(
+    lead=[
+        "Corporate events in the UAE and the wider Gulf range from product launches and dealer meets to incentives and annual offsites. Planners need venues that can deliver quality quickly and without friction.",
+        "Koonafa Global represents venues, hotels, DMCs and event suppliers to UAE and GCC corporate buyers. We supply the introductions, RFP support and relationship management that help suppliers appear in planners’ short lists year-round.",
+    ],
+    pull="GCC corporate events reward venues that are easy to reach and fast to respond.",
+    why=("A year-round event calendar", "Many Gulf companies hold events across the year, with peaks around specific seasons. Representation helps suppliers align promotions with those cycles, so outreach arrives when planning is underway."),
+    steps=[("Define the event offer", "Package spaces, F&B, technical support and accommodation into clear options for conferences, dealer meets and incentives."),
+           ("Engage planners and corporates", "Meet corporate event teams, agencies and TMCs, arrange site visits and keep in touch with seasonal offers."),
+           ("Respond and convert", "Handle RFPs quickly, coordinate proposals and negotiate to confirmation, while keeping the principal informed.")],
+    matrix=[("Ideal principal", "Venues, hotels, DMCs and experiences serving corporate events."),
+            ("Buyer segments", "Corporate event teams, agencies, TMCs and incentive planners."),
+            ("Typical activity", "Introductions, RFP support, inspections and relationship management."),
+            ("Engagement model", "Retainer with optional performance component.")],
+    checks=["Venue specifications", "Group pricing", "Technical and AV capability", "Accommodation allocation", "Proposal turnaround"],
+    faq=[("What is MICE representation in the UAE?", "It is outsourced sales and relationship management for venues and suppliers serving meetings, incentives, conferences and exhibitions. The representative introduces the supplier to planners, supports RFPs and reports pipeline."),
+         ("Who are the main MICE buyers in the UAE?", "Corporate event departments, specialist event agencies, TMCs and incentive companies. They require responsive suppliers with clear pricing and reliable delivery."),
+         ("Does MICE representation include the wider GCC?", "It can. Scope is agreed in advance, and coverage can extend to Saudi Arabia and other Gulf markets where the supplier wants to grow."),
+         ("How can venues stand out among many options?", "By presenting distinctive spaces, flexible packages, strong service references and fast responses. Representation helps tell this story consistently to buyers.")],
+)
+
+C[28] = dict(
+    lead=[
+        "Convention bureaus compete to host congresses, conferences and exhibitions that bring thousands of delegates to a city. Winning a bid depends on local advocacy, credible support and clear information about venues, access and incentives.",
+        "Koonafa Global represents convention bureaus and exhibition destinations in India and the UAE, helping them reach association leaders, exhibition organisers and corporate planners. We support bid preparation, introductions and in-market relationship building.",
+    ],
+    pull="Bids are won by destinations whose advocates are already known to the decision-makers.",
+    why=("Bids start with local champions", "Association congresses are often influenced by local members and chapter leaders. Representation identifies these champions, builds relationships and provides them with the materials they need to recommend a destination."),
+    steps=[("Identify bid opportunities", "Research upcoming congresses and exhibitions with links to India or the UAE and match them to the bureau’s strengths."),
+           ("Engage local advocates", "Introduce the bureau to association leaders, exhibition organisers and corporate planners and support site visit invitations."),
+           ("Support the bid process", "Coordinate bid documents, venue information and follow-up, and keep advocates informed of progress.")],
+    matrix=[("Ideal principal", "Convention bureaus, exhibition centres and destinations pursuing events."),
+            ("Buyer segments", "Associations, exhibition organisers, corporate planners and PCOs."),
+            ("Typical activity", "Opportunity research, introductions, bid support and hosted visits."),
+            ("Engagement model", "Annual retainer with project budgets for events and site visits.")],
+    checks=["Venue and capacity data", "Incentives and support offered", "Past event references", "Visa and access information", "Bid timeline"],
+    faq=[("What does convention bureau representation involve?", "It involves promoting the destination to associations, organisers and corporate planners, supporting bid preparation and building relationships with local advocates. The representative acts as the bureau’s market-facing team."),
+         ("Why do bureaus need representation in India and the UAE?", "Both markets host influential associations and corporate events, and decision-makers often respond to local contacts. Representation provides in-market presence without permanent offices."),
+         ("How long do congress bids take?", "Bid cycles can span months or years, depending on the event. Early engagement and consistent follow-up are essential for success."),
+         ("Can representation include exhibition sales?", "Yes. Some mandates include supporting exhibitor recruitment or hosted-buyer programmes, which Koonafa Global scopes separately.")],
+)
+
+C[29] = dict(
+    lead=[
+        "Exhibition organisers need exhibitors and hosted buyers, and both are scarce. In India and the Middle East, many companies decide to exhibit based on personal contact and a clear case for return on investment.",
+        "Koonafa Global acts as a sales agent for international exhibitions and trade shows, recruiting exhibitors and buyer delegations from India and the Middle East. We present the event honestly, qualify prospects and support the booking process.",
+    ],
+    pull="Exhibitors commit when they understand who will be in the aisles.",
+    why=("Selling space and attendance", "A show succeeds when exhibitors meet qualified buyers. Representation balances the two sides: recruiting exhibitors with a clear buyer proposition, and recruiting buyers with a worthwhile exhibitor list."),
+    steps=[("Map the market", "Identify companies in India and the Middle East whose products suit the show and who have a history of international exhibiting."),
+           ("Sell with substance", "Present the show’s audience, programme and pricing, answer exhibitor questions and arrange calls and meetings."),
+           ("Recruit hosted buyers", "Invite qualified buyers, coordinate travel and meeting schedules with the organiser, and report on commitments.")],
+    matrix=[("Ideal principal", "International exhibition and trade fair organisers."),
+            ("Buyer segments", "Exhibitors, hosted buyers, associations and delegations."),
+            ("Typical activity", "Prospecting, sales calls, delegation recruitment and reporting."),
+            ("Engagement model", "Commission on booth sales, or retainer, agreed with the organiser.")],
+    checks=["Show profile and dates", "Floor plan and pricing", "Buyer programme details", "Exhibitor benefits", "Payment terms"],
+    faq=[("What does an exhibition sales agent do?", "They promote a trade show to potential exhibitors and buyers in a defined market, qualify prospects, answer questions and support bookings. The organiser retains control over contracts and delivery."),
+         ("How are exhibition agents paid?", "Often through commission on booth sales, sometimes combined with a retainer. Terms should be written, including how commission is calculated and when it is paid."),
+         ("Can an agent bring hosted buyers as well as exhibitors?", "Yes, where the organiser offers a hosted buyer programme. Agents help identify and qualify buyers and coordinate their participation."),
+         ("Which industries use exhibition sales agents?", "Travel, hospitality, aviation, food and many other sectors. Koonafa Global concentrates on travel, tourism and hospitality-related shows and events.")],
+)
+
+C[30] = dict(
+    lead=[
+        "Incentive travel is a reward and a business tool, and the programme must feel special while running flawlessly. Indian and UAE corporates plan dealer meets, sales incentives and reward trips months ahead, expecting seamless delivery.",
+        "Koonafa Global works with DMCs and venues to deliver corporate incentive programmes for India and UAE companies, covering destination selection, venue and hotel contracting, gala dinners, branding and VIP logistics.",
+    ],
+    pull="An incentive trip is remembered for its details, so the details have to be planned early.",
+    why=("Destinations that motivate", "Corporates choose destinations that feel aspirational yet manageable: strong air links, visa feasibility, quality hotels and distinctive experiences. Representation helps match a company’s goals and budget to the right DMC and programme."),
+    steps=[("Understand the brief", "Clarify participants, budget, goals and dates, then shortlist destinations and DMCs that fit."),
+           ("Design the programme", "Develop itineraries, venue options, gala concepts and branding elements, with budget and timeline."),
+           ("Deliver and review", "Coordinate logistics, manage on-site delivery with the DMC and collect feedback for future programmes.")],
+    matrix=[("Ideal principal", "DMCs, hotels and venues delivering incentive travel and corporate events."),
+            ("Buyer segments", "Corporate HR and sales teams, incentive agencies and TMCs."),
+            ("Typical activity", "Brief analysis, programme design, supplier coordination and delivery oversight."),
+            ("Engagement model", "Project-based fees or supplier-funded representation, agreed in advance.")],
+    checks=["Participant numbers and profile", "Budget and dates", "Destination preferences", "Branding requirements", "Approval process"],
+    faq=[("What is corporate incentive travel?", "It is travel offered to employees, dealers or partners as a reward for performance. Programmes combine accommodation, experiences, events and branding, and are tailored to corporate objectives."),
+         ("How do corporates choose incentive destinations?", "They consider flight access, visa ease, hotel quality, safety, experiences and budget. DMCs that present these clearly and offer flexible programmes are chosen more often."),
+         ("What does a DMC provide for incentive groups?", "Local planning, venue and hotel contracting, transfers, experiences, gala events and on-site management. A good DMC also advises on regulations and logistics."),
+         ("How early should incentive trips be planned?", "As early as possible, ideally many months in advance, because availability for hotels, venues and flights is limited, especially in peak seasons.")],
+)

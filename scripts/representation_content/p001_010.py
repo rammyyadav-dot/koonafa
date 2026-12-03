@@ -1,0 +1,211 @@
+C = {}
+
+C[1] = dict(
+    lead=[
+        "A DMC representation company is the commercial arm an overseas destination management company does not have on the ground in India. It speaks to tour operators, retail agents and MICE planners in their time zone, in their language of rate sheets and quotations, and follows up on enquiries before a competitor does.",
+        "India is a relationship market. Buyers in Delhi NCR, Mumbai, Bengaluru, Ahmedabad and Kolkata rarely switch suppliers on a brochure alone; they move when a DMC is easy to quote, consistent on net rates and reachable when a group changes. Koonafa Global builds that presence on the DMC’s behalf, without a branch office or a salaried team.",
+    ],
+    pull="Representation turns an overseas product into a supplier Indian buyers can actually reach.",
+    why=("Why India needs a local voice", "Indian outbound buyers compare dozens of destinations at a time. A DMC represented locally gets shortlisted because someone is present to explain seasonality, visa lead times, vegetarian meal handling and group inclusions, the questions that decide whether a quote is sent."),
+    steps=[("Define the proposition", "Audit rate sheets, inclusions, cancellation terms and segment fit, then agree which buyers to prioritise: wholesalers, retail agents, MICE planners or luxury FIT designers."),
+           ("Activate trade distribution", "Run structured sales calls, agent trainings, webinars and city roadshows, supported by ready-to-quote itineraries and a single named contact for every enquiry."),
+           ("Report and scale", "Track quotations, conversion and account activity in a regular report, then concentrate effort on the cities and buyer types that produce confirmed business.")],
+    matrix=[("Ideal principal", "Overseas DMCs and destination suppliers with competitive net rates but no sales presence in India."),
+            ("Buyer segments", "Retail agents, consolidators, OTAs, MICE planners and corporate travel desks."),
+            ("Typical activity", "Account mapping, sales calls, trainings, FAM planning, rate-sheet support and follow-up."),
+            ("Engagement model", "Monthly retainer, performance-linked fee or a hybrid, agreed in writing with territory and KPIs.")],
+    checks=["Current net rates and validity", "Core itineraries and inclusions", "Named contact for quotations", "Visa and documentation notes", "Territories already assigned"],
+    faq=[("What does a DMC representation company in India do?", "It acts as a DMC’s local sales and marketing office in India. The agency builds buyer lists, pitches tour operators and agents, trains sellers, supports quotations and reports activity, so the DMC receives qualified enquiries without opening its own branch or hiring a resident team."),
+         ("How is representation different from hiring a freelance agent?", "A representation company provides a team, a process and reporting rather than one individual’s contacts. Coverage continues through leave and turnover, accounts are tracked consistently, and activity such as roadshows and trainings can be scaled across several Indian cities at once."),
+         ("Which Indian cities should a DMC prioritise first?", "Most DMCs start with Delhi NCR, Mumbai and Ahmedabad because of buyer density, then add Bengaluru, Kolkata and Tier-2 hubs. The right order depends on destination, price band and traveller profile, which is settled during the initial brief."),
+         ("How long before a DMC sees results?", "Early indicators such as meetings held and quotations received usually appear within the first quarter. Confirmed bookings depend on seasonality, pricing and booking windows, so agreements focus on measurable activity first and revenue second.")],
+)
+
+C[2] = dict(
+    lead=[
+        "The UAE is both a source market and a regional hub. Dubai and Abu Dhabi travel agencies serve a large expatriate population, Emirati families and corporate accounts, and many of them also feed buyers across the wider GCC. A destination represented here is visible to all of those channels at once.",
+        "DMC representation in the UAE means putting a destination in front of outbound agencies, wholesalers, corporate travel desks and MICE planners, with rates and itineraries tuned to how those buyers book. Koonafa Global handles the introductions, trainings and follow-up from Dubai.",
+    ],
+    pull="One Dubai presence reaches expatriate, Emirati and corporate demand at the same time.",
+    why=("A segmented source market", "UAE demand splits into distinct pools: South Asian and Western expatriates travelling home or on holiday, Emirati families, and corporate incentive groups. Each pool books through different agents, so a DMC needs messaging for each rather than a single generic pitch."),
+    steps=[("Segment the UAE buyer base", "Map agencies by traveller type, from expatriate-focused retailers to luxury advisors and corporate desks, and match the destination’s strongest products to each."),
+           ("Build agent familiarity", "Host agent evenings, destination trainings and one-to-one briefings in Dubai and Abu Dhabi, backed by clear net-rate packs and seasonal offers."),
+           ("Convert and review", "Track enquiries and quotations by segment, share a regular activity report and adjust focus toward the buyer groups that book.")],
+    matrix=[("Ideal principal", "DMCs and destination suppliers targeting UAE residents and GCC corporate accounts."),
+            ("Buyer segments", "Outbound agencies, wholesalers, corporate travel desks and incentive planners."),
+            ("Typical activity", "Agent trainings, buyer meetings, offer campaigns, enquiry handling and reporting."),
+            ("Engagement model", "Retainer, performance-linked or hybrid; scope and KPIs agreed before activity begins.")],
+    checks=["Packages by traveller type", "Rates in AED or USD", "Weekend and holiday departures", "Visa guidance for UAE residents", "Contact available in UAE hours"],
+    faq=[("What is DMC representation in the UAE?", "It is local sales and marketing representation for an overseas destination management company. The representative introduces the DMC to UAE agents and corporate buyers, supports quotations and training, and reports activity so the DMC can sell into the market without opening an office."),
+         ("Does UAE representation also reach the wider GCC?", "Often yes. Dubai-based agencies and corporate desks serve clients across the Gulf, and Koonafa Global works with Riyadh-based contacts as well. Coverage for Saudi Arabia and other GCC markets is scoped separately so expectations stay clear."),
+         ("Which UAE buyers matter most to a DMC?", "The answer depends on the destination. Family and leisure products suit retail agencies, luxury products suit advisors and private-travel designers, and conference or incentive products suit corporate desks. A first-quarter plan usually concentrates on two of these segments."),
+         ("Can a DMC represented in UAE still sell direct?", "Yes. Representation adds a trade channel and does not remove direct sales. Territory, exclusivity and commission treatment for any direct enquiries are agreed in the representation terms so there is no confusion later.")],
+)
+
+C[3] = dict(
+    lead=[
+        "Overseas DMC representation services cover everything a destination supplier would normally do through a local office: pitching buyers, loading and explaining rates, answering quotations and keeping accounts warm. The difference is that the work is delivered by an external team on a defined scope.",
+        "This model suits DMCs testing a new source market, seasonal operators who cannot justify a full-time hire, and established suppliers that want a second market without a second office. Koonafa Global provides the commercial layer for India and the UAE and reports on it like an extension of the principal’s own team.",
+    ],
+    pull="A scoped, accountable sales presence in a new market, without the overhead of building one.",
+    why=("Third-party representation, explained", "A third-party representative is paid to act in the principal’s commercial interest in a defined territory. The key controls are a written scope, named accounts, shared reporting and clear termination terms, which keep the arrangement transparent for both sides."),
+    steps=[("Agree the mandate", "Document territory, products, buyer segments, exclusivity and reporting before any outreach, so the representative’s authority is unambiguous."),
+           ("Equip the representative", "Provide rate sheets, itineraries, visuals, cancellation terms and a quotation workflow, with a fast route for approvals."),
+           ("Run the account programme", "Contact, train and follow up target accounts on a calendar, logging every interaction in a shared tracker the principal can inspect.")],
+    matrix=[("Ideal principal", "DMCs entering India or the UAE, or scaling there without a local branch."),
+            ("What is outsourced", "Buyer outreach, trainings, quotation follow-up, trade events and reporting."),
+            ("What stays with the DMC", "Final pricing, contracting, operations and service delivery."),
+            ("Engagement model", "Defined retainer and optional performance incentives, reviewed at fixed intervals.")],
+    checks=["Written scope and territory", "Exclusivity position", "Approval route for quotes", "Reporting format and frequency", "Exit and notice terms"],
+    faq=[("What are overseas DMC representation services?", "They are outsourced sales, marketing and account-management services that represent a foreign destination management company in a target market. A representative promotes the DMC to local buyers, supports quotations and reports results, while the DMC keeps control of pricing and operations."),
+         ("Is a representative the same as a reseller?", "No. A representative promotes and supports sales but does not take title to the product or set final prices. Contracts are issued by the DMC, which keeps responsibility for service delivery and payment terms."),
+         ("What should be in a representation agreement?", "Territory, product scope, exclusivity, commission or fee structure, reporting duties, confidentiality, approval rights over quotes and termination terms. Koonafa Global’s agreement checklist expands on each clause for principals preparing to sign."),
+         ("Can representation start with a short pilot?", "Yes. Many principals begin with a defined pilot in one or two cities, with agreed activity and review dates. Results then guide whether to extend the mandate, add cities or adjust the fee model.")],
+)
+
+C[4] = dict(
+    lead=[
+        "Tourism boards and national tourism offices often need market presence without permanent offices in every source country. Representation provides it: a local team that carries the destination’s message to trade, media and airline partners and reports back against agreed objectives.",
+        "For India and the UAE, that means connecting a destination to outbound tour operators, travel media and aviation partners, and keeping the destination visible between large events. Koonafa Global combines trade relations, public relations and event delivery in a single programme.",
+    ],
+    pull="Destination presence in two of the region’s busiest source markets, delivered as one programme.",
+    why=("What a board actually needs in market", "Boards need credible trade introductions, a calendar of activity, press relationships and a way to measure interest. Representation consolidates these so the board is not managing separate vendors for sales, PR and events."),
+    steps=[("Set market objectives", "Agree priority segments, products and seasons with the board, then convert them into a market plan with realistic activity and reporting milestones."),
+           ("Deliver trade and media activity", "Organise roadshows, operator trainings, media briefings and FAM trips, supported by partner airlines and local ambassadors where relevant."),
+           ("Report and refine", "Share activity and engagement results, recommend adjustments and prepare for upcoming trade events and campaigns.")],
+    matrix=[("Ideal principal", "National, regional and city tourism boards and convention bureaus."),
+            ("Stakeholders engaged", "Tour operators, agents, media, airlines and event organisers."),
+            ("Typical activity", "Roadshows, trainings, press outreach, FAM trips and trade-event support."),
+            ("Engagement model", "Annual programme with scoped activity, retained fee and reporting calendar.")],
+    checks=["Priority segments and seasons", "Marketing assets and image rights", "Airline connectivity details", "Annual event calendar", "Approved spokesperson contacts"],
+    faq=[("What does destination representation for tourism boards include?", "It includes trade introductions, operator and agent trainings, media and PR outreach, FAM trip planning and event support in a target market. The representative acts as the board’s local team and reports activity and engagement against an agreed plan."),
+         ("Why use a representation agency instead of opening an office?", "An office carries fixed cost and takes time to establish. A representation agency supplies an experienced team immediately, scales activity up or down by season and can cover India and the UAE together, which suits boards with limited budgets."),
+         ("Can representation include airline partnerships?", "Yes. Koonafa Global works with airline sales teams and GSAs, so board campaigns can be aligned with new or existing routes, joint trade promotions and agent incentives where the airline agrees."),
+         ("How are results measured for a tourism board?", "Typical indicators include meetings held, operators trained, media coverage, enquiries generated and itineraries launched by trade partners. Bookings are tracked where partners share data, but the focus is on visible market activity.")],
+)
+
+C[5] = dict(
+    lead=[
+        "Hiring a dedicated DMC sales representative in India gives an overseas supplier a named person who owns accounts, answers buyers and reports progress. It is the fastest way to move from occasional enquiries to a structured sales process.",
+        "Koonafa Global provides representatives and account managers on an outsourced basis, supported by a wider team for events and trainings. That avoids the cost and risk of recruiting, onboarding and managing an employee in a market the DMC does not yet know well.",
+    ],
+    pull="A named account owner in India, backed by a team rather than a single phone number.",
+    why=("Outsourced does not mean distant", "An outsourced representative works to the DMC’s brief, uses its collateral and reports against its targets. The difference from an employee is flexibility: scope can grow or contract with seasons without redundancy, recruitment or local entity set-up."),
+    steps=[("Brief and onboard", "Train the representative on the product, rates, itineraries and tone, and agree weekly cadence, quotation rules and escalation contacts."),
+           ("Call, visit and train", "Contact agents and operators in priority cities, host short product trainings and arrange FAM invitations for the most responsive accounts."),
+           ("Track every account", "Maintain a live pipeline of accounts, quotations and follow-ups, shared with the DMC so decisions are based on facts.")],
+    matrix=[("Ideal principal", "DMCs and destination suppliers that want in-market sales without local hiring."),
+            ("Coverage", "Tier-1 cities first, then Tier-2 cities as pipeline justifies."),
+            ("Reporting", "Weekly activity notes and a monthly account and quotation summary."),
+            ("Engagement model", "Fixed retainer with optional incentives linked to qualified quotations or bookings.")],
+    checks=["Target buyer profile", "Quotation turnaround promise", "Sales collateral in English", "Pricing authority limits", "Meeting-travel budget if needed"],
+    faq=[("How does hiring a DMC sales representative in India work?", "The DMC appoints Koonafa Global to provide a dedicated representative under a defined scope. The representative contacts target buyers, supports quotations, runs trainings and reports activity, while the DMC retains pricing, contracting and operational responsibility."),
+         ("Is the representative exclusive to my DMC?", "Exclusivity is agreed per engagement. Many principals prefer a representative dedicated to one destination, while others accept a shared team where destinations do not compete. The terms are written into the agreement so there is no ambiguity."),
+         ("Which cities can a representative cover?", "Delhi NCR, Mumbai, Ahmedabad, Bengaluru and Kolkata are the usual first cities, with Tier-2 coverage added through trainings, calls and partner events. Travel and event costs are scoped in advance."),
+         ("How quickly can a representative start?", "After a brief and onboarding, outreach can begin within a few weeks. Preparation of rate sheets and itineraries usually determines the timeline, so principals who have materials ready start sooner.")],
+)
+
+C[6] = dict(
+    lead=[
+        "Representation pricing is easier to evaluate when the models are explained plainly. Most arrangements combine a monthly retainer for defined activity with an optional performance element, and each should be tied to deliverables the principal can verify.",
+        "Costs vary with territory, number of cities, event content and how much creative support is required. Koonafa Global prepares a scoped proposal after a brief and avoids quoting a single price before the work is understood.",
+    ],
+    pull="Pay for defined activity, and link any upside to results you can check.",
+    why=("What drives the price", "The main drivers are the number of cities covered, the seniority and time commitment of the team, event and travel costs, and whether sales support is combined with PR, content or digital work. Principals should compare scope, not just monthly figures."),
+    steps=[("Retainer for core activity", "A fixed monthly fee covers the representative’s time, account management, reporting and routine outreach, so activity is predictable."),
+           ("Performance-linked component", "Optional incentives can reward qualified quotations, confirmed bookings or program milestones, with clear definitions to avoid disputes."),
+           ("Event and project costs", "Roadshows, FAM trips, trainings and printed collateral are budgeted separately and approved before commitment.")],
+    matrix=[("Retainer", "Covers time, outreach, account tracking and reporting for the agreed territory."),
+            ("Performance element", "Optional; linked to defined, verifiable outcomes rather than vague promises."),
+            ("Pass-through costs", "Events, travel, printing and media spend, invoiced with supporting documents."),
+            ("Review cycle", "Quarterly review of scope, results and fee structure.")],
+    checks=["Cities and segments in scope", "Budget for events", "Preferred fee model", "Definition of a qualified lead", "Contract length"],
+    faq=[("How much does DMC representation cost?", "There is no single price. Fees depend on territory, number of cities, team time and event activity. Most arrangements use a monthly retainer, sometimes with a performance element, and Koonafa Global provides a written, scoped proposal after discussing the brief."),
+         ("What is a retainer model in representation?", "A retainer is a fixed monthly fee for defined services such as account management, outreach and reporting. It gives the principal predictable cost and gives the representative the stability to invest consistent effort in the market."),
+         ("Is a commission-only model advisable?", "Commission-only can work for mature products with simple pricing, but it often under-funds early market building. A hybrid of retainer and performance incentive usually balances risk better for both sides."),
+         ("Are events included in the fee?", "Usually not. Roadshows, FAM trips and trainings carry direct costs and are budgeted separately. The proposal lists them as optional line items so the principal can decide which to fund.")],
+)
+
+C[7] = dict(
+    lead=[
+        "Choosing the best DMC representation agency in India is less about size and more about fit: buyer access, category experience, reporting discipline and honesty about what can be achieved. A good agency will explain how it works before it promises results.",
+        "Koonafa Global approaches representation as a commercial discipline. We map buyers, agree measurable activity, report openly and tell principals when a market or product is not yet ready, which protects budgets and reputations.",
+    ],
+    pull="The right agency is the one that can show how it will reach your buyers, and then show you what it did.",
+    why=("How to compare agencies fairly", "Ask each agency which buyer segments it actually calls on, who will handle your account, how it reports and what it will not do. Request examples of activity reports and speak to clients in similar categories where possible."),
+    steps=[("Check buyer access", "Ask for the types of agents, operators and planners the agency regularly works with, and for the cities where it has real presence."),
+           ("Test the process", "Review sample reports, calendars and account trackers to see whether activity is structured or ad hoc."),
+           ("Confirm the commercial terms", "Compare scope, exclusivity, fees and exit terms side by side so the cheapest quote is not mistaken for the best value.")],
+    matrix=[("Ideal principal", "DMCs, hotels and destination suppliers comparing India representation options."),
+            ("Evaluation criteria", "Buyer access, category experience, reporting, communication and fee clarity."),
+            ("Red flags", "Guaranteed booking numbers, no reporting commitment or unclear territory."),
+            ("Engagement model", "Scoped retainer with review points; no lock-in beyond the agreed term.")],
+    checks=["Shortlist of 2–3 agencies", "Sample report requests", "Reference conversations", "Territory and exclusivity map", "Budget range"],
+    faq=[("How do I choose the best DMC representation agency in India?", "Compare buyer access, category experience, reporting quality and commercial terms. Ask how your account would be handled, request sample reports and speak with existing clients. Avoid agencies that guarantee bookings without understanding your product or pricing."),
+         ("Should I choose a large or boutique agency?", "Large agencies offer breadth, boutique agencies offer attention. Select based on whether your priority is wide coverage or hands-on account management, and check who will actually work on your account day to day."),
+         ("What results can a DMC reasonably expect?", "Reasonable early outcomes include a qualified buyer list, meetings, trainings and quotations. Bookings depend on pricing, seasonality and competition, so any agency promising fixed booking numbers should be questioned."),
+         ("Can I appoint different agencies for different regions?", "Yes, but territories must be clearly separated to avoid duplicated accounts. Many principals appoint one agency for India and another for the UAE, or split by city clusters where capabilities differ.")],
+)
+
+C[8] = dict(
+    lead=[
+        "The UAE is one of the most requested destinations among Indian travellers, and Dubai in particular combines short flight times, family attractions and shopping. For Dubai and UAE DMCs, India is a market of volume, repeat visits and increasingly premium products.",
+        "Representation in India lets UAE suppliers move beyond one-off enquiries to contracted relationships with tour operators, agents and MICE planners. Koonafa Global handles introductions, rate distribution and follow-up across India’s main outbound cities.",
+    ],
+    pull="From occasional enquiries to contracted series departures from India’s outbound hubs.",
+    why=("Why contracted relationships matter", "Indian operators build series departures and fixed itineraries months ahead. They favour DMCs that can lock rates, confirm inclusions and respond quickly, so a UAE DMC that is easy to contract receives repeat business season after season."),
+    steps=[("Prepare India-ready products", "Create itineraries reflecting Indian travel preferences, including meal options, visa timelines and family-friendly inclusions, with transparent net rates."),
+           ("Contract with key buyers", "Introduce the DMC to wholesalers and retail leaders, negotiate seasonal rates and set up quotation and confirmation routines."),
+           ("Maintain the relationship", "Provide regular updates, festival-season offers and trainings, and track repeat business by account.")],
+    matrix=[("Ideal principal", "UAE DMCs, tour operators and attractions seeking Indian outbound demand."),
+            ("Buyer segments", "Wholesalers, retail agents, OTAs, MICE and wedding planners."),
+            ("Typical activity", "Contracting, trainings, roadshows, quotation support and offers."),
+            ("Engagement model", "Retainer with optional performance component for contracted volumes.")],
+    checks=["India-specific itineraries", "Net rate validity by season", "Vegetarian and Jain meal options", "Visa and entry guidance", "Peak-season capacity"],
+    faq=[("Why do UAE DMCs need representation in India?", "India is a major source market, but buyers are spread across many cities and prefer relationships. A local representative introduces the DMC, handles follow-up and supports contracting, which is difficult to achieve from Dubai alone."),
+         ("Which Indian buyers should a Dubai DMC target?", "Wholesalers and consolidators for volume, retail agents for reach, MICE planners for groups and wedding planners for events. Priorities depend on the DMC’s product mix and capacity."),
+         ("Do Indian buyers need special itineraries?", "Often they prefer itineraries that account for vegetarian food, family travel, shopping and short stays. Designing products with these preferences makes quotations easier to convert."),
+         ("Can representation include Abu Dhabi and Ras Al Khaimah?", "Yes. Representation can cover all emirates the DMC operates in, and positioning can differentiate between city, beach and desert products to broaden appeal across buyer types.")],
+)
+
+C[9] = dict(
+    lead=[
+        "India is an increasingly attractive inbound destination for travellers from the UAE and the GCC, spanning heritage circuits, luxury stays, wellness, weddings and business events. Indian DMCs with strong products often lack visibility among Gulf buyers.",
+        "Koonafa Global represents Indian DMCs to travel agencies, corporate desks and event planners in Dubai, Abu Dhabi and across the GCC, aligning products with the preferences of Gulf-based residents and visitors.",
+    ],
+    pull="Indian experiences, introduced to Gulf buyers by a team that works in both markets.",
+    why=("Two kinds of Gulf demand", "Gulf-based travellers include Indian expatriates visiting home and other nationalities exploring India. Each segment looks for different information, so successful representation tailors product messaging to both groups."),
+    steps=[("Shape the offer", "Select India itineraries that suit Gulf travellers, such as heritage, wellness, weddings and short breaks, and prepare rates in suitable currencies."),
+           ("Introduce to Gulf buyers", "Present the DMC to Dubai and Abu Dhabi agencies, corporate desks and event planners through meetings, trainings and trade events."),
+           ("Follow up and support", "Handle quotations, clarify inclusions and keep accounts informed of new seasonal products and capacity.")],
+    matrix=[("Ideal principal", "Indian DMCs, luxury lodges and event suppliers seeking Gulf visitors."),
+            ("Buyer segments", "Gulf outbound agencies, corporate travel desks and event planners."),
+            ("Typical activity", "Introductions, trainings, offer campaigns and quotation support."),
+            ("Engagement model", "Retainer-led with optional performance incentives.")],
+    checks=["Gulf-friendly itineraries", "Pricing in USD or AED", "Wedding and MICE capabilities", "Airport transfer standards", "Arabic-language materials if required"],
+    faq=[("How can an Indian DMC reach buyers in the UAE?", "By appointing a local representative who introduces the DMC to travel agencies, corporate desks and event planners, supports quotations and organises trainings. Koonafa Global operates from Dubai, which allows direct engagement with buyers."),
+         ("Which India products sell best to Gulf travellers?", "Heritage circuits, luxury hotels, wellness retreats, family holidays and destination weddings are common. The best choice depends on the DMC’s specialities and the preferences of the target buyers."),
+         ("Does representation cover Saudi Arabia and the rest of the GCC?", "Coverage can extend beyond the UAE, with Riyadh contacts supporting outreach. Scope is agreed in advance so activity is realistic and focused on markets where the DMC is ready to serve guests."),
+         ("Do Gulf buyers need Arabic-language materials?", "Not always, but for certain segments, Arabic-language summaries or brand materials can help. Representation can advise which materials are worth translating based on target buyers.")],
+)
+
+C[10] = dict(
+    lead=[
+        "Indian travellers are among the most important source markets for European destinations, from Schengen group series to premium FIT travel. European DMCs that are visible in India benefit from long planning cycles and strong repeat demand.",
+        "Koonafa Global represents European DMCs to Indian wholesalers, agents and luxury travel designers, supporting contracting, visa-aware itineraries and seasonal offers across Western, Central and Eastern Europe and the UK.",
+    ],
+    pull="Visa-aware, season-aware representation for Europe’s most contested Indian travel segments.",
+    why=("Europe demand is planned early", "Indian buyers plan European tours months ahead because of visa processing and school holidays. DMCs that publish rates early, understand Schengen timelines and offer flexible group sizes are the ones that secure contracted volume."),
+    steps=[("Align the product with Indian demand", "Design itineraries around popular routes, meal arrangements and group sizes, and publish rates ahead of peak planning windows."),
+           ("Contract with key accounts", "Introduce the DMC to wholesalers and group specialists, agree season rates and set up fast quotation workflows."),
+           ("Support the sales chain", "Run trainings for retail agents, share updates on events and closures, and provide ready content for quoting.")],
+    matrix=[("Ideal principal", "European DMCs, coach operators and attractions targeting Indian groups and FIT."),
+            ("Buyer segments", "Wholesalers, group operators, luxury designers and MICE planners."),
+            ("Typical activity", "Contracting, trainings, roadshows, quotation support and seasonal campaigns."),
+            ("Engagement model", "Retainer-based with optional performance incentives.")],
+    checks=["Rates published ahead of season", "Group and FIT options", "Meal and dietary support", "Visa letter support", "Coach and guide availability"],
+    faq=[("How can a European DMC enter the Indian market?", "By appointing a local representative who introduces the DMC to wholesalers and agents, supports contracting and runs trainings. Early rate publication and visa-aware itineraries improve the chances of being included in Indian operators’ plans."),
+         ("Which European regions attract Indian travellers?", "Western Europe, Switzerland, Central Europe, the UK and increasingly Eastern Europe. Destination popularity shifts over time, so representation includes ongoing market guidance."),
+         ("Do Indian buyers prefer groups or FIT?", "Both exist. Group series remain important for value-focused travellers, while luxury and independent travel is growing. A DMC should clarify which segments it serves best."),
+         ("When should rates be shared with Indian buyers?", "As early as possible, because planning begins well before departure. Sharing seasonal rates ahead of peak planning periods positions a DMC for inclusion in tour programmes.")],
+)
