@@ -1,0 +1,146 @@
+{
+  "generated_utc": "2026-12-03T02:03:29.796386+00:00",
+  "live_probe_enabled": false,
+  "checks_passed": 64,
+  "checks_total": 64,
+  "source_pass_percentage": 100.0,
+  "note": "This is a checklist completion percentage, not a Google ranking or Core Web Vitals score.",
+  "pages": [
+    {
+      "slug": "hospitality-marketing-dubai",
+      "url": "https://www.koonafa.com/global/UAE/hospitality-marketing-dubai/",
+      "checks": {
+        "file_exists": true,
+        "one_h1": true,
+        "title": true,
+        "meta_description": true,
+        "canonical": true,
+        "sitemap": true,
+        "schema_valid_json": true,
+        "indexable_meta": true
+      },
+      "warnings": [],
+      "title": "Hospitality Marketing Agency Dubai | Hotels & F&B | Koonafa",
+      "description_length": 151
+    },
+    {
+      "slug": "hotel-sales-representation-dubai",
+      "url": "https://www.koonafa.com/global/UAE/hotel-sales-representation-dubai/",
+      "checks": {
+        "file_exists": true,
+        "one_h1": true,
+        "title": true,
+        "meta_description": true,
+        "canonical": true,
+        "sitemap": true,
+        "schema_valid_json": true,
+        "indexable_meta": true
+      },
+      "warnings": [],
+      "title": "Hotel Sales Representation Dubai | Koonafa Global",
+      "description_length": 127
+    },
+    {
+      "slug": "tourism-marketing-dubai",
+      "url": "https://www.koonafa.com/global/UAE/tourism-marketing-dubai/",
+      "checks": {
+        "file_exists": true,
+        "one_h1": true,
+        "title": true,
+        "meta_description": true,
+        "canonical": true,
+        "sitemap": true,
+        "schema_valid_json": true,
+        "indexable_meta": true
+      },
+      "warnings": [],
+      "title": "Tourism Marketing Agency Dubai | Koonafa Global",
+      "description_length": 143
+    },
+    {
+      "slug": "hotel-marketing-uae",
+      "url": "https://www.koonafa.com/global/UAE/hotel-marketing-uae/",
+      "checks": {
+        "file_exists": true,
+        "one_h1": true,
+        "title": true,
+        "meta_description": true,
+        "canonical": true,
+        "sitemap": true,
+        "schema_valid_json": true,
+        "indexable_meta": true
+      },
+      "warnings": [],
+      "title": "Hotel Marketing Agency UAE | Koonafa Global",
+      "description_length": 145
+    },
+    {
+      "slug": "dmc-representation-middle-east",
+      "url": "https://www.koonafa.com/global/UAE/dmc-representation-middle-east/",
+      "checks": {
+        "file_exists": true,
+        "one_h1": true,
+        "title": true,
+        "meta_description": true,
+        "canonical": true,
+        "sitemap": true,
+        "schema_valid_json": true,
+        "indexable_meta": true
+      },
+      "warnings": [],
+      "title": "DMC Representation Middle East | Koonafa Global",
+      "description_length": 130
+    },
+    {
+      "slug": "hospitality-pr-dubai",
+      "url": "https://www.koonafa.com/global/UAE/hospitality-pr-dubai/",
+      "checks": {
+        "file_exists": true,
+        "one_h1": true,
+        "title": true,
+        "meta_description": true,
+        "canonical": true,
+        "sitemap": true,
+        "schema_valid_json": true,
+        "indexable_meta": true
+      },
+      "warnings": [],
+      "title": "Hospitality PR Agency Dubai | Koonafa Global",
+      "description_length": 145
+    },
+    {
+      "slug": "tourism-board-representation-gcc",
+      "url": "https://www.koonafa.com/global/UAE/tourism-board-representation-gcc/",
+      "checks": {
+        "file_exists": true,
+        "one_h1": true,
+        "title": true,
+        "meta_description": true,
+        "canonical": true,
+        "sitemap": true,
+        "schema_valid_json": true,
+        "indexable_meta": true
+      },
+      "warnings": [],
+      "title": "Tourism Board Representation GCC | Koonafa Global",
+      "description_length": 131
+    },
+    {
+      "slug": "hotel-gsa-uae",
+      "url": "https://www.koonafa.com/global/UAE/hotel-gsa-uae/",
+      "checks": {
+        "file_exists": true,
+        "one_h1": true,
+        "title": true,
+        "meta_description": true,
+        "canonical": true,
+        "sitemap": true,
+        "schema_valid_json": true,
+        "indexable_meta": true
+      },
+      "warnings": [],
+      "title": "Hotel GSA Representation UAE | Koonafa Global",
+      "description_length": 138
+    }
+  ]
+}
