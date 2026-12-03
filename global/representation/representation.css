@@ -1,0 +1,22 @@
+/* Koonafa representation pages: layered on india.css / emirates.css brand tokens. */
+.rep-page .rep-kicker{font:600 .72rem/1.4 var(--india-font);letter-spacing:.14em;text-transform:uppercase;color:var(--india-gold);margin:0 0 .6rem}
+.rep-page .rep-ghost{display:inline-flex;align-items:center;min-height:44px;margin-left:1rem;font-weight:600;color:var(--india-ink);border-bottom:1px solid var(--india-gold)}
+.rep-steps{list-style:none;margin:2rem 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.5rem}
+.rep-step{border-top:1px solid var(--india-rule);padding-top:1.25rem}
+.rep-num{display:block;font:500 2.4rem/1 Georgia,'Times New Roman',serif;color:var(--india-gold);font-variant-numeric:tabular-nums}
+.rep-step h3{margin:.4rem 0}
+.rep-matrix{width:100%;border-collapse:collapse;margin-top:1.5rem}
+.rep-matrix th,.rep-matrix td{text-align:left;vertical-align:top;padding:1rem 1rem 1rem 0;border-top:1px solid var(--india-rule)}
+.rep-matrix th{width:30%;font-weight:600;color:var(--india-ink)}
+.rep-faq{margin-top:1.5rem;border-bottom:1px solid var(--india-rule)}
+.rep-faq-item{border-top:1px solid var(--india-rule);padding:1rem 0}
+.rep-faq-item summary{cursor:pointer;font-weight:600}
+.rep-faq-item p{margin:.75rem 0 0;color:var(--india-muted)}
+.rep-links{list-style:none;margin:1.5rem 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:.75rem}
+.rep-links a{display:block;padding:1rem;border:1px solid var(--india-rule);background:var(--india-panel);color:var(--india-ink);text-decoration:none}
+.rep-links a:hover,.rep-links a:focus-visible{border-color:var(--india-gold)}
+.rep-dir{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:2rem;margin-top:1.5rem}
+.rep-dir-group h3{font-size:1rem;margin:0 0 .5rem}
+.rep-dir-group ul{list-style:none;margin:0;padding:0}
+.rep-dir-group li{padding:.25rem 0}
+@media (max-width:600px){.rep-matrix th{width:38%}}
