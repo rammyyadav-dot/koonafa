@@ -151,7 +151,7 @@ def render(row, rows):
 <a class="skip" href="#main-content">Skip to main content</a>
 <header class="mast"><div class="wrap mast-inner">
 <a class="brand" href="/global">KOONAFA<small>Hospitality Marketing &amp; Representation</small></a>
-<nav class="primary-nav" aria-label="Primary"><a href="/global">Global</a><a href="/india">India</a><a href="{path(directory)}">Representation Services</a><a href="/reports-and-resources/">Reports &amp; Resources</a><a class="nav-contact" href="#brief-form">Contact</a></nav>
+<nav class="primary-nav" aria-label="Primary"><a href="/global">Global</a><a href="/india">India</a><a href="{path(directory)}">Representation</a><a href="/reports-and-resources/">Reports &amp; Resources</a><a class="nav-contact" href="#brief-form">Contact</a></nav>
 </div></header>
 <main id="main-content">
 <nav class="india-breadcrumbs" aria-label="Breadcrumb"><ol class="wrap">
