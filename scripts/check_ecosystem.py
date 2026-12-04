@@ -45,18 +45,35 @@ def sitemap_page(url):
     return ROOT / (path + ".html")
 
 
+def check_redirects(urls, errors):
+    origin = "https://www.koonafa.com/"
+    redirects = {}
+    for line in (ROOT / "_redirects").read_text().splitlines():
+        if not line.strip() or line.lstrip().startswith("#"):
+            continue
+        source, destination, _ = line.split()
+        source = urljoin(origin, source)
+        if source in redirects:
+            errors.append(f"{source}: duplicate redirect source")
+        redirects[source] = urljoin(origin, destination)
+
+    for source, destination in redirects.items():
+        if destination in redirects:
+            errors.append(f"{source}: redirect chain or loop via {destination}")
+        elif destination not in urls:
+            errors.append(f"{source}: redirect destination is outside the canonical sitemap: {destination}")
+    return redirects
+
+
 def check_sitemap_pages(urls, errors, warnings):
     incoming = set()
-    redirects = {
-        line.split()[0] for line in (ROOT / "_redirects").read_text().splitlines()
-        if line.strip() and not line.lstrip().startswith("#")
-    }
+    redirects = check_redirects(urls, errors)
     for url in sorted(urls):
         parsed = urlparse(url)
         if parsed.scheme != "https" or parsed.netloc != "www.koonafa.com" or parsed.query or parsed.fragment:
             errors.append(f"{url}: expected a clean HTTPS www sitemap URL")
             continue
-        if parsed.path in redirects or url in redirects:
+        if url in redirects:
             errors.append(f"{url}: sitemap URL is explicitly redirected")
         file = sitemap_page(url)
         if not file.is_file():
