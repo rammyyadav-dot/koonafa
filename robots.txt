@@ -1,7 +1,7 @@
-# Koonafa - robots.txt
 User-agent: *
 Allow: /
 
+Sitemap: https://www.koonafa.com/sitemap-index.xml
 Sitemap: https://www.koonafa.com/sitemap.xml
 Sitemap: https://www.koonafa.com/sitemap-india.xml
 Sitemap: https://www.koonafa.com/sitemap-india-tourism-trade.xml
