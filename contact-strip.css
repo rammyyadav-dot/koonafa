@@ -1,0 +1,132 @@
+/* Shared contact treatment for the editorial, regional and agency templates. */
+:is(section.contact-block, section.contact#contact, section.callout, section.trade-contact,
+    section.cta#contact, section.rp-cta-band, section.contact-cta, section.cta-full,
+    section.cta-section, .cta-sec#contact) {
+  --strip-bg: #242424;
+  --strip-fg: #fff;
+  --strip-muted: #d4d4d4;
+  background: var(--strip-bg) !important;
+  color: var(--strip-fg);
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  text-align: left;
+  min-height: 0;
+  padding-block: clamp(20px, 3vw, 38px) !important;
+
+  &::before, &::after { content: none; }
+  & :is(.eyebrow, .cta-eyebrow, .cta-overline) { display: none; }
+  & :is(h2, .cta-title, .cta-headline, .cta-h) {
+    color: var(--strip-fg);
+    font-size: clamp(27px, 2.8vw, 42px) !important;
+    line-height: 1.13;
+    letter-spacing: -.015em;
+    margin: 0;
+    max-width: 34ch;
+    text-wrap: balance;
+  }
+  & :is(h2, .cta-headline, .cta-h) :is(em, .outline-w) {
+    color: inherit;
+    -webkit-text-stroke: 0;
+  }
+  & :is(p, .cta-sub, .cta-subtitle) {
+    color: var(--strip-muted);
+    line-height: 1.5;
+    margin: .4rem 0 0;
+    font-size: .875rem;
+    max-width: 66ch;
+  }
+  & :is(.contact-inner, .callout-inner, .trade-contact-inner, .ctainner, .cta-inner, .wrap) {
+    padding-block: 0;
+    gap: 12px 24px;
+  }
+  & :is(.contact-details, .contact-actions, .cta-actions, .cta-btns) {
+    display: flex;
+    flex-flow: row wrap;
+    align-items: center;
+    gap: 8px;
+    min-width: 0;
+  }
+  & a:is(.btn, .rp-btn, .cta-button-primary, .cta-button-secondary, .btn-big-white,
+           .btn-big-wa, .btn-big-red, .btn-big-outline, .btn-wa-cta, .btn-white,
+           .cta-wa-btn, .cta-pdf-btn) {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: .5rem;
+    min-height: 44px;
+    padding: .55rem .9rem;
+    border: 1px solid #eee;
+    border-radius: 0;
+    background: #f5f5f5;
+    color: #242424;
+    box-shadow: none;
+    font-size: .72rem;
+    letter-spacing: .06em;
+    line-height: 1.4;
+    text-align: center;
+    text-decoration: none;
+    white-space: normal;
+  }
+  & a:is(.cta-button-secondary, .btn-big-wa, .btn-big-red, .cta-pdf-btn) {
+    background: transparent;
+    border-color: #aaa;
+    color: #fff;
+  }
+  & a:is(.btn, .rp-btn, .cta-button-primary, .cta-button-secondary,
+           .btn-big-white, .btn-big-wa, .btn-big-red, .btn-wa-cta, .btn-white,
+           .cta-wa-btn, .cta-pdf-btn):hover {
+    background: #ddd;
+    color: #242424;
+    transform: none;
+  }
+  & a:focus-visible {
+    outline: 2px solid #fff;
+    outline-offset: 3px;
+  }
+}
+
+:is(section.contact#contact, section.contact-cta, section.cta-full) {
+  & > :is(.shell, .wrap, .cta-inner, .cta-full-inner) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    column-gap: clamp(18px, 4vw, 52px);
+    justify-items: start;
+  }
+  & > :is(.shell, .wrap, .cta-inner, .cta-full-inner) > :is(h2, p, .cta-headline) {
+    grid-column: 1;
+  }
+  & :is(.contact-actions, .cta-actions, .cta-btns) {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+    margin: 0;
+  }
+}
+
+section.contact#contact > :is(.shell, .wrap) > a {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+}
+section.contact-cta .cta-inner,
+section.cta-full .cta-full-inner {
+  width: min(100%, 1120px);
+  margin-inline: auto;
+}
+section.contact-cta .cta-markets { display: none; }
+section.contact-block .contact-inner { gap: 12px 24px; }
+:is(section.contact-cta, section.cta-full, section.cta-section) br { display: none; }
+:is(section.cta-section, .cta-sec#contact) { gap: 16px 24px; }
+section.rp-cta-band > .wrap { padding-block: 0; }
+
+@media (max-width: 720px) {
+  :is(section.contact#contact, section.contact-cta, section.cta-full) > :is(.shell, .wrap, .cta-inner, .cta-full-inner) {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 10px;
+  }
+  :is(section.contact#contact, section.contact-cta, section.cta-full) :is(.contact-actions, .cta-actions, .cta-btns),
+  section.contact#contact > :is(.shell, .wrap) > a {
+    grid-column: 1;
+    grid-row: auto;
+  }
+}
