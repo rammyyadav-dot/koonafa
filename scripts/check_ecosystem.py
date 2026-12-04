@@ -78,6 +78,31 @@ def check_sitemap_pages(urls, errors, warnings):
         warnings.append(f"{url}: no link from another sitemap page")
 
 
+def sitemap_urls(paths):
+    pending = set(paths)
+    visited = set()
+    urls = []
+    while pending:
+        path = pending.pop()
+        visited.add(path)
+        document = ET.parse(path).getroot()
+        kind = document.tag.rsplit("}", 1)[-1]
+        if kind == "urlset":
+            urls.extend(node.text.strip() for node in document.findall("{*}url/{*}loc") if node.text)
+        elif kind == "sitemapindex":
+            for node in document.findall("{*}sitemap/{*}loc"):
+                address = urlparse((node.text or "").strip())
+                child = (ROOT / address.path.lstrip("/")).resolve()
+                if (address.scheme != "https" or address.netloc != "www.koonafa.com"
+                        or address.query or address.fragment or not child.is_relative_to(ROOT)):
+                    raise ValueError(f"Invalid sitemap index entry: {node.text}")
+                if child not in visited:
+                    pending.add(child)
+        else:
+            raise ValueError(f"Unexpected sitemap root in {path.relative_to(ROOT)}: {kind}")
+    return urls
+
+
 def check():
     config = json.loads(CONFIG.read_text(encoding="utf-8"))
     errors, warnings = [], []
@@ -88,9 +113,8 @@ def check():
                 advertised = urlparse(line.split(":", 1)[1].strip())
                 if advertised.netloc == "www.koonafa.com":
                     sitemap_paths.add(ROOT / advertised.path.lstrip("/"))
-        sitemap = [node.text.strip() for path in sorted(sitemap_paths)
-                   for node in ET.parse(path).findall(".//{*}loc") if node.text]
-    except (ET.ParseError, OSError) as exc:
+        sitemap = sitemap_urls(sitemap_paths)
+    except (ET.ParseError, OSError, ValueError) as exc:
         return [f"Invalid sitemap: {exc}"], []
     if len(sitemap) != len(set(sitemap)):
         errors.append("Duplicate URLs in sitemap")

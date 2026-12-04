@@ -18,3 +18,16 @@
 .service-hero .btn:focus-visible, .callout .btn:focus-visible, .service-hero .crumb a:focus-visible { outline-color: white; }
 @media (max-width: 950px) { .service-links { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 570px) { .service-links { grid-template-columns: 1fr; } }
+.service-hero { min-height: clamp(30rem, 64vh, 45rem); }
+.service-hero .hero-lead { max-width: 55ch; }
+.service-hero h1 { overflow-wrap: anywhere; }
+.service-hero .btn-gold, .cost-calculator .btn { background: #D4A373; color: #241a12; }
+.service-copy h3 { color: var(--brown); font: 600 1.8rem/1.2 var(--serif); }
+.service-copy a { text-decoration: underline; text-underline-offset: .2em; }
+.directory-group summary { color: var(--brown); cursor: pointer; padding: .75rem 0; font-weight: 700; }
+.cost-calculator { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-block: 1.5rem; }
+.cost-calculator input { display: block; width: 100%; min-height: 44px; padding: .5rem; border: 1px solid var(--brown); font: inherit; }
+.cost-calculator button { cursor: pointer; border: 1px solid var(--brown); }
+.cost-calculator button, .cost-calculator output { grid-column: 1 / -1; }
+.cost-calculator :focus-visible { outline: 2px solid var(--brown); outline-offset: 3px; }
+@media (max-width: 570px) { .cost-calculator { grid-template-columns: 1fr; } }

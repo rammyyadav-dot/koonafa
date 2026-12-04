@@ -11,90 +11,73 @@ HOST = "https://www.koonafa.com"
 REGION = "/global/UAE/"
 HUB = REGION + "abu-dhabi/"
 HUB_FILE = ROOT / HUB.strip("/") / "index.html"
-IMAGE = "/hero-infinity-pool.png"
 GROUPS = {
-    "agency": "Marketing & Advertising",
-    "representation": "Hospitality & Tourism Representation",
-    "aviation": "Airlines & General Sales Agency",
-    "hospitality": "Hotels, Resorts, DMCs, Tourism Boards & Bedbanks",
-    "digital": "Digital & Performance Marketing",
-    "studio": "Web Design, Video & Creative Production",
-}
-RELATED = (
-    (17, 19, 24, 29, 30, 46, 47, 51, 54, 85, 92),
-    (20, 25, 35, 48, 55),
-    (16, 21, 31, 49, 53),
-    (28, 50, 56, 60),
-    (36, 37, 38, 39, 41, 44, 45),
-    (61, 66, 71, 72, 80, 99),
-    (62, 64, 65, 67, 73, 79, 93),
-    (81, 83, 86, 90, 95, 96),
-    (82, 84, 85, 88, 89, 91, 97, 98),
-)
-
-
-BUYER_BRIEFS = {
-    "tourism-representation": (
-        "Which travel sellers should we approach?",
-        "Share two or three bookable products, their seasonal operating dates, trade rates and the markets you want to reach. Clarify which partners can resell each product and who answers trade requests.",
-    ),
-    "hotel-sales-representation": (
-        "Which room nights need additional demand?",
-        "Share your weekday and weekend need periods, meeting room capacities, booking lead times and restrictions on wholesale rates. Agree which existing accounts your hotel will continue to manage directly.",
-    ),
-    "dmc-representation": (
-        "Can an overseas operator quote your itinerary?",
-        "Send a sample multi-day itinerary with net rates, minimum group sizes, guide language options and seasonal exclusions. Specify the handover for confirmation, amendments and emergency contact once a group is in destination.",
-    ),
-    "resort-representation": (
-        "Which stays fit the leisure trade?",
-        "Identify room categories, family occupancy, meal plans, transfer options and dates when the resort can take longer stays. Give sellers clear rules for packaging experiences and handling blackout dates.",
-    ),
-    "airline-gsa": (
-        "Which sales activities should your GSA handle?",
-        "Bring the routes, sales territory, distribution access and account coverage you want included. Define responsibilities for agency onboarding, fare communications, booking support and escalation before agreeing sales targets.",
-    ),
-    "airline-route-launch-marketing-in-the-middle-east": (
-        "What should agents know before the route goes on sale?",
-        "Confirm the approved launch date, operating schedule, sales opening, target passenger segments and connection options. Prepare trade communications around the first bookable departure and track early demand by channel.",
-    ),
-    "hospitality-marketing-agency": (
-        "Which part of the property needs marketing support?",
-        "Separate room, dining, events and spa objectives so each campaign has one booking path and one owner. Share the existing creative library, brand approvals and the baseline for the channel you want to improve.",
-    ),
-    "tourism-board-marketing": (
-        "Which destination products can a campaign sell?",
-        "Identify priority traveller segments, bookable experiences, seasonal capacity and participating trade partners. Agree campaign approval and reporting responsibilities before briefing creators or buyers.",
-    ),
-    "bedbank-marketing-and-distribution": (
-        "Which inventory should reach which buyers?",
-        "Bring sample hotel inventory, source-market permissions, stop-sale procedures and your rules for onward distribution. Identify who handles mapping, pricing discrepancies and booking escalations when trade demand increases.",
-    ),
-    "hotel-rebranding-and-pre-opening": (
-        "Which launch claims can the property confirm?",
-        "Share the opening or relaunch date, room types released for sale, facilities ready on day one and milestones for photography and distribution setup. Set a process for updating buyers when those dates or services change.",
-    ),
+    "aviation": ("Aviation & Airline Sales", "/Abu%20Dhabi%2012.jpeg"),
+    "hospitality": ("Hotel & Resort Sales", "/hero-infinity-pool.png"),
+    "destinations": ("Destinations & Travel Trade", "/hero-beach-resort.png"),
+    "distribution": ("Distribution & Travel Technology", "/Dubai%20modern.jpg"),
+    "trade": ("Market Entry & Partnerships", "/business-professionals-networking.jpg"),
 }
 
+FORMAT_DETAILS = {
+    "airline-gsa": ("Brief the mandate by route", "Start with the flights UAE agents can actually sell. Set out target origins, fare availability and high-priority accounts for each route. Agree who owns post-booking support and how agency activity is reconciled against flown revenue."),
+    "cargo-gsa": ("Define which freight your team can accept", "Give the sales team a lane sheet with capacity, acceptance restrictions, cut-offs and exceptions. Label the freight that needs a special handling review. Agree who can release space and who resolves booking changes."),
+    "hotel-sales-representation": ("Give each account a reason to book", "A hotel with weekday availability can brief local corporate buyers on eligible rates and booking paths. A hotel with weekend gaps can present a separate leisure or group offer. Give the sales team a calendar showing which dates have room to sell."),
+    "hospitality-representation": ("Keep portfolio sales accountable at property level", "Agree a commercial objective for each property and publish a shared account plan. When two hotels fit the same brief, define how the sales team will decide which property to present and how both hotels will see the result."),
+    "dmc-representation": ("Send a quote a buyer can use", "Start with one sample itinerary for a realistic party size. Give sellers the operating dates, net pricing basis, languages, exclusions and provisional hold rules. Show how the buyer can get an updated quote when the party size changes."),
+    "tourism-board-representation-in-the-middle-east": ("Link visibility to product readiness", "Start by confirming which experiences operators can contract and deliver at the desired time of year. Use that inventory to shape trade training, co-op campaigns and meetings. Ask participating partners to confirm when each product becomes bookable."),
+    "resort-representation": ("Build an offer around available rooms", "For a quieter shoulder period, pair available room categories with transfer options, meal plans and clear family occupancy. Confirm which inclusions are guaranteed at the proposed rate and who can approve a sale outside the standard terms."),
+    "mice-representation": ("Give planners an offer they can compare", "Put maximum capacities, setup styles, room blocks, transport times and contingency options into a single brief. Capture whether the enquiry is exploratory or has a confirmed date, decision-maker and budget before reserving inventory."),
+    "bedbank-marketing-and-distribution": ("Qualify the buyer before sharing inventory", "Check how the account acquires users, where rates may appear and whether affiliates can access them. Start with a controlled range of eligible properties and define who investigates discrepancies before opening the full inventory."),
+    "travel-tech-market-entry": ("Design a pilot around a real workflow", "Choose buyers with an identified operational problem and an implementation lead. Agree who supplies test data, which integrations are essential and what successful adoption looks like before the first demo."),
+    "airline-route-launch-marketing-in-the-middle-east": ("Brief sellers when the product is ready", "Confirm the saleable schedule, sales channels and connection options with the airline before issuing an agent brief. Track the first agency transactions and review questions about changes and availability while the route is still building demand."),
+    "b2b-travel-roadshow-planning": ("Build the meeting calendar around buyer fit", "Collect each buyer’s product interests, source markets and planned decision dates. Match them to relevant suppliers and assign a meeting owner to record what was agreed, who will follow up and by when."),
+    "arabian-travel-market-representation": ("Give the stand a commercial job", "Separate pre-booked account meetings from walk-in discovery. Brief the stand team on product eligibility, priorities and the minimum information needed to qualify a lead. Schedule follow-up before the show opens."),
+    "airline-gsa-selection": ("Score the shortlist", "Request an account coverage sample, a list of competing mandates and one reporting example from every bidder. Score each against your priority routes before comparing fees."),
+    "hotel-representation-selection": ("Review the portfolio overlap", "Ask each bidder which comparable properties it already represents, how accounts are allocated and whether house accounts are excluded from commission."),
+    "in-house-vs-hotel-representation": ("Compare coverage and control", "An employee can own a deeper local account relationship and internal reporting. An external team can cover multiple markets with an agreed mandate. Include hiring time, agency travel and house-account exclusions in the same cost model."),
+    "gsa-vs-gssa": ("Ask who owns each sale", "Passenger work typically centres on travel sellers and fare access. Freight work centres on forwarders, shipment acceptance and capacity. Use the actual contract to determine which support activities are included."),
+    "bedbank-vs-ota": ("Compare the same booking", "Start with the same dates and room type. Subtract commission from the OTA selling rate and compare it with the negotiated wholesale net. Track who can resell the rate and who handles discrepancies."),
+    "airline-gsa-reporting": ("Suggested reporting columns", "Reporting period, point of sale, route, agency, tickets issued, refunds, flown revenue, next action and action owner. Reconcile ticketing and settlement sources before calculating performance."),
+    "hotel-representation-reporting": ("Suggested reporting columns", "Account, source market, booking ID, stay dates, room nights, cancellation date, net room revenue and house-account flag. Tie recognition to the agreed stay or settlement period."),
+    "tourism-campaign-measurement": ("Suggested reporting columns", "Partner, market, campaign activity, itinerary listing, referral URL, referral count and reporting period. Record bookings separately when a partner confirms them."),
+    "gsa-proposal-brief": ("Copy this RFP outline", "Territory and route scope. Required agency and distribution coverage. Proposed team and conflicts. Operating and escalation handover. Fee basis and exclusions. Reporting requirements. Launch timetable and sign-off owners."),
+    "abu-dhabi-travel-trade-directory": ("Start with official sources", "Use Experience Abu Dhabi for the official destination and visitor ecosystem and the Abu Dhabi Chamber for business information. Verify each organisation’s B2B contact and contracting role directly."),
+    "gcc-outbound-campaign-calendar": ("Build backwards from departure", "Set three planning dates for every travel period. Confirm inventory before publishing, activate trade partners while the product is bookable, and stop promotion before the latest workable booking date."),
+    "abu-dhabi-outbound-demand": ("Use comparable evidence", "Set one geography and lookback window. Record the dates and coverage for each series. Use your enquiry and trade data to test whether search interest leads to qualified conversations."),
+    "gcc-luxury-traveller-research": ("Ask about real enquiries", "Ask an advisor to reconstruct a recent booking: who travelled, which options they rejected, what nearly stopped the sale and which detail secured it. Record separate patterns for families and couples."),
+    "auh-route-market-research": ("Distinguish capacity from demand", "A published schedule documents available service. Test likely sales with agency interviews and your own point-of-sale evidence before treating capacity or connections as demand."),
+}
 
-def buyer_brief(slug):
-    brief = BUYER_BRIEFS.get(slug)
-    if brief is None:
-        return ""
-    heading, copy = brief
-    return (
-        '<section class="section" aria-labelledby="buyer-brief-title"><div class="wrap two-col">'
-        f'<h2 class="heading" id="buyer-brief-title">{escape(heading)}</h2>'
-        f'<div class="service-copy"><p>{escape(copy)}</p></div></div></section>\n'
+RELATED = {
+    "airline-gsa": ("airline-gsa-selection", "airline-gsa-reporting", "gsa-proposal-brief"),
+    "hotel-sales-representation": ("hotel-representation-selection", "hotel-representation-reporting", "hotel-corporate-account-development"),
+    "tourism-board-representation-in-the-middle-east": ("tourism-campaign-measurement", "destination-coop-marketing", "tourism-board-trade-training"),
+    "representation-cost-calculator": ("airline-gsa-commission", "airline-gsa-selection", "gsa-proposal-brief"),
+}
+
+def calculator():
+    fields = (
+        ("branch-monthly", "Internal branch monthly cost (AED)", ""),
+        ("branch-setup", "Internal branch setup cost (AED)", ""),
+        ("agency-monthly", "Monthly representation retainer (AED)", ""),
+        ("agency-setup", "Representation setup cost (AED)", ""),
+        ("revenue", "Annual commissionable sales (AED)", ""),
+        ("commission", "Commission rate (%)", ' max="100"'),
     )
-
+    inputs = "".join(f'<label>{label}<input name="{name}" type="number" min="0" step="0.01"{limit} required></label>'
+                     for name, label, limit in fields)
+    return (f'<form id="cost-calculator" class="cost-calculator">{inputs}'
+            '<button class="btn btn-gold">Compare annual costs</button>'
+            '<output aria-live="polite"></output></form>'
+            f'<script src="{HUB}cost-calculator.js" defer></script>')
 
 def url(topic):
     return HUB + topic["slug"] + "/"
 
 
 def list_links(topics):
-    links = (f'<li><a href="{url(topic)}">{escape(topic["heading"])}</a></li>'
+    links = (f'<li><a href="{url(topic)}">{escape(topic.get("title") or topic["heading"])}</a></li>'
              for topic in topics)
     return '<ul class="service-links">' + "\n".join(links) + "</ul>"
 
@@ -111,50 +94,64 @@ def replace_block(document, label, body, before):
     return document.replace(before, block + before, 1)
 
 
-def directory(topics):
+def directory(topics, legacy):
     navigation = "".join(f'<a href="#{key}">{escape(label)}</a>'
-                         for key, label in GROUPS.items())
+                         for key, (label, _) in GROUPS.items())
     sections = "".join(
         f'<div class="directory-group" id="{key}"><h3>{escape(label)}</h3>'
         f'{list_links(t for t in topics if t["cluster"] == key)}</div>'
-        for key, label in GROUPS.items()
+        for key, (label, _) in GROUPS.items()
     )
     return f"""<section class="section cream" id="services" aria-labelledby="services-title">
 <div class="wrap directory">
-<h2 class="heading" id="services-title">Explore Abu Dhabi <em>services.</em></h2>
-<p>Find trade representation, distribution and marketing services for airlines, hotels, resorts, DMCs, tourism boards and bedbanks.</p>
+<h2 class="heading" id="services-title">Find your Abu Dhabi <em>market entry point.</em></h2>
+<p>Explore trade sales, market entry and distribution for aviation, hospitality and destination brands.</p>
 <nav class="directory-nav" aria-label="Service categories">{navigation}</nav>
 {sections}
+<div id="agency"><span id="representation"></span><span id="digital"></span><span id="studio"></span>
+<details class="directory-group"><summary>Marketing, digital and creative services</summary>{list_links(legacy)}</details>
+</div>
 </div></section>"""
 
 
 def page(topic, related):
-    heading, tagline, approach, deliverable = (
-        topic[key] for key in ("heading", "tagline", "approach", "deliverable")
+    title, tagline, approach, audience = (
+        topic[key] for key in ("title", "tagline", "action", "audience")
     )
-    title = heading + " | Koonafa Global"
-    desc = tagline + ". " + deliverable + " from Koonafa Global."
+    heading = title
+    spec = topic["format"]
+    service = spec in {"Service Page", "Event Landing Page"}
+    intro = f"{audience}."
+    desc = f"{tagline}. For {audience[0].lower() + audience[1:]}."
     canonical = HOST + url(topic)
     group = topic["cluster"]
-    area = {
-        3: "United Arab Emirates", 14: "Gulf Cooperation Council",
-        18: "Middle East", 22: "Middle East", 23: "Gulf Cooperation Council",
-        24: "Middle East", 27: "Dubai, United Arab Emirates",
-        31: "Middle East", 38: "Middle East", 44: "Middle East",
-    }.get(topic["number"], "Abu Dhabi, United Arab Emirates")
+    label, image = GROUPS[group]
+    whatsapp = "https://wa.me/919172712982?text=" + quote(f"Hello Koonafa Global, I’d like to discuss {heading}.")
     crumbs = [("Global", "/global"), ("UAE Markets", REGION), ("Abu Dhabi", HUB), (heading, url(topic))]
+    page_node = {"@type": "WebPage", "@id": canonical, "name": title, "url": canonical,
+                 "description": desc, "inLanguage": "en"}
     schema = {
         "@context": "https://schema.org",
-        "@graph": [
-            {"@type": "Service", "name": heading, "url": canonical,
-             "description": approach, "areaServed": {"@type": "Place", "name": area},
-             "provider": {"@type": "Organization", "name": "Koonafa Global", "url": HOST + "/global"}},
+        "@graph": [page_node,
             {"@type": "BreadcrumbList", "itemListElement": [
-                {"@type": "ListItem", "position": number, "name": label, "item": HOST + link}
-                for number, (label, link) in enumerate(crumbs, 1)
+                {"@type": "ListItem", "position": number, "name": crumb, "item": HOST + link}
+                for number, (crumb, link) in enumerate(crumbs, 1)
             ]},
         ],
     }
+    if service:
+        schema["@graph"].append(
+            {"@type": "Service", "name": heading, "url": canonical, "description": approach,
+             "provider": {"@type": "Organization", "name": "Koonafa Global", "url": HOST + "/global"}})
+    if spec == "Calculator":
+        extra = calculator()
+    elif topic["slug"] in FORMAT_DETAILS:
+        h2, copy = FORMAT_DETAILS[topic["slug"]]
+        extra = f'<h3>{escape(h2)}</h3><p>{escape(copy)}</p>'
+        if spec == "Directory":
+            extra += '<p><a href="https://visitabudhabi.ae/">Experience Abu Dhabi</a> · <a href="https://www.abudhabichamber.ae/">Abu Dhabi Chamber</a></p>'
+    else:
+        extra = ""
     breadcrumb = '<span aria-hidden="true">/</span>'.join(
         f'<a href="{link}">{label}</a>' for label, link in crumbs[:-1]
     ) + '<span aria-hidden="true">/</span><span aria-current="page">' + escape(heading) + '</span>'
@@ -194,69 +191,151 @@ def page(topic, related):
 </div></header>
 <main id="main">
 <section class="hero service-hero" aria-labelledby="page-title">
-<img class="hero-photo" src="{IMAGE}" alt="" fetchpriority="high" decoding="async">
+<img class="hero-photo" src="{image}" alt="" fetchpriority="high" decoding="async">
 <div class="wrap hero-body"><nav class="crumb" aria-label="Breadcrumb">{breadcrumb}</nav>
-<p class="eyebrow">{escape(GROUPS[group])}</p>
+<p class="eyebrow">{escape(label)}</p>
 <h1 id="page-title">{escape(heading)}</h1>
-<p class="hero-tag">{escape(tagline)}.</p>
-<div class="btns"><a class="btn btn-gold" href="{contact}">Discuss Your Brief</a><a class="btn btn-light" href="#scope">Explore the Service</a></div>
+<p class="hero-tag">{escape(tagline)}</p>
+<p class="hero-lead">{escape(intro)}</p>
+<div class="btns"><a class="btn btn-gold" href="{whatsapp}">Discuss on WhatsApp</a><a class="btn btn-light" href="#scope">{"See the Scope" if service else "Open the " + spec}</a></div>
 </div></section>
 <section class="section" id="scope"><div class="wrap two-col">
-<h2 class="heading">How we can <em>help.</em></h2>
-<div class="service-copy"><p>{escape(approach)}</p><dl><dt>Typical deliverables</dt><dd>{escape(deliverable)}.</dd></dl>
-<dl><dt>What to measure</dt><dd>{escape(topic["measurement"])}.</dd></dl></div>
+<h2 class="heading">{escape("What to scope" if service else spec)}</h2>
+<div class="service-copy"><p>{escape(approach)}.</p>
+{extra}
+<dl><dt>{"What to measure" if service else "What to check"}</dt><dd>{escape(topic["metric"])}.</dd></dl></div>
 </div></section>
-{buyer_brief(topic["slug"])}<section class="section cream"><div class="wrap">
-<h2 class="heading">Related <em>services.</em></h2>
+<section class="section cream"><div class="wrap">
+<h2 class="heading">Related <em>topics.</em></h2>
 {list_links(related)}
-<div class="crosslinks"><a href="{HUB}#{group}">Explore {escape(GROUPS[group])}</a></div>
+<div class="crosslinks"><a href="{HUB}#{group}">Explore {escape(label)}</a></div>
 </div></section>
 <section class="callout" id="contact"><div class="wrap callout-inner">
-<div><h2>Tell us about <em>your brief.</em></h2><p>Share your target audience, market and timeline so we can scope the work.</p></div>
+<div><h2>Tell us about <em>your brief.</em></h2><p>Share your product, target buyers and timeline. Our team can discuss the scope with you.</p></div>
 <a class="btn" href="{contact}">Hello@koonafa.com</a></div></section>
 </main>
 <footer class="service-footer"><div class="wrap">
 <a class="brand" href="/global">KOONAFA</a><p>Bespoke Craftsmanship. Global Reach.</p>
-<nav class="crosslinks" aria-label="Footer navigation"><a href="/global">Global Services</a><a href="{REGION}">UAE Markets</a><a href="{HUB}#services">Abu Dhabi Services</a><a href="/About">About Us</a></nav>
+<nav class="crosslinks" aria-label="Footer navigation"><a href="/global">Global Services</a><a href="{REGION}">UAE Markets</a><a href="{HUB}#services">Abu Dhabi Services</a><a href="/About">About Us</a><a href="/reports-and-resources/">Reports &amp; Resources</a></nav>
 </div></footer>
 </body></html>
 """
 
 
-def build():
-    with (ROOT / "config/abu-dhabi-topics.tsv").open(newline="", encoding="utf-8") as source:
-        topics = list(csv.DictReader(source, delimiter="\t"))
-    if len(topics) != 100 or len({url(topic) for topic in topics}) != 100:
-        raise ValueError("Expected 100 unique Abu Dhabi service URLs")
-    for idx, topic in enumerate(topics, 1):
-        topic["number"] = idx
+def read_tsv(name):
+    with (ROOT / "config" / name).open(newline="", encoding="utf-8") as source:
+        return list(csv.DictReader(source, delimiter="\t"))
 
+
+def write_redirect(source, target):
+    path = ROOT / source.strip("/") / "index.html"
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(f"""<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Abu Dhabi | Koonafa Global</title>
+<meta name="robots" content="noindex,follow">
+<link rel="canonical" href="{HOST}{target}">
+<meta http-equiv="refresh" content="0;url={target}">
+</head><body><main><p><a href="{target}">Continue to the Abu Dhabi page</a></p></main></body></html>
+""", encoding="utf-8")
+
+
+def write_planning_files(topics):
+    matrix = [
+        "# Abu Dhabi SEO and Google Ads keyword map",
+        "",
+        "100 English-language B2B landing pages, ordered by commercial and transactional relevance.",
+        "Monthly search volume is pending a dated Google Ads Keyword Planner export. The supplied brief contained estimated ranges, which were excluded from the metrics column.",
+        "",
+        "| Page # | Primary Target Keyword | Monthly Search Volume | Search Intent | SEO Title Tag (<60 chars) | Conversion Tagline (Hero Subtitle) | Page Format |",
+        "| ---: | --- | --- | --- | --- | --- | --- |",
+    ]
+    for number, topic in enumerate(topics, 1):
+        matrix.append(f'| {number} | [{topic["keyword"]}]({HOST}{url(topic)}) | Pending | {topic["intent"]} | {topic["title"]} | {topic["tagline"]} | {topic["format"]} |')
+    matrix.extend([
+        "", "## Keyword Planner settings", "",
+        "Run English Google Search history for the most recent 12 complete months. Export Abu Dhabi and UAE runs separately. If evaluating Saudi Arabia, Qatar, Kuwait, Oman or Bahrain, keep each market in its own export.",
+        "Capture average monthly searches, competition and low/high top-of-page bids with date range, geography and currency. Google groups close variants in historical volume. Record their common bucket once.",
+        "The PPC CSV proposes one landing page per intent and exact-match starting keywords for transactional terms. Review commercial terms for a separate test and leave informational pages out of paid targeting. The match types and negative phrases are recommendations for setup. No campaign was created.",
+        "",
+        "## URL ownership", "",
+        "The numbered matrix covers the new Abu Dhabi B2B directory. Existing marketing, digital and creative URLs are still linked from a separate directory section. Superseded pages with substantially the same intent have permanent redirects.",
+        "The existing canonical hub is /global/UAE/abu-dhabi/. The requested /global/UAE/abudhabi alias forwards to it.",
+    ])
+    (ROOT / "docs/ABU_DHABI_100_SEO_PAGES.md").write_text("\n".join(matrix) + "\n", encoding="utf-8")
+    negatives = {
+        "aviation": "flight status; air hostess jobs; pilot jobs; cheap flights",
+        "hospitality": "hotel jobs; cheap hotels; hotel booking deals; housekeeping jobs",
+        "destinations": "tour packages for families; visa application; city tour booking",
+        "distribution": "job vacancy; consumer app login; cracked software",
+        "trade": "internship; job vacancy; tourist visa application",
+    }
+    with (ROOT / "docs/ABU_DHABI_PPC_MAP.csv").open("w", newline="", encoding="utf-8") as out:
+        writer = csv.writer(out, lineterminator="\n")
+        writer.writerow(("Page #", "Campaign", "Ad group", "Primary keyword", "Close variants",
+                         "Search intent", "Activation", "Suggested match", "Final URL",
+                         "Negative phrase candidates", "Avg monthly searches", "Competition", "Top of page bid low", "Top of page bid high"))
+        for number, topic in enumerate(topics, 1):
+            intent = topic["intent"]
+            paid = intent != "Informational"
+            writer.writerow((number, GROUPS[topic["cluster"]][0] if paid else "",
+                             topic["title"] if paid else "", topic["keyword"], topic["variants"],
+                             intent, {"Transactional": "First test", "Commercial": "Separate evaluation test",
+                                      "Informational": "Organic only"}[intent],
+                             {"Transactional": "Exact", "Commercial": "Exact first; evaluate phrase separately",
+                              "Informational": ""}[intent],
+                             HOST + url(topic), negatives[topic["cluster"]] if paid else "", "", "", "", ""))
+
+
+def build():
+    topics = read_tsv("abu-dhabi-search-map.tsv")
+    by_slug = {t["slug"]: t for t in topics}
+    aliases = {t["old"]: t["new"] for t in read_tsv("abu-dhabi-aliases.tsv")}
+    for key in ("slug", "keyword", "title", "tagline", "action"):
+        if len(topics) != 100 or len({t[key].casefold() for t in topics}) != 100:
+            raise ValueError(f"Expected 100 unique Abu Dhabi values for {key}")
+    if any(len(t["title"]) >= 60 or len(t["tagline"].split()) >= 12 for t in topics):
+        raise ValueError("Abu Dhabi title or tagline exceeds its length limit")
     for topic in topics:
-        match = next((group for group in RELATED if topic["number"] in group), ())
-        preferred = [topics[number - 1] for number in match]
-        neighbours = sorted((t for t in topics if t["cluster"] == topic["cluster"]),
-                            key=lambda t: abs(t["number"] - topic["number"]))
-        related = []
-        for other in preferred + neighbours:
-            if other != topic and other not in related:
-                related.append(other)
+        preferred = [by_slug[slug] for slug in RELATED.get(topic["slug"], ())]
+        peers = [t for t in topics if t["cluster"] == topic["cluster"] and t != topic and t not in preferred]
         path = ROOT / url(topic).strip("/") / "index.html"
         path.parent.mkdir(parents=True, exist_ok=True)
-        path.write_text(page(topic, related[:3]), encoding="utf-8")
+        path.write_text(page(topic, (preferred + peers)[:3]), encoding="utf-8")
 
+    alias_path = REGION + "abudhabi"
+    redirects = [f"{alias_path}{suffix} {HUB} 301" for suffix in ("", "/", "/index.html")]
+    write_redirect(alias_path, HUB)
+    for old, new in aliases.items():
+        if old in by_slug or new not in by_slug:
+            raise ValueError(f"Invalid Abu Dhabi alternate route {old} -> {new}")
+        source = HUB + old
+        target = url(by_slug[new])
+        redirects.extend(f"{source}{suffix} {target} 301" for suffix in ("", "/", "/index.html"))
+        write_redirect(source, target)
+    rules = ROOT / "_redirects"
+    rule_text = rules.read_text(encoding="utf-8")
+    label = "# ABU DHABI KEYWORD ALIASES"
+    start, end = label + " START", label + " END"
+    block = start + "\n" + "\n".join(redirects) + "\n" + end + "\n"
+    if start in rule_text:
+        rule_text = re.sub(re.escape(start) + r".*?" + re.escape(end) + r"\n?", lambda _: block, rule_text, flags=re.S)
+    else:
+        rule_text = rule_text.split(label, 1)[0].rstrip() + "\n\n" + block
+    rules.write_text(rule_text, encoding="utf-8")
+
+    legacy = [t for t in read_tsv("abu-dhabi-topics.tsv")
+              if t["slug"] not in by_slug and t["slug"] not in aliases]
     hub = HUB_FILE.read_text(encoding="utf-8")
-    stylesheet = f'<link rel="stylesheet" href="{HUB}services.css">'
-    hub = replace_block(hub, "ABU DHABI SERVICE CSS", stylesheet, "</head>")
-    hub = replace_block(hub, "ABU DHABI SERVICE DIRECTORY", directory(topics),
+    hub = replace_block(hub, "ABU DHABI SERVICE DIRECTORY", directory(topics, legacy),
                         '<section class="callout" id="contact">')
-    hub = hub.replace('<a href="#expertise">Expertise</a>', '<a href="#services">Services</a>')
-    hub = hub.replace('href="#expertise">Explore Abu Dhabi', 'href="#services">Explore Abu Dhabi Services')
     HUB_FILE.write_text(hub, encoding="utf-8")
 
     sitemap = ROOT / "sitemap.xml"
-    entries = "\n".join(f"  <url><loc>{HOST}{url(topic)}</loc></url>" for topic in topics)
+    entries = "\n".join(f"  <url><loc>{HOST}{url(topic)}</loc></url>" for topic in topics + legacy)
     xml = replace_block(sitemap.read_text(encoding="utf-8"), "ABU DHABI SERVICES", entries, "</urlset>")
     sitemap.write_text(xml, encoding="utf-8")
+    write_planning_files(topics)
 
 
 if __name__ == "__main__":
