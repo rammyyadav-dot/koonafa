@@ -1,3 +1,4 @@
+@import url("/contact-strip.css");
 @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Montserrat:wght@400;500;600&display=swap');
 /* The Global footer identity, isolated from individual page styles. */
 .kg-footer-system{display:block;position:relative;clear:both;width:100%;margin:0;padding:0;font-family:'Montserrat',Arial,sans-serif;font-size:14px;font-weight:400;line-height:1.9;letter-spacing:normal;text-align:left;color:#e8e8e8}
