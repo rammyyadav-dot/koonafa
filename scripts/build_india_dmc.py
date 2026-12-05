@@ -31,8 +31,8 @@ EXISTING = {
     80: "/india/tourism-and-trade-support/travel-operations/travel-agency-registration-and-licensing-india/",
 }
 SOURCES = {
-    13: ("https://www.incredibleindia.gov.in/en/itineraries/pan-india/traversing-the-golden-triangle", "Incredible India Golden Triangle itinerary"),
-    62: ("https://www.iata.org/en/services/accreditation/travel-tourism/", "IATA travel agency accreditation"),
+    13: ("https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/itineraries/pan-india/traversing-the-golden-triangle.html", "Incredible India Golden Triangle itinerary"),
+    62: ("https://www.iata.org/en/services/travel-agency-program/travel-agent-resources/", "IATA travel agency accreditation"),
     64: ("https://iato.in/", "Indian Association of Tour Operators"),
     87: ("https://indianvisaonline.gov.in/evisa/", "Indian Visa Online official e-Visa portal"),
 }
