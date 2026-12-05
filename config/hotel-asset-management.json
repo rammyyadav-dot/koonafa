@@ -1,0 +1,87 @@
+[
+  {
+    "market": "India",
+    "path": "/india/hotel-asset-management/",
+    "hub": "/india",
+    "region": "IN",
+    "tagline": "Give hotel owners a clearer view of operator performance",
+    "description": "Hotel asset management in India for hotel owners and developers. Scope owner representation, budget review, operator reporting and capital planning.",
+    "intro": "Koonafa Global helps owners define the oversight they need for a branded or independently operated hotel in India. The brief can start with an annual budget review, a pre-opening readiness assessment or a recurring owner reporting mandate.",
+    "sections": [
+      ["Build the owner’s reporting baseline", "Collect the operator’s budget, latest monthly statements, market segmentation and capital plan. Agree the definitions of gross operating profit, operating fees and cash flow used in reporting. Set a monthly close date and identify which variances need an owner decision."],
+      ["Assess demand around the property’s actual trading mix", "Review corporate accounts, domestic leisure, wedding blocks and banqueting separately where they matter. For example, compare realised event contribution after catering and incremental labour with the cost of committing guest rooms to the block. Assess repeatability before increasing the target."],
+      ["Prepare for opening or renovation", "Compare staff hiring, room availability, brand inspections and the sales launch calendar with funding and contractor milestones. Sequence room releases around confirmed readiness. For an operating hotel, compare phasing that keeps saleable rooms available with the cost of a larger closure."],
+      ["Agree what the operator and owner each approve", "Map report delivery, budget approvals, spending thresholds and escalation owners to the hotel management agreement. Where a contractual interpretation or tax treatment needs review, route it to the owner’s appointed counsel or tax advisers."]
+    ],
+    "steps": ["Share the property type, operator arrangement, operating stage and your top decision.", "Use a representative budget and monthly report to identify reporting or performance gaps.", "Agree deliverables, review cadence and an action register before ongoing work begins."],
+    "faq": [["Can you review an existing branded hotel?", "A brief can cover an existing managed, franchised or independent property. The material needed depends on the operating model and the owner's access to operator reporting."], ["Can the brief start before opening?", "Yes. A pre-opening review can compare budget readiness, staged room releases, staffing, reporting and sales milestones with the planned opening sequence."]]
+  },
+  {
+    "market": "UAE",
+    "path": "/global/UAE/hotel-asset-management/",
+    "hub": "/global/UAE/",
+    "region": "AE",
+    "tagline": "Give every hotel in your portfolio accountable oversight",
+    "description": "Hotel asset management in the UAE for owners and portfolios. Scope operator oversight, comparable reporting, budget reviews and capital priorities.",
+    "intro": "Koonafa Global helps owners structure hotel asset oversight across UAE properties and operators. A portfolio brief establishes a consistent reporting and decision process while keeping hotel budgets, operating models and capital requirements visible property by property.",
+    "sections": [
+      ["Make operator reports comparable", "Use a common reporting calendar and agree department, fee and capital definitions across properties. Reconcile differences between operator reports before aggregating results. Keep operated, leased and franchised assets identifiable so ownership teams can interpret the same metric correctly."],
+      ["Review budgets and owner cash requirements together", "Compare revenue assumptions, staffing, distribution costs and operating fees with the latest forecast. Review how timing changes affect capital commitments and reserve balances. Record which decisions relate to the hotel operating budget and which require separate owner approval."],
+      ["Prioritise capital across the portfolio", "Maintain a single register of proposed work with cost, timing, business reason and impact on available rooms. Give urgent repairs, brand-mandated programmes and discretionary projects separate decision criteria. Record alternatives and approval dates for each asset."],
+      ["Set a portfolio escalation process", "Agree when the property team should raise material deviations and who can request a recovery plan. Use a monthly owner pack and a quarterly portfolio review to separate property-specific issues from shared supplier, technology or operator-level trends."]
+    ],
+    "steps": ["Select one comparable asset or a sample across operators.", "Reconcile budget, operator reporting and proposed capital decisions into one review format.", "Agree which metrics can be rolled up and which owner approvals stay at property level."],
+    "faq": [["Can one review cover hotels across multiple emirates?", "Yes. Portfolio oversight can share report definitions and sign-off cadence, with individual hotels keeping the operating assumptions, agreements and approval rules that apply to them."], ["Which documents help with a portfolio review?", "A property list, operating model by asset, latest budgets and forecasts, a sample operator report and funded or proposed capital projects are enough to start a scope discussion."]]
+  },
+  {
+    "market": "Dubai",
+    "path": "/global/UAE/dubai/hotel-asset-management/",
+    "hub": "/global/UAE/dubai/",
+    "region": "AE",
+    "tagline": "Test Dubai hotel performance beyond peak trading dates",
+    "description": "Hotel asset management in Dubai for hotel and serviced apartment owners. Review operator performance, event demand, channel costs and refurbishment plans.",
+    "intro": "A Dubai hotel may make budget during an exhibition week while losing margin on ordinary dates. Koonafa Global can help owners scope a review of the demand, operating costs and capital choices behind reported performance.",
+    "sections": [
+      ["Separate event performance from the underlying trend", "Compare event weeks, normal weekdays and leisure weekends separately. Check what room blocks displaced, whether higher rates translated into stronger net revenue and whether staffing or service costs rose as expected. Use a like-for-like baseline when event timing moves between months."],
+      ["Review channel costs and apartment economics", "Compare stayed revenue net of hotel-funded discounts and commissions by channel. For hotel apartments, review length of stay, housekeeping frequency and inclusions by rate plan. Compare longer stays with realistic alternative demand for the same units and dates."],
+      ["Sequence refurbishment around sellable inventory", "Compare the planned capital benefit with the number of room nights lost during works. Ask for alternative staging, floor closure assumptions and lead times. Put handover readiness and dates with high sales commitments on the same decision schedule."],
+      ["Make operator variance reviews actionable", "Ask for a bridge from budget to actual covering rate, occupancy, channel mix and departmental costs. Assign an operator owner for each corrective action and agree when results will be checked. Record when an issue needs a separate owner decision on funding or scope."]
+    ],
+    "steps": ["Share the property, operating model and a recent event and non-event trading period.", "Review the drivers behind profit variances and exposed refurbishment windows.", "Agree an action log that separates operator changes from owner approvals."],
+    "faq": [["Can the review include Dubai hotel apartments?", "Yes. An apartment brief can assess unit mix, length-of-stay profitability, housekeeping costs and refurbishment or replacement needs by category."], ["How do you compare event and normal dates?", "Use equivalent room types and revenue definitions, and examine group commitments, acquisition costs, labour and net contribution alongside occupancy."]]
+  },
+  {
+    "market": "Abu Dhabi",
+    "path": "/global/UAE/abu-dhabi/hotel-asset-management/",
+    "hub": "/global/UAE/abu-dhabi/",
+    "region": "AE",
+    "tagline": "Tie group demand and rate decisions to owner outcomes",
+    "description": "Hotel asset management in Abu Dhabi for owners of city hotels and resorts. Review group business, operator budgets, capital plans and owner reports.",
+    "intro": "Koonafa Global can help Abu Dhabi hotel owners scope oversight around the different economics of corporate and event business, city leisure and island resorts. The starting point is one reporting period and the decisions the owner needs to make.",
+    "sections": [
+      ["Test group and meeting contribution", "Review meeting space, catering and group room production together. Compare quoted room blocks with consumed room nights and reconcile concessions, comp rooms and late releases. Record what other demand was available before treating an event as incremental."],
+      ["Compare city and island trading separately", "Set a suitable group and weekday benchmark for city assets, and a family and leisure baseline for island properties. Review stay length, room and package inclusions and cancellations. Avoid using the same booking assumptions across different hotel formats without checking the property’s history."],
+      ["Link capital decisions to operational priorities", "Review proposals for meeting facilities, guest rooms and leisure amenities against maintenance needs, capacity and closure timing. Establish which work is essential to operating continuity, contractually required or a discretionary improvement."],
+      ["Create an owner pack that leads to decisions", "Show budget and forecast variances, group account contribution, capex milestones and operator actions in one pack. Identify each change that needs an owner approval. Set a review date for outstanding decisions rather than listing them indefinitely."]
+    ],
+    "steps": ["Share a recent monthly pack, the group calendar and the decision you need to make.", "Trace one group period and one leisure period through the property’s operating results.", "Agree a review rhythm for group performance, capital proposals and operator follow-up."],
+    "faq": [["Can the review examine conference-related room blocks?", "Yes. The scope can cover block release, pickup, function revenue and concessions together, provided the operator can supply the underlying group data."], ["Does an owner review change day-to-day operations?", "The mandate can define reporting, approval and escalation arrangements. The hotel operator remains responsible for running the property under its agreement."]]
+  },
+  {
+    "market": "Ras Al Khaimah",
+    "path": "/global/UAE/ras-al-khaimah/hotel-asset-management/",
+    "hub": "/global/UAE/ras-al-khaimah/",
+    "region": "AE",
+    "tagline": "Align resort profitability with the owner’s capital plan",
+    "description": "Hotel asset management in Ras Al Khaimah for resort owners. Review package margins, operating costs, capital priorities and operator performance.",
+    "intro": "For a coastal resort, room revenue is only part of the owner’s picture. Koonafa Global can help scope a review of meal plans, resort activities, staffing and capital scheduling using the costs and guest demand recorded at the property.",
+    "sections": [
+      ["Review contribution by meal plan and package", "Compare room-only and inclusive packages after meals, included activities, hotel-funded discounts and distribution fees. Check whether family occupancy and child entitlements match the cost assumptions in the budget. Compare realised margin across comparable arrival dates and stay lengths."],
+      ["Assess seasonal staffing and ancillary operations", "Review staffing, outlet hours and amenity usage for both busy and quieter periods. Compare a shoulder-season group or celebration with the incremental food, service and security hours it requires. Ask how forecast changes are reflected in roster and purchasing plans."],
+      ["Phase resort capital works around guest use", "List room, pool, dining and coastal facility works with expected closure periods and trade-offs. Check how each option affects room availability and guest entitlements, and include communications and replacements where an amenity closes. Assign funding and contractor oversight before dates are committed."],
+      ["Measure recovery after changes", "Agree how the operator will report package contribution, guest feedback and maintenance expenditure after a refurbishment or offer change. Review whether issues recur by building, outlet or package type. Use these results to put the next owner approvals in order."]
+    ],
+    "steps": ["Share resort room inventory, meal plans and the current capital programme.", "Compare results for one peak and one shoulder period, including package delivery costs.", "Agree the first owner decisions and how the operator will report progress."],
+    "faq": [["Can the review cover all-inclusive resort economics?", "Yes. A brief can compare stayed room revenue, guest mix, package entitlements and the costs of delivering included meals and activities."], ["Can you review a phased resort refurbishment plan?", "The review can link proposed work to available room nights, amenity closures, guest communication and funding milestones. Technical work remains with the appointed specialists."]]
+  }
+]

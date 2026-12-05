@@ -1,0 +1,5 @@
+.asset-steps { padding-left: 1.5rem; }
+.asset-steps li + li { margin-top: .65rem; }
+.asset-faq details { border-bottom: 1px solid var(--line); }
+.asset-faq summary { cursor: pointer; padding-block: .7rem; min-height: 44px; font-weight: 700; }
+.asset-faq p { margin-block: 0 1rem; }
