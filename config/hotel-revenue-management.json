@@ -1,0 +1,70 @@
+[
+  {
+    "market": "India",
+    "path": "/india/revenue-distribution/",
+    "hub": "/india",
+    "ota": "/india/revenue-distribution/ota-management/",
+    "tagline": "Price for real demand and protect stayed room revenue",
+    "description": "Hotel revenue management in India for independent hotels and resorts. Scope forecasting, pricing, group displacement and net distribution performance.",
+    "intro": "Koonafa Global helps hotel teams define who forecasts demand, approves room rates and manages availability across direct, OTA, corporate and travel-agent channels. Start with one property and the dates, segments or room types where a decision would make the most difference.",
+    "scope": [
+      ["Forecast around the property’s trading patterns", "Separate corporate weekdays, leisure weekends, wedding room blocks and other groups where relevant. Build a rolling view of on-the-books rooms, expected pickup and cancellation risk by stay date. Compare like weekdays and demand periods before assuming that a change reflects market growth."],
+      ["Check whether group business earns its room commitment", "Compare a wedding or meeting block against alternative room demand on the same dates. Include expected pickup, room release dates, function contribution and concessions. Decide when unsold rooms return to public inventory and who can approve an exception."],
+      ["Compare Indian OTA production with other booking paths", "Review routes to market such as MakeMyTrip, Goibibo, direct web, local travel agencies and corporate accounts where the property uses them. Match rate plans on taxes, inclusions and cancellation terms. Deduct the costs the hotel actually funds before comparing stayed contribution."],
+      ["Agree an operating rhythm with the hotel", "Set a forecast and pickup review, record rate decisions and escalate inventory mismatches to the named property or platform owner. Run one booking, change and cancellation test before rolling out new channel rules. Review net results after the stay period closes."]
+    ],
+    "workflow": ["Share recent pickup, stayed room revenue, booking channels and one need period.", "Review the baseline and agree price floors, channel eligibility and group acceptance rules.", "Pilot the agreed actions on selected dates, then assess stayed results before extending the scope."],
+    "faq": [["Can this cover an independent hotel without a revenue manager?", "A proposal can define which work Koonafa can support and which decisions stay with the hotel. Agree data access, approval rights and the review cadence at the start."], ["How does revenue management differ from OTA management?", "Revenue management guides pricing, forecasting and inventory decisions across the property. OTA management focuses on listings, availability, promotions and guest-facing terms inside online travel agencies."]]
+  },
+  {
+    "market": "UAE",
+    "path": "/global/UAE/hotel-revenue-management/",
+    "hub": "/global/UAE/",
+    "ota": "/global/UAE/hotel-ota-management/",
+    "tagline": "Align portfolio pricing, inventory and stayed revenue reporting",
+    "description": "Hotel revenue and distribution management in the UAE. Scope portfolio forecasts, rate controls, channel strategy and net revenue reporting.",
+    "intro": "For UAE hotel groups, a portfolio revenue plan needs shared reporting and local decision rights. Koonafa Global helps scope how properties will forecast demand, approve rate changes and allocate channels while keeping each hotel’s operating context visible.",
+    "scope": [
+      ["Make the portfolio’s data comparable", "Set shared definitions for on-the-books rooms, pickup, cancellations, stayed ADR and channel contribution. Split out properties with materially different room types, stay lengths, source markets or contracts. Check that a changed rate plan does not appear as demand growth when consolidating reports."],
+      ["Set pricing authority and market-specific exceptions", "Define minimum rate and discount approval levels with property teams. Give each property control over its local restrictions and sold-out dates within the agreed policy. Specify who can apply or reverse an override if a transfer, group or corporate account changes demand unexpectedly."],
+      ["Give every sales channel a portfolio role", "Map direct, OTA, travel agency, GDS and wholesale offers against their intended segments. Use net contribution and source-market reach to compare overlapping channels. Verify payment, cancellation and eligible resale rules before expanding an offer across multiple properties."],
+      ["Roll out in stages and review actual stays", "Test a rate and availability change on one property and two booking paths. Record confirmations, owner approvals and any guest-facing differences. Use a shared owner report to compare results after commissions, funded discounts and cancellations."]
+    ],
+    "workflow": ["Choose a representative hotel and share forecast, rates and channels for a recent comparable period.", "Agree portfolio-level metrics, rate approval limits and property-level exceptions.", "Test one pricing or allocation change, verify all affected channels and review stayed contribution."],
+    "faq": [["Can a UAE mandate cover multiple emirates?", "Yes. A portfolio scope can use common reporting definitions alongside property-specific forecasts, contracts, availability and price approvals."], ["Do hotels need to change their current systems?", "The initial review uses the tools and reports already available. Any integration or tool change should follow a documented gap, test plan and property decision."]]
+  },
+  {
+    "market": "Dubai",
+    "path": "/global/UAE/dubai/hotel-revenue-management/",
+    "hub": "/global/UAE/dubai/",
+    "ota": "/global/UAE/dubai/hotel-ota-management/",
+    "tagline": "Use event demand without giving away peak room revenue",
+    "description": "Hotel revenue and distribution management in Dubai. Review event pickup, group displacement, rate restrictions and net channel performance.",
+    "intro": "Dubai hotels can move from a corporate weekday to an exhibition peak and a leisure weekend in the same trading period. Koonafa Global can scope a pricing and distribution review that gives each demand pattern its own forecast, controls and success measures.",
+    "scope": [
+      ["Build pricing around confirmed demand windows", "Compare an exhibition period with comparable weekdays before setting a blanket rate increase. Look at on-the-books rooms, pickup by lead time, cancellation patterns and how competing room categories are actually available. Separate verified event dates from tentative demand assumptions."],
+      ["Price groups against expected displacement", "Before confirming an exhibition group, compare the offered net rate and expected pick-up with other demand that could book on the same dates. Include free rooms, meeting spend, release dates and the flexibility to put unsold rooms back online."],
+      ["Manage peak-date restrictions by channel", "Agree minimum-stay rules, room closures and reopen dates for the website and OTAs. Test an amendment crossing a restricted date, and examine where a member discount could stack on a peak arrival. Make sure a restriction reaches the intended rate plan before accepting related bookings."],
+      ["Measure stayed revenue and serviced-apartment yield", "Compare ADR and stayed net revenue by segment, with separate reporting for extended stays if applicable. Add commissions and promotional costs to the decision. Check operating costs and unfilled nights between longer stays before extending a discount or closing inventory."]
+    ],
+    "workflow": ["Share one event window, one normal period and the highest-volume booking channels.", "Review displaced group demand, room restrictions and the forecast for both periods.", "Pilot approved rate and inventory changes with the front desk and track net stayed performance."],
+    "faq": [["Can we review one exhibition period first?", "Yes. Bring the event dates, room block terms, pickup and current restrictions. Compare with a relevant period before choosing a release or pricing rule."], ["Can the review include Dubai serviced apartments?", "Yes. A brief can distinguish long-stay rates, one-off fees, vacancy between stays and OTA costs from a transient hotel-room model."]]
+  },
+  {
+    "market": "Abu Dhabi",
+    "path": "/global/UAE/abu-dhabi/hotel-revenue-management/",
+    "hub": "/global/UAE/abu-dhabi/",
+    "ota": "/global/UAE/abu-dhabi/hotel-ota-management/",
+    "tagline": "Balance group blocks, business demand and island leisure",
+    "description": "Hotel revenue and distribution management in Abu Dhabi. Review event blocks, island packages, forecasts and stayed net revenue by channel.",
+    "intro": "Abu Dhabi owner and revenue teams may need to balance capital-city meetings, corporate stays and island leisure. Koonafa Global can scope a revenue plan around your hotel’s actual room blocks, package terms and booking channels.",
+    "scope": [
+      ["Separate business and leisure demand forecasts", "Build one forecast for weekday corporate and meeting demand and a separate one for resort or family stays where applicable. Include lead time, cancellations and room type. Avoid transferring a city baseline to a property with different package inclusions or arrival patterns."],
+      ["Tie group release dates to saleable inventory", "Review an event block by room type, deposit milestones and pickup pace. Decide when rooms revert to public sale and how an extension affects remaining availability. Confirm the release on the property system and its highest-volume OTAs before assuming the dates are open."],
+      ["Evaluate resort packages after benefit costs", "Compare room-only, meal plans and packages including leisure activities on equivalent dates and occupancy. Account for child eligibility, redemption capacity, cancellations and the cost of providing benefits. Agree who verifies the public listing whenever a package condition changes."],
+      ["Review owner and operator decisions in one pack", "Report stayed contribution, room block pickup, package delivery costs and outstanding channel issues. Give each item a decision owner and review date. Use one event and one leisure period to test whether results justify changing room allocation or promotion funding."]
+    ],
+    "workflow": ["Share a group calendar, property mix and example leisure package.", "Review a block release and one package against the same booking and reporting standards.", "Agree who approves changes, who updates each channel and when the team compares stayed results."],
+    "faq": [["Can you assess meeting demand before we accept a group?", "The brief can compare expected group pickup, release dates, function contribution and concessions with alternative room demand for the same dates."], ["How should resort packages be benchmarked?", "Compare offers with the same occupancy and stay dates. Track room revenue and the real costs of meals or activities included in the offer."]]
+  }
+]
