@@ -31,3 +31,12 @@
 .cost-calculator button, .cost-calculator output { grid-column: 1 / -1; }
 .cost-calculator :focus-visible { outline: 2px solid var(--brown); outline-offset: 3px; }
 @media (max-width: 570px) { .cost-calculator { grid-template-columns: 1fr; } }
+
+.market-context {
+  margin-block: 1.5rem;
+  padding: clamp(1rem, 3vw, 1.75rem);
+  background: white;
+  border: 1px solid var(--line);
+}
+.market-context h3 { margin-top: 0; }
+.market-context a { text-decoration: underline; text-underline-offset: .2em; }

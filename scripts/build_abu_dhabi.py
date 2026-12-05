@@ -19,6 +19,10 @@ GROUPS = {
     "trade": ("Market Entry & Partnerships", "/business-professionals-networking.jpg"),
 }
 
+TOURISM_RESULTS = "https://www.mediaoffice.abudhabi/en/tourism/abu-dhabis-culture-and-tourism-sectors-delivered-strong-growth-in-2025-with-26m-visitors/"
+TOURISM_STRATEGY = "https://dct.gov.ae/en/who.we.are/tourism.strategy.2030.aspx?sp=true"
+INTENT_ORDER = {"Transactional": 0, "Commercial": 1, "Informational": 2}
+
 FORMAT_DETAILS = {
     "airline-gsa": ("Brief the mandate by route", "Start with the flights UAE agents can actually sell. Set out target origins, fare availability and high-priority accounts for each route. Agree who owns post-booking support and how agency activity is reconciled against flown revenue."),
     "cargo-gsa": ("Define which freight your team can accept", "Give the sales team a lane sheet with capacity, acceptance restrictions, cut-offs and exceptions. Label the freight that needs a special handling review. Agree who can release space and who resolves booking changes."),
@@ -106,6 +110,11 @@ def directory(topics, legacy):
 <div class="wrap directory">
 <h2 class="heading" id="services-title">Find your Abu Dhabi <em>market entry point.</em></h2>
 <p>Explore trade sales, market entry and distribution for aviation, hospitality and destination brands.</p>
+<aside class="market-context" aria-labelledby="tourism-demand-title">
+<h3 id="tourism-demand-title">Abu Dhabi tourism demand</h3>
+<p>Abu Dhabi reported 26.6 million visitors and 5.9 million hotel guests in 2025. India led international hotel source markets with 436,124 hotel guests, up 22% year over year. MICE attracted 2.2 million delegates. <a href="{TOURISM_RESULTS}">2025 tourism results</a></p>
+<p>Abu Dhabi’s Tourism Strategy 2030 targets 39.3 million annual visitors. Hotels can use the source-market figures to shortlist trade partners, then validate demand against their own bookings, need dates and net rates. <a href="{TOURISM_STRATEGY}">DCT Tourism Strategy 2030</a></p>
+</aside>
 <nav class="directory-nav" aria-label="Service categories">{navigation}</nav>
 {sections}
 <div id="agency"><span id="representation"></span><span id="digital"></span><span id="studio"></span>
@@ -121,8 +130,9 @@ def page(topic, related):
     heading = title
     spec = topic["format"]
     service = spec in {"Service Page", "Event Landing Page"}
-    intro = f"{audience}."
-    desc = f"{tagline}. For {audience[0].lower() + audience[1:]}."
+    intro = f"For {audience[0].lower() + audience[1:]}."
+    desc = f"{title}. {tagline}."
+    hero_action = "Discuss your brief" if service else "Read the " + spec.lower()
     canonical = HOST + url(topic)
     group = topic["cluster"]
     label, image = GROUPS[group]
@@ -197,12 +207,16 @@ def page(topic, related):
 <h1 id="page-title">{escape(heading)}</h1>
 <p class="hero-tag">{escape(tagline)}</p>
 <p class="hero-lead">{escape(intro)}</p>
-<div class="btns"><a class="btn btn-gold" href="{whatsapp}">Discuss on WhatsApp</a><a class="btn btn-light" href="#scope">{"See the Scope" if service else "Open the " + spec}</a></div>
+<div class="btns"><a class="btn btn-gold" href="{'#contact' if service else '#scope'}">{hero_action}</a><a class="btn btn-light" href="{whatsapp}">Ask on WhatsApp</a></div>
 </div></section>
 <section class="section" id="scope"><div class="wrap two-col">
 <h2 class="heading">{escape("What to scope" if service else spec)}</h2>
 <div class="service-copy"><p>{escape(approach)}.</p>
 {extra}
+<h3>{"What to prepare" if service else "How to use it"}</h3>
+<p>{escape(topic["deliverable"])}</p>
+<h3>{"How to review results" if service else "What to verify"}</h3>
+<p>{escape(topic["decision"])}</p>
 <dl><dt>{"What to measure" if service else "What to check"}</dt><dd>{escape(topic["metric"])}.</dd></dl></div>
 </div></section>
 <section class="section cream"><div class="wrap">
@@ -244,8 +258,8 @@ def write_planning_files(topics):
     matrix = [
         "# Abu Dhabi SEO and Google Ads keyword map",
         "",
-        "100 English-language B2B landing pages, ordered by commercial and transactional relevance.",
-        "Monthly search volume is pending a dated Google Ads Keyword Planner export. The supplied brief contained estimated ranges, which were excluded from the metrics column.",
+        "100 English-language B2B landing pages, ordered by search intent. Transactional pages come first, followed by commercial evaluation and informational pages.",
+        "Monthly search volume and a volume-based ranking are pending a dated Google Ads Keyword Planner export. The Abu Dhabi reference shows visitor and hotel demand. Those figures support the market context on the hub.",
         "",
         "| Page # | Primary Target Keyword | Monthly Search Volume | Search Intent | SEO Title Tag (<60 chars) | Conversion Tagline (Hero Subtitle) | Page Format |",
         "| ---: | --- | --- | --- | --- | --- | --- |",
@@ -254,12 +268,12 @@ def write_planning_files(topics):
         matrix.append(f'| {number} | [{topic["keyword"]}]({HOST}{url(topic)}) | Pending | {topic["intent"]} | {topic["title"]} | {topic["tagline"]} | {topic["format"]} |')
     matrix.extend([
         "", "## Keyword Planner settings", "",
-        "Run English Google Search history for the most recent 12 complete months. Export Abu Dhabi and UAE runs separately. If evaluating Saudi Arabia, Qatar, Kuwait, Oman or Bahrain, keep each market in its own export.",
-        "Capture average monthly searches, competition and low/high top-of-page bids with date range, geography and currency. Google groups close variants in historical volume. Record their common bucket once.",
+        "Run English Google Search history for December 2025 through November 2026. Export Abu Dhabi and UAE separately since the UAE total includes Abu Dhabi. Use separate exports for other GCC markets and for India when evaluating the source market. Start with the Primary keyword and Close variants columns in the PPC map.",
+        "Capture average monthly searches, competition and low/high top-of-page bids with date range, geography and currency. Google groups close variants in historical volume. Record their common bucket once. Keep the original export with the settings and preserve reported ranges as ranges. Sort by volume within each intent tier after import.",
         "The PPC CSV proposes one landing page per intent and exact-match starting keywords for transactional terms. Review commercial terms for a separate test and leave informational pages out of paid targeting. The match types and negative phrases are recommendations for setup. No campaign was created.",
         "",
         "## URL ownership", "",
-        "The numbered matrix covers the new Abu Dhabi B2B directory. Existing marketing, digital and creative URLs are still linked from a separate directory section. Superseded pages with substantially the same intent have permanent redirects.",
+        "Each row owns one primary keyword and its mapped variants. Brand, regional and product-specific pages can still overlap in Google results. Compare their Search Console queries and landing pages before reallocating any overlapping intent. Superseded Abu Dhabi aliases redirect to the selected canonical URLs.",
         "The existing canonical hub is /global/UAE/abu-dhabi/. The requested /global/UAE/abudhabi alias forwards to it.",
     ])
     (ROOT / "docs/ABU_DHABI_100_SEO_PAGES.md").write_text("\n".join(matrix) + "\n", encoding="utf-8")
@@ -288,14 +302,23 @@ def write_planning_files(topics):
 
 
 def build():
-    topics = read_tsv("abu-dhabi-search-map.tsv")
+    topics = sorted(read_tsv("abu-dhabi-search-map.tsv"), key=lambda topic: INTENT_ORDER[topic["intent"]])
     by_slug = {t["slug"]: t for t in topics}
     aliases = {t["old"]: t["new"] for t in read_tsv("abu-dhabi-aliases.tsv")}
-    for key in ("slug", "keyword", "title", "tagline", "action"):
+    for key in ("slug", "keyword", "title", "tagline", "action", "deliverable", "decision"):
         if len(topics) != 100 or len({t[key].casefold() for t in topics}) != 100:
             raise ValueError(f"Expected 100 unique Abu Dhabi values for {key}")
     if any(len(t["title"]) >= 60 or len(t["tagline"].split()) >= 12 for t in topics):
         raise ValueError("Abu Dhabi title or tagline exceeds its length limit")
+    keyword_owners = {}
+    for topic in topics:
+        for term in [topic["keyword"], *topic["variants"].split(";")]:
+            normalized = " ".join(term.casefold().split())
+            if not normalized:
+                continue
+            owner = keyword_owners.setdefault(normalized, topic["slug"])
+            if owner != topic["slug"]:
+                raise ValueError(f"Keyword assigned to both {owner} and {topic['slug']}: {term}")
     for topic in topics:
         preferred = [by_slug[slug] for slug in RELATED.get(topic["slug"], ())]
         peers = [t for t in topics if t["cluster"] == topic["cluster"] and t != topic and t not in preferred]
