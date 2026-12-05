@@ -1,0 +1,1002 @@
+[
+  {
+    "id": 2,
+    "category": "S",
+    "section": "services",
+    "slug": "ota-management-for-hotels",
+    "title": "OTA Management for Hotels",
+    "tagline": "Protect net revenue across every booking channel",
+    "lead": "Audit descriptions, occupancy rules, cancellation terms and rate plans across your properties.",
+    "test": "Rank channels by stayed room revenue after commission, hotel-funded discounts and cancellation costs."
+  },
+  {
+    "id": 120,
+    "category": "T",
+    "section": "technology",
+    "slug": "hotel-channel-manager-demo-checklist",
+    "title": "Hotel Channel Manager Demo Checklist",
+    "tagline": "Bring real operating scenarios to your demo",
+    "lead": "Ask the vendor to demonstrate a sold-out night, room move, reservation amendment and same-day stop-sell.",
+    "test": "Use your room and rate plan counts, then ask who investigates when an update fails."
+  },
+  {
+    "id": 260,
+    "category": "S",
+    "section": "services",
+    "slug": "ota-revenue-management",
+    "title": "OTA Revenue Management",
+    "tagline": "Make promotions earn their place",
+    "lead": "Identify need dates and compare member, mobile and market-specific offers before stacking discounts.",
+    "test": "Measure stayed net ADR, cancellation lag and displaced full-rate bookings against a matched baseline."
+  },
+  {
+    "id": 360,
+    "category": "S",
+    "section": "services",
+    "slug": "hotel-distribution-management",
+    "title": "Hotel Distribution Management",
+    "tagline": "Give every sales channel a clear role",
+    "lead": "Map OTA, direct, GDS and wholesale agreements across your portfolio, including point-of-sale restrictions.",
+    "test": "Assign ownership for allocations, blackout dates, exception handling and stop-sale confirmations."
+  },
+  {
+    "id": 1,
+    "category": "C",
+    "section": "technology",
+    "slug": "hotel-channel-manager-software",
+    "title": "Hotel Channel Manager Software",
+    "tagline": "Keep rates and availability aligned across channels",
+    "lead": "Identify which application owns availability and where bookings return.",
+    "test": "Confirm that the integration supports occupancy pricing, derived rates and restrictions in both directions."
+  },
+  {
+    "id": 39,
+    "category": "V",
+    "section": "platforms",
+    "slug": "axisrooms-channel-manager",
+    "title": "AxisRooms Channel Manager",
+    "tagline": "Validate inventory control before rollout",
+    "lead": "Map a room sold through two OTAs to the same inventory pool and test the last room.",
+    "test": "Ask AxisRooms to trace the booking and inventory update during the demo."
+  },
+  {
+    "id": 198,
+    "category": "V",
+    "section": "platforms",
+    "slug": "staah-max-channel-manager",
+    "title": "STAAH MAX Channel Manager",
+    "tagline": "Check how MAX fits a complex portfolio",
+    "lead": "Ask for a MAX walkthrough using multiple properties, room types and market-specific rate plans.",
+    "test": "Confirm which permissions and reports are shared across properties and which stay property-specific."
+  },
+  {
+    "id": 8,
+    "category": "C",
+    "section": "technology",
+    "slug": "best-channel-manager-for-hotels",
+    "title": "Best Channel Manager for Hotels",
+    "tagline": "Shortlist tools around daily hotel operations",
+    "lead": "Weight connected channels, support coverage, reservation handling and total ownership cost.",
+    "test": "Score each vendor on the same test property and channels before comparing demo results."
+  },
+  {
+    "id": 27,
+    "category": "V",
+    "section": "platforms",
+    "slug": "staah-channel-manager",
+    "title": "STAAH Channel Manager",
+    "tagline": "Check your daily OTA workflows in STAAH",
+    "lead": "Compare the product edition proposed for your property with STAAH MAX where multi-property controls matter.",
+    "test": "Ask for a walkthrough of restriction updates and record which channels accept minimum stays."
+  },
+  {
+    "id": 40,
+    "category": "V",
+    "section": "platforms",
+    "slug": "ezee-centrix-channel-manager",
+    "title": "eZee Centrix Channel Manager",
+    "tagline": "Check shared inventory across OTA room codes",
+    "lead": "Reconcile eZee Centrix room codes with your property system before linking promotions.",
+    "test": "Test a room closed in the PMS and confirm the closure on each connected channel."
+  },
+  {
+    "id": 126,
+    "category": "V",
+    "section": "platforms",
+    "slug": "stayflexi-channel-manager",
+    "title": "Stayflexi Channel Manager",
+    "tagline": "Check the handoff from distribution to operations",
+    "lead": "Walk through how an OTA reservation reaches the front desk and affects housekeeping availability.",
+    "test": "Amend an arrival date and verify both the reservation record and released room nights."
+  },
+  {
+    "id": 128,
+    "category": "C",
+    "section": "sales-channels",
+    "slug": "global-distribution-systems-for-hotels",
+    "title": "Global Distribution Systems for Hotels",
+    "tagline": "Evaluate agency demand before adding GDS",
+    "lead": "Model consortia, TMC and corporate demand by origin market, travel pattern and rate agreement.",
+    "test": "Compare agency commission, connectivity and participation fees with incremental stayed room revenue."
+  },
+  {
+    "id": 169,
+    "category": "V",
+    "section": "platforms",
+    "slug": "asiatech-channel-manager",
+    "title": "AsiaTech Channel Manager",
+    "tagline": "Validate OTA coverage for your source markets",
+    "lead": "Ask for the connection list that covers your actual domestic and inbound booking mix.",
+    "test": "Test a rate plan with breakfast and verify the inclusion displays consistently."
+  },
+  {
+    "id": 178,
+    "category": "V",
+    "section": "platforms",
+    "slug": "eglobe-channel-manager",
+    "title": "eGlobe Channel Manager",
+    "tagline": "Review allocation controls and change ownership",
+    "lead": "Separate inventory, derived prices and stop-sell permissions by staff role.",
+    "test": "Ask the vendor to audit a weekend closure and identify the user or system that applied it."
+  },
+  {
+    "id": 186,
+    "category": "V",
+    "section": "platforms",
+    "slug": "resavenue-channel-manager",
+    "title": "ResAvenue Channel Manager",
+    "tagline": "Check taxes and payment handling before launch",
+    "lead": "Ask which payment and tax fields pass between your booking engine, property system and channels.",
+    "test": "Reconcile one booking with the confirmation, settlement and front desk folio."
+  },
+  {
+    "id": 424,
+    "category": "C",
+    "section": "sales-channels",
+    "slug": "hotel-ota-list-and-selection-guide",
+    "title": "Hotel OTA List and Selection Guide",
+    "tagline": "Choose OTAs that reach your target guests",
+    "lead": "Compare global and regional OTAs by source market, booking window, cancellation behavior and property fit.",
+    "test": "Run a limited inventory test before expanding allocation, and compare stayed net revenue across channels."
+  },
+  {
+    "id": 7,
+    "category": "V",
+    "section": "platforms",
+    "slug": "siteminder-channel-manager",
+    "title": "SiteMinder Channel Manager",
+    "tagline": "Validate rates and restrictions across your OTA mix",
+    "lead": "Compare the SiteMinder connector list with the platforms you actually sell on.",
+    "test": "Run a rate-plan restriction on one room and compare the dates shown on each channel."
+  },
+  {
+    "id": 13,
+    "category": "C",
+    "section": "technology",
+    "slug": "pms-and-channel-manager-integration",
+    "title": "PMS and Channel Manager Integration",
+    "tagline": "Keep front desk and sales data aligned",
+    "lead": "Decide which system owns room types, reservations, rate plans and closures.",
+    "test": "Trace an amendment, cancellation and same-day extension through both systems."
+  },
+  {
+    "id": 14,
+    "category": "C",
+    "section": "technology",
+    "slug": "free-channel-managers-for-hotels",
+    "title": "Free Channel Managers for Hotels",
+    "tagline": "Spot the limits before you commit",
+    "lead": "Check room and channel caps, reservation support, availability rules and restrictions on exports.",
+    "test": "Run a test booking and cancellation before relying on a free tier for a saleable room."
+  },
+  {
+    "id": 16,
+    "category": "V",
+    "section": "platforms",
+    "slug": "cloudbeds-channel-manager",
+    "title": "Cloudbeds Channel Manager",
+    "tagline": "Trace reservations from OTA to front desk",
+    "lead": "Ask how a booking amendment updates the calendar, guest record and room allocation.",
+    "test": "Test a reservation with extra occupants and reconcile the price carried into the front desk view."
+  },
+  {
+    "id": 24,
+    "category": "C",
+    "section": "sales-channels",
+    "slug": "booking-com-channel-manager-connectivity",
+    "title": "Booking.com Channel Manager Connectivity",
+    "tagline": "Check room mappings before opening inventory",
+    "lead": "Confirm provider connection permissions in the extranet and match every room-rate combination.",
+    "test": "Send a test restriction and verify it on the Booking.com path for the intended room."
+  },
+  {
+    "id": 25,
+    "category": "C",
+    "section": "technology",
+    "slug": "pms-channel-manager-and-booking-engine-suites",
+    "title": "PMS, Channel Manager and Booking Engine Suites",
+    "tagline": "Compare one contract against a modular stack",
+    "lead": "Evaluate guest records, channel inventory and direct checkout under a single suite.",
+    "test": "Compare support handoffs, reporting portability and the cost to replace just one component."
+  },
+  {
+    "id": 30,
+    "category": "V",
+    "section": "platforms",
+    "slug": "igms-channel-manager",
+    "title": "iGMS Channel Manager",
+    "tagline": "Test property-level tasks and booking visibility",
+    "lead": "Walk through two rental properties with different owners and turnover schedules.",
+    "test": "Verify user access and assignment after a booking sync or change."
+  },
+  {
+    "id": 33,
+    "category": "V",
+    "section": "platforms",
+    "slug": "hotelrunner-channel-manager",
+    "title": "HotelRunner Channel Manager",
+    "tagline": "Validate booking flow across your main channels",
+    "lead": "Review your source market mix and any additional direct booking tools in the proposal.",
+    "test": "Trace a cancellation from the OTA through availability reopening and the property record."
+  },
+  {
+    "id": 36,
+    "category": "V",
+    "section": "platforms",
+    "slug": "uplisting-channel-manager",
+    "title": "Uplisting Channel Manager",
+    "tagline": "Check changeovers alongside calendar sync",
+    "lead": "Ask for a demonstration of different check-in times and unit-specific cleaning buffers.",
+    "test": "Amend a stay and confirm calendar and operational dates reflect the same reservation."
+  },
+  {
+    "id": 42,
+    "category": "C",
+    "section": "technology",
+    "slug": "channel-manager-with-booking-engine",
+    "title": "Channel Manager With Booking Engine",
+    "tagline": "Keep direct availability aligned with OTAs",
+    "lead": "Check whether the booking engine shares live inventory with OTA feeds and supports direct-only packages.",
+    "test": "Test a direct booking while the last room is open on an OTA and inspect update order."
+  },
+  {
+    "id": 45,
+    "category": "V",
+    "section": "platforms",
+    "slug": "hospitable-channel-manager",
+    "title": "Hospitable Channel Manager",
+    "tagline": "Align automated messages with booking changes",
+    "lead": "Check where templates, guest alerts and access instructions are triggered for a connected rental.",
+    "test": "Move a guest arrival date and inspect whether messages follow the updated reservation."
+  },
+  {
+    "id": 50,
+    "category": "V",
+    "section": "platforms",
+    "slug": "sabre-synxis-channel-manager-connectivity",
+    "title": "Sabre SynXis Channel Manager Connectivity",
+    "tagline": "Review CRS controls before connecting properties",
+    "lead": "Compare hotel chain, property and rate-code ownership across SynXis connections.",
+    "test": "Test a negotiated rate and verify that an unauthorized audience cannot access it."
+  },
+  {
+    "id": 51,
+    "category": "V",
+    "section": "platforms",
+    "slug": "vik-channel-manager-for-wordpress",
+    "title": "Vik Channel Manager for WordPress",
+    "tagline": "Check WordPress inventory ownership and updates",
+    "lead": "Review compatible versions, subscription requirements and the booking plugin's source of availability.",
+    "test": "Use staging to verify an OTA cancellation reopens dates on the website safely."
+  },
+  {
+    "id": 52,
+    "category": "V",
+    "section": "platforms",
+    "slug": "amenitiz-channel-manager",
+    "title": "Amenitiz Channel Manager",
+    "tagline": "Check website and OTA booking alignment",
+    "lead": "Confirm how Amenitiz handles the direct booking path alongside each OTA in scope.",
+    "test": "Test a package sold directly and verify inventory reflects it without copying private pricing."
+  },
+  {
+    "id": 54,
+    "category": "V",
+    "section": "platforms",
+    "slug": "rms-cloud-channel-manager-connectivity",
+    "title": "RMS Cloud Channel Manager Connectivity",
+    "tagline": "Review accommodation types and allocation controls",
+    "lead": "Check the exact RMS product and your proposed interfaces before committing.",
+    "test": "Sell a room type on a peak date and compare confirmed capacity with the connected channel."
+  },
+  {
+    "id": 58,
+    "category": "V",
+    "section": "platforms",
+    "slug": "hyperguest-hotel-connectivity",
+    "title": "HyperGuest Hotel Connectivity",
+    "tagline": "Control buyer access to B2B hotel rates",
+    "lead": "Ask which buyers can see each rate plan and who owns distribution permissions.",
+    "test": "Review a sample booking for accepted rates, terms and traceability back to the buyer."
+  },
+  {
+    "id": 61,
+    "category": "V",
+    "section": "platforms",
+    "slug": "d-edge-hotel-channel-manager",
+    "title": "D-EDGE Hotel Channel Manager",
+    "tagline": "Check chain-level distribution and local controls",
+    "lead": "Ask which D-EDGE modules govern distribution across the contracted properties.",
+    "test": "Verify a property-specific room closure and compare visibility in portfolio reporting."
+  },
+  {
+    "id": 62,
+    "category": "C",
+    "section": "technology",
+    "slug": "channel-manager-pricing-for-hotels",
+    "title": "Channel Manager Pricing for Hotels",
+    "tagline": "Compare the full cost of each contract",
+    "lead": "Request an itemized quote for rooms, properties, activation, integrations and support.",
+    "test": "Add required modules, overage fees, taxes and contract exit costs to a 12-month model."
+  },
+  {
+    "id": 64,
+    "category": "V",
+    "section": "platforms",
+    "slug": "profitroom-channel-manager",
+    "title": "Profitroom Channel Manager",
+    "tagline": "Check leisure packages and booking engine fit",
+    "lead": "Ask which direct package inclusions can stay exclusive to the hotel's own checkout.",
+    "test": "Book a package and verify component inventory and payment terms in connected systems."
+  },
+  {
+    "id": 65,
+    "category": "C",
+    "section": "technology",
+    "slug": "holiday-rental-channel-managers",
+    "title": "Holiday Rental Channel Managers",
+    "tagline": "Keep short-stay calendars and rules aligned",
+    "lead": "Check unit-level calendars, cleaning buffers and restrictions on arrival days.",
+    "test": "Compare iCal and API behavior on a blocked night and a last-minute cancellation."
+  },
+  {
+    "id": 72,
+    "category": "C",
+    "section": "technology",
+    "slug": "channel-managers-for-small-hotels-and-b-bs",
+    "title": "Channel Managers for Small Hotels and B&Bs",
+    "tagline": "Keep a lean front desk in control",
+    "lead": "Start with the OTA accounts you actually use and a named owner for weekend exceptions.",
+    "test": "Compare the time to complete five routine changes and restore one failed update."
+  },
+  {
+    "id": 75,
+    "category": "C",
+    "section": "technology",
+    "slug": "traveline-channel-manager-review",
+    "title": "Traveline Channel Manager Review",
+    "tagline": "Check room updates across your target channels",
+    "lead": "Ask Traveline which sales connections and restriction types apply to your property and plan.",
+    "test": "Test a high-demand weekend closure before putting the property's full inventory on sale."
+  },
+  {
+    "id": 76,
+    "category": "V",
+    "section": "platforms",
+    "slug": "ratetiger-channel-manager",
+    "title": "RateTiger Channel Manager",
+    "tagline": "Test room-rate changes and reconciliation",
+    "lead": "Ask which RateTiger components are included in the proposed setup and which have separate costs.",
+    "test": "Run a comparison between published rates and one OTA confirmation for the same dates."
+  },
+  {
+    "id": 79,
+    "category": "C",
+    "section": "sales-channels",
+    "slug": "hostelworld-channel-manager-connectivity",
+    "title": "Hostelworld Channel Manager Connectivity",
+    "tagline": "Keep dorm beds and private rooms in sync",
+    "lead": "Map dorms by bed and private rooms by room, with minimum occupancy and mixed-dorm rules verified.",
+    "test": "Sell the last bed in a test dorm and inspect availability after amendment or cancellation."
+  },
+  {
+    "id": 83,
+    "category": "V",
+    "section": "platforms",
+    "slug": "travelclick-ihotelier-channel-manager",
+    "title": "TravelClick iHotelier Channel Manager",
+    "tagline": "Evaluate CRS links and agency rate visibility",
+    "lead": "Ask Amadeus which iHotelier interfaces are in scope for the contract.",
+    "test": "Walk through a leisure rate and an agency rate and verify visibility in the intended channels."
+  },
+  {
+    "id": 85,
+    "category": "V",
+    "section": "platforms",
+    "slug": "rentals-united-channel-manager",
+    "title": "Rentals United Channel Manager",
+    "tagline": "Check complex unit mappings before expansion",
+    "lead": "Compare property and unit IDs, rate rules and distribution rights across your rental portfolio.",
+    "test": "Test a unit taken out of service and verify it disappears from affected distribution."
+  },
+  {
+    "id": 94,
+    "category": "V",
+    "section": "platforms",
+    "slug": "dingus-channel-manager",
+    "title": "Dingus Channel Manager",
+    "tagline": "Verify partner allocations across source markets",
+    "lead": "Review the precise room and plan mappings for each distribution partner in your proposal.",
+    "test": "Test a stop-sale during a local holiday and trace acknowledgments."
+  },
+  {
+    "id": 104,
+    "category": "C",
+    "section": "technology",
+    "slug": "channel-managers-for-hostels",
+    "title": "Channel Managers for Hostels",
+    "tagline": "Prevent bed-level inventory conflicts",
+    "lead": "List dorm inventory, room-only offers and private-sale rules for each channel before choosing software.",
+    "test": "Check that a group booking reduces the correct number of beds without closing unsold room types."
+  },
+  {
+    "id": 105,
+    "category": "C",
+    "section": "technology",
+    "slug": "ota-insight-pricing-and-rate-shopping",
+    "title": "OTA Insight Pricing and Rate Shopping",
+    "tagline": "Compare rate-shopping scope and cost",
+    "lead": "Ask which markets, occupancies and competitors are included in the quote for rate intelligence.",
+    "test": "Compare five public rates including taxes and meal plans before relying on alerts."
+  },
+  {
+    "id": 108,
+    "category": "C",
+    "section": "sales-channels",
+    "slug": "agoda-channel-manager-connectivity",
+    "title": "Agoda Channel Manager Connectivity",
+    "tagline": "Check occupancy and inclusions on Agoda",
+    "lead": "Review room labels, child occupancy rules and meal-plan inclusions before the first update.",
+    "test": "Compare the Agoda guest-facing offer for one and two guests with the mapped source plan."
+  },
+  {
+    "id": 113,
+    "category": "V",
+    "section": "platforms",
+    "slug": "rategain-rezgain-channel-manager",
+    "title": "RateGain RezGain Channel Manager",
+    "tagline": "Verify bulk updates and exception reporting",
+    "lead": "Ask whether the proposal names RezGain, and which interfaces apply to your contract.",
+    "test": "Upload representative seasonal rates and check how failed updates are identified and retried."
+  },
+  {
+    "id": 119,
+    "category": "C",
+    "section": "sales-channels",
+    "slug": "expedia-channel-manager-connectivity",
+    "title": "Expedia Channel Manager Connectivity",
+    "tagline": "Validate Expedia payment and booking rules",
+    "lead": "Check payment model, rate plan IDs and tax treatment before opening inventory.",
+    "test": "Compare a modification and cancellation in Partner Central against the property reservation records."
+  },
+  {
+    "id": 123,
+    "category": "C",
+    "section": "sales-channels",
+    "slug": "tripadvisor-hotel-rate-connectivity",
+    "title": "Tripadvisor Hotel Rate Connectivity",
+    "tagline": "Check rates beside your property reviews",
+    "lead": "Verify the current Tripadvisor rate display and which partners supply your offers.",
+    "test": "Compare current availability and the booking destination for a sample stay."
+  },
+  {
+    "id": 124,
+    "category": "C",
+    "section": "technology",
+    "slug": "white-label-channel-managers",
+    "title": "White Label Channel Managers",
+    "tagline": "Set clear ownership before reselling distribution",
+    "lead": "Define who owns hotel data, branding, onboarding and customer support under the reseller agreement.",
+    "test": "Review incident escalation, tenant isolation, billing and exit obligations before contracting."
+  },
+  {
+    "id": 130,
+    "category": "V",
+    "section": "platforms",
+    "slug": "slope-hotel-channel-manager",
+    "title": "Slope Hotel Channel Manager",
+    "tagline": "Check property setup and connected channels",
+    "lead": "Confirm the proposed Slope modules and exact hotel channel connections.",
+    "test": "Verify a direct-booking amendment returns room nights to the correct inventory pool."
+  },
+  {
+    "id": 137,
+    "category": "V",
+    "section": "platforms",
+    "slug": "stays-channel-manager-for-rentals",
+    "title": "Stays Channel Manager for Rentals",
+    "tagline": "Check calendars across managed rental units",
+    "lead": "Confirm which Stays product and integrations apply to your rental portfolio.",
+    "test": "Test owner-blocked dates and inspect whether guest availability changes on every channel."
+  },
+  {
+    "id": 143,
+    "category": "V",
+    "section": "platforms",
+    "slug": "hotel-spider-channel-manager",
+    "title": "Hotel Spider Channel Manager",
+    "tagline": "Validate room mappings and seasonal offers",
+    "lead": "Ask which Hotel Spider connections cover your property and who owns their mapping.",
+    "test": "Change a seasonal minimum stay and confirm which channel displays it correctly."
+  },
+  {
+    "id": 149,
+    "category": "V",
+    "section": "platforms",
+    "slug": "mews-channel-manager-connectivity",
+    "title": "Mews Channel Manager Connectivity",
+    "tagline": "Check the channel handoff to Mews",
+    "lead": "Verify your specific channel connector and review who owns mapping changes.",
+    "test": "Trace cancellation notices and inventory reopening into the front desk workflow."
+  },
+  {
+    "id": 152,
+    "category": "V",
+    "section": "platforms",
+    "slug": "guestline-channel-manager-connectivity",
+    "title": "Guestline Channel Manager Connectivity",
+    "tagline": "Test booking delivery against front desk records",
+    "lead": "Ask for the proposed Guestline integration diagram and reservation fields.",
+    "test": "Compare a corporate-rate booking with the room assignment and policy text received."
+  },
+  {
+    "id": 159,
+    "category": "V",
+    "section": "platforms",
+    "slug": "primalres-channel-manager",
+    "title": "PrimalRes Channel Manager",
+    "tagline": "Check channel and reservation mappings",
+    "lead": "Confirm the current PrimalRes connection list for the property's booking mix.",
+    "test": "Run a meal-plan change and compare incoming booking detail for mapped rate plans."
+  },
+  {
+    "id": 164,
+    "category": "V",
+    "section": "platforms",
+    "slug": "phobs-channel-manager",
+    "title": "PHOBS Channel Manager",
+    "tagline": "Validate multi-market rate and policy handling",
+    "lead": "Ask PHOBS to show rate loading and market restrictions with an example property.",
+    "test": "Verify a deadline change on one mapped package without changing other public rates."
+  },
+  {
+    "id": 173,
+    "category": "V",
+    "section": "platforms",
+    "slug": "zeevou-channel-manager",
+    "title": "Zeevou Channel Manager",
+    "tagline": "Evaluate rental workflow and booking controls",
+    "lead": "Confirm what your Zeevou plan includes for bookings, calendars and payment handling.",
+    "test": "Check a guest reschedule across the OTA reservation, calendar and payment record."
+  },
+  {
+    "id": 175,
+    "category": "C",
+    "section": "technology",
+    "slug": "xml-channel-manager-integration",
+    "title": "XML Channel Manager Integration",
+    "tagline": "Make inventory updates traceable across systems",
+    "lead": "Document message ownership, acknowledgment, retries and change sequencing with your providers.",
+    "test": "Test a duplicate update, an out-of-order restriction and a failed reservation delivery."
+  },
+  {
+    "id": 189,
+    "category": "V",
+    "section": "platforms",
+    "slug": "streamline-channel-manager-for-rentals",
+    "title": "Streamline Channel Manager for Rentals",
+    "tagline": "Test distribution across rental communities",
+    "lead": "Ask Streamline to show onboarding and mapping for units in different rental communities.",
+    "test": "Compare minimum stays and availability for an exception unit during a holiday."
+  },
+  {
+    "id": 191,
+    "category": "V",
+    "section": "platforms",
+    "slug": "booklogic-channel-manager",
+    "title": "BookLogic Channel Manager",
+    "tagline": "Review coverage across leisure booking channels",
+    "lead": "Ask for a channel list covering your key booking markets and contracted rate types.",
+    "test": "Test a seasonal plan across the property's top two booking channels."
+  },
+  {
+    "id": 192,
+    "category": "V",
+    "section": "platforms",
+    "slug": "busy-rooms-channel-manager",
+    "title": "Busy Rooms Channel Manager",
+    "tagline": "Check portfolio setup and rate permissions",
+    "lead": "Ask which Busy Rooms interfaces apply to the quoted setup before mapping rates.",
+    "test": "Test whether a local user can amend a property plan without altering a group plan."
+  },
+  {
+    "id": 194,
+    "category": "V",
+    "section": "platforms",
+    "slug": "motopress-hotel-booking-channel-manager",
+    "title": "MotoPress Hotel Booking Channel Manager",
+    "tagline": "Test calendar imports on a staging site",
+    "lead": "Review how the installed MotoPress version handles external availability feeds.",
+    "test": "Measure the delay between a calendar block and when direct checkout stops accepting the dates."
+  },
+  {
+    "id": 200,
+    "category": "V",
+    "section": "platforms",
+    "slug": "aiosell-channel-manager",
+    "title": "Aiosell Channel Manager",
+    "tagline": "Check pricing rules against live distribution",
+    "lead": "Ask which Aiosell pricing and distribution modules the quote covers.",
+    "test": "Apply a price floor and verify a promotion or derived plan cannot undercut it unexpectedly."
+  },
+  {
+    "id": 203,
+    "category": "V",
+    "section": "platforms",
+    "slug": "siteminder-gds-connectivity",
+    "title": "SiteMinder GDS Connectivity",
+    "tagline": "Review agency access through your proposed setup",
+    "lead": "Ask SiteMinder about contracted GDS access, room codes and agency coverage in the proposal.",
+    "test": "Test a negotiated rate for the intended agency and verify it appears for the correct dates."
+  },
+  {
+    "id": 205,
+    "category": "V",
+    "section": "platforms",
+    "slug": "mirai-channel-manager-connectivity",
+    "title": "Mirai Channel Manager Connectivity",
+    "tagline": "Confirm ownership across direct and OTA sales",
+    "lead": "Ask which Mirai product and external connectors are proposed for the property.",
+    "test": "Trace one direct booking and one OTA reservation back to the systems that own them."
+  },
+  {
+    "id": 209,
+    "category": "V",
+    "section": "platforms",
+    "slug": "hotel-link-channel-manager",
+    "title": "Hotel Link Channel Manager",
+    "tagline": "Verify small-property distribution workflows",
+    "lead": "Ask Hotel Link which OTA connections are available for the property and contract.",
+    "test": "Test front desk fallback when an update is rejected by one channel."
+  },
+  {
+    "id": 211,
+    "category": "V",
+    "section": "platforms",
+    "slug": "wubook-woodoo-channel-manager",
+    "title": "WuBook WooDoo Channel Manager",
+    "tagline": "Review OTA mappings and booking changes",
+    "lead": "Check which WuBook modules own channel mappings and property records.",
+    "test": "Move a booking across room types and confirm availability in both linked pools."
+  },
+  {
+    "id": 216,
+    "category": "V",
+    "section": "platforms",
+    "slug": "maximojo-channel-manager",
+    "title": "Maximojo Channel Manager",
+    "tagline": "Check inventory updates across your OTA mix",
+    "lead": "Ask for current channel support and ownership of derived pricing changes.",
+    "test": "Trace a rate change from source to OTA display before signing off."
+  },
+  {
+    "id": 219,
+    "category": "V",
+    "section": "platforms",
+    "slug": "derbysoft-hotel-connectivity",
+    "title": "DerbySoft Hotel Connectivity",
+    "tagline": "Assess enterprise connectivity before a rollout",
+    "lead": "Confirm which distribution partners and feeds are in scope and their certification timelines.",
+    "test": "Test alert ownership when the app receives availability but a downstream partner rejects the update."
+  },
+  {
+    "id": 226,
+    "category": "V",
+    "section": "platforms",
+    "slug": "bookandlink-channel-manager",
+    "title": "BookandLink Channel Manager",
+    "tagline": "Check distribution across your regional OTA mix",
+    "lead": "Ask which BookandLink channels support availability and rate restrictions for the property.",
+    "test": "Review a voucher and PMS record for matched cancellation and meal-plan fields."
+  },
+  {
+    "id": 231,
+    "category": "V",
+    "section": "platforms",
+    "slug": "windsurfer-crs-channel-manager-connectivity",
+    "title": "Windsurfer CRS Channel Manager Connectivity",
+    "tagline": "Validate central rates from source to sale",
+    "lead": "Confirm the Windsurfer components and sales connections proposed for the property.",
+    "test": "Publish a negotiated rate and verify that channel eligibility travels with the rate record."
+  },
+  {
+    "id": 237,
+    "category": "V",
+    "section": "platforms",
+    "slug": "protel-channel-manager-connectivity",
+    "title": "Protel Channel Manager Connectivity",
+    "tagline": "Trace booking updates into the front desk",
+    "lead": "Check which Protel edition and connector versions are in use.",
+    "test": "Modify an OTA arrival and verify room assignment and guest fields arrive as expected."
+  },
+  {
+    "id": 238,
+    "category": "V",
+    "section": "platforms",
+    "slug": "hotelnetsolutions-channel-manager",
+    "title": "HotelNetSolutions Channel Manager",
+    "tagline": "Check sales connections across regional markets",
+    "lead": "Ask the vendor for current connector documentation for the markets you're adding.",
+    "test": "Test weekend availability and payment messaging on a connected rate plan."
+  },
+  {
+    "id": 241,
+    "category": "C",
+    "section": "technology",
+    "slug": "homeaway-and-vrbo-channel-manager-guide",
+    "title": "HomeAway and Vrbo Channel Manager Guide",
+    "tagline": "Check legacy mappings before moving inventory",
+    "lead": "Confirm the active Vrbo listing IDs when migrating older HomeAway references.",
+    "test": "Verify rate and blackout ownership before disconnecting the legacy calendar."
+  },
+  {
+    "id": 243,
+    "category": "V",
+    "section": "platforms",
+    "slug": "axisrooms-pms-connectivity",
+    "title": "AxisRooms PMS Connectivity",
+    "tagline": "Follow an OTA booking into the PMS",
+    "lead": "Confirm which application owns guest details and how AxisRooms sends reservation updates.",
+    "test": "Compare amendment and cancellation fields in the property record with the OTA confirmation."
+  },
+  {
+    "id": 247,
+    "category": "V",
+    "section": "platforms",
+    "slug": "djubo-channel-manager",
+    "title": "DJUBO Channel Manager",
+    "tagline": "Check OTA and offline reservation alignment",
+    "lead": "Ask how the proposed DJUBO stack handles offline blocks alongside online availability.",
+    "test": "Release an agent block and confirm that affected direct and OTA channels reopen correctly."
+  },
+  {
+    "id": 265,
+    "category": "V",
+    "section": "platforms",
+    "slug": "roomcloud-channel-manager",
+    "title": "RoomCloud Channel Manager",
+    "tagline": "Test inventory and restriction propagation",
+    "lead": "Review supported RoomCloud connections for your property's target markets.",
+    "test": "Compare same-day closure and minimum stay handling in two channels before launch."
+  },
+  {
+    "id": 287,
+    "category": "V",
+    "section": "platforms",
+    "slug": "bookingjini-channel-manager",
+    "title": "BookingJini Channel Manager",
+    "tagline": "Check direct checkout and channel mappings",
+    "lead": "Ask which modules in the BookingJini quote govern rates and direct reservations.",
+    "test": "Test a mobile checkout and verify that OTA inventory reflects the accepted booking."
+  },
+  {
+    "id": 322,
+    "category": "C",
+    "section": "technology",
+    "slug": "crs-and-channel-manager-connectivity",
+    "title": "CRS and Channel Manager Connectivity",
+    "tagline": "Define who owns central inventory",
+    "lead": "Assign responsibility for rates and availability between the central reservation system and channel layer.",
+    "test": "Compare an override from corporate sales with the live rate at one participating property."
+  },
+  {
+    "id": 324,
+    "category": "C",
+    "section": "technology",
+    "slug": "direct-booking-managers-for-hotels",
+    "title": "Direct Booking Managers for Hotels",
+    "tagline": "Recover control of direct reservations",
+    "lead": "Review the checkout from room search to confirmation, including taxes and mobile usability.",
+    "test": "Measure completed direct bookings, abandoned searches and average booking value by traffic source."
+  },
+  {
+    "id": 335,
+    "category": "C",
+    "section": "technology",
+    "slug": "enterprise-hotel-channel-managers",
+    "title": "Enterprise Hotel Channel Managers",
+    "tagline": "Control distribution across a hotel portfolio",
+    "lead": "List portfolio-wide rules, property exceptions and approval limits before demos.",
+    "test": "Ask for a batch update across three test properties and inspect the audit trail."
+  },
+  {
+    "id": 347,
+    "category": "C",
+    "section": "sales-channels",
+    "slug": "goibibo-channel-manager-connectivity",
+    "title": "Goibibo Channel Manager Connectivity",
+    "tagline": "Keep domestic offers and room terms consistent",
+    "lead": "Check how linked Goibibo and MakeMyTrip offers are mapped where relevant to this property.",
+    "test": "Compare funded promotions and guest-facing inclusions on mobile before expanding dates."
+  },
+  {
+    "id": 348,
+    "category": "C",
+    "section": "technology",
+    "slug": "google-hotel-ads-channel-manager-connectivity",
+    "title": "Google Hotel Ads Channel Manager Connectivity",
+    "tagline": "Keep direct prices accurate from search to checkout",
+    "lead": "Check Hotel Center feed ownership, landing page URLs and booking engine pricing consistency.",
+    "test": "Compare the full amount across point of sale, dates, occupancy and device before evaluating paid listings."
+  },
+  {
+    "id": 352,
+    "category": "C",
+    "section": "sales-channels",
+    "slug": "hopper-ota-distribution-for-hotels",
+    "title": "Hopper OTA Distribution for Hotels",
+    "tagline": "Check mobile-channel terms before adding supply",
+    "lead": "Ask how inventory is sourced and presented to customers in the proposed setup.",
+    "test": "Compare booking terms, settlement and refund handling on a sample booking."
+  },
+  {
+    "id": 356,
+    "category": "C",
+    "section": "technology",
+    "slug": "wordpress-hotel-channel-manager-guide",
+    "title": "WordPress Hotel Channel Manager Guide",
+    "tagline": "Sync a hotel website with OTA inventory",
+    "lead": "Identify whether WordPress owns checkout or embeds a third-party booking engine.",
+    "test": "Test booking updates on a staging site and compare iCal limits with real-time connectivity."
+  },
+  {
+    "id": 369,
+    "category": "C",
+    "section": "sales-channels",
+    "slug": "hotelbeds-channel-manager-connectivity",
+    "title": "Hotelbeds Channel Manager Connectivity",
+    "tagline": "Keep wholesale pricing and allocation traceable",
+    "lead": "Verify the contracted distribution scope, rate codes and blackout rules with your account team.",
+    "test": "Reconcile a sample booking and trace downstream exposure if an adult or child rate leaks."
+  },
+  {
+    "id": 371,
+    "category": "C",
+    "section": "sales-channels",
+    "slug": "hrs-ota-distribution-for-hotels",
+    "title": "HRS OTA Distribution for Hotels",
+    "tagline": "Evaluate business-travel demand through HRS",
+    "lead": "Review corporate traveler fit by weekday pattern, negotiated terms and geographic coverage.",
+    "test": "Compare contracted demand with existing TMC production before expanding allocation."
+  },
+  {
+    "id": 412,
+    "category": "V",
+    "section": "platforms",
+    "slug": "oracle-opera-channel-manager-connectivity",
+    "title": "Oracle OPERA Channel Manager Connectivity",
+    "tagline": "Verify interface scope before migration",
+    "lead": "Confirm whether the property uses OPERA Cloud or a legacy deployment and check connector support.",
+    "test": "Trace a booking with a room upgrade into the reservation and front desk workflow."
+  },
+  {
+    "id": 415,
+    "category": "C",
+    "section": "sales-channels",
+    "slug": "b2b-ota-distribution-for-hotels",
+    "title": "B2B OTA Distribution for Hotels",
+    "tagline": "Expand trade reach with controlled rate access",
+    "lead": "Specify which agencies and members may see negotiated hotel rates and packages.",
+    "test": "Monitor unauthorized resale, source-market reach and net production after the first release."
+  },
+  {
+    "id": 450,
+    "category": "C",
+    "section": "technology",
+    "slug": "serviced-apartment-channel-managers",
+    "title": "Serviced Apartment Channel Managers",
+    "tagline": "Protect long stays across short-stay calendars",
+    "lead": "Model weekly and monthly stay rules alongside unit assignments and maintenance blocks.",
+    "test": "Test an overlapping extension and verify each apartment's remaining availability."
+  },
+  {
+    "id": 473,
+    "category": "C",
+    "section": "sales-channels",
+    "slug": "trivago-hotel-metasearch-guide",
+    "title": "Trivago Hotel Metasearch Guide",
+    "tagline": "Understand where hotel rate clicks go",
+    "lead": "Identify where official website and reseller offers route users and where prices originate.",
+    "test": "Compare the total shown in search with the landing page for identical stay conditions."
+  },
+  {
+    "id": 88,
+    "category": "I",
+    "section": "guides",
+    "slug": "how-ota-bookings-work-for-hotels",
+    "title": "How OTA Bookings Work for Hotels",
+    "tagline": "Follow the booking from listing to settlement",
+    "lead": "Track the rate, payment responsibility and cancellation policy from booking to front desk.",
+    "test": "Reconcile gross revenue and settled revenue after commission, refunds and funded promotions."
+  },
+  {
+    "id": 421,
+    "category": "I",
+    "section": "guides",
+    "slug": "ota-meaning-in-the-hotel-industry",
+    "title": "OTA Meaning in the Hotel Industry",
+    "tagline": "Understand where OTAs fit in hotel sales",
+    "lead": "Compare an OTA reservation with a direct website booking using the same stay dates.",
+    "test": "Look at who handles discovery, payment, changes and guest support at each step."
+  },
+  {
+    "id": 3,
+    "category": "I",
+    "section": "guides",
+    "slug": "hotel-distribution-channels-explained",
+    "title": "Hotel Distribution Channels Explained",
+    "tagline": "Know where your rooms reach buyers",
+    "lead": "Map a property across direct web, OTA, GDS and trade channels by how guests actually book.",
+    "test": "Compare who manages price, owns guest contact and handles cancellations for each channel."
+  },
+  {
+    "id": 87,
+    "category": "I",
+    "section": "guides",
+    "slug": "what-is-a-hotel-channel-manager",
+    "title": "What Is a Hotel Channel Manager?",
+    "tagline": "Understand how reservation and inventory updates travel",
+    "lead": "Follow a room from property inventory to an OTA search result, then back as a confirmed booking.",
+    "test": "Identify why a booking can still arrive after a room sells elsewhere when updates are delayed."
+  },
+  {
+    "id": 155,
+    "category": "I",
+    "section": "guides",
+    "slug": "ota-reservation-systems-explained",
+    "title": "OTA Reservation Systems Explained",
+    "tagline": "Trace bookings, amendments and cancellations",
+    "lead": "Follow the reservation identifier through delivery, acknowledgment and property updates.",
+    "test": "Check how rejected reservations and duplicate notices can be reconciled."
+  },
+  {
+    "id": 354,
+    "category": "I",
+    "section": "guides",
+    "slug": "hotel-distribution-channels-pdf-checklist",
+    "title": "Hotel Distribution Channels PDF Checklist",
+    "tagline": "Take a channel audit to your revenue meeting",
+    "lead": "Prepare a printable inventory of sales sources, billing models, rate owners and support contacts.",
+    "test": "Record last verification and next review for the account owner to sign off."
+  },
+  {
+    "id": 358,
+    "category": "I",
+    "section": "guides",
+    "slug": "hotel-distribution-channel-strategy",
+    "title": "Hotel Distribution Channel Strategy",
+    "tagline": "Balance occupancy, cost and rate control",
+    "lead": "Assign each channel one demand segment and set availability limits for peak dates.",
+    "test": "Measure stayed net yield, cancellation risk and incremental demand before expanding allocation."
+  },
+  {
+    "id": 363,
+    "category": "I",
+    "section": "guides",
+    "slug": "hotel-marketing-channels-for-demand-generation",
+    "title": "Hotel Marketing Channels for Demand Generation",
+    "tagline": "Connect marketing spend to stayed room revenue",
+    "lead": "Map search, email, trade outreach and metasearch to the booking paths they influence.",
+    "test": "Separate traffic and lead metrics from stayed bookings when reviewing spend."
+  }
+]
