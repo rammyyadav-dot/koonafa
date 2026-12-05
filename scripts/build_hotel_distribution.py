@@ -47,6 +47,8 @@ EXTERNAL = {
 REGIONAL = [
     ("India OTA management", "/india/revenue-distribution/ota-management/"),
     ("India channel management", "/india/revenue-distribution/channel-management/"),
+    ("Hotel revenue management in India", "/india/revenue-distribution/"),
+    ("Hotel revenue management in UAE", "/global/UAE/hotel-revenue-management/"),
     ("UAE hotel OTA management", "/global/UAE/hotel-ota-management/"),
     ("Abu Dhabi hotel OTA management", "/global/UAE/abu-dhabi/hotel-ota-management/"),
 ]

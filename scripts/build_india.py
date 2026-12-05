@@ -99,7 +99,7 @@ class Page:
 
     @property
     def updated(self):
-        return '2026-12-05' if self.slug == 'ota-management' else CONTENT_UPDATED
+        return '2026-12-05' if self.slug in {'ota-management', 'revenue-management'} else CONTENT_UPDATED
 
     @property
     def cluster(self):
@@ -194,6 +194,13 @@ def markup(page, trail, pages):
         }
         webpage['mainEntity'] = {'@id': listing['@id']}
         graph.append(listing)
+        if page.slug == 'revenue-management':
+            graph.append({
+                '@type': 'Service', '@id': canonical + '#service',
+                'name': page.title, 'serviceType': 'Hotel revenue and distribution management',
+                'description': page.description, 'url': canonical,
+                'provider': {'@id': organization['@id']}, 'areaServed': COUNTRY,
+            })
     elif page.slug == 'ota-management':
         service = {
             '@type': 'Service', '@id': canonical + '#service',
@@ -273,6 +280,11 @@ def topic_sections(page, pages):
     if page.number in EXISTING:
         links.append(EXISTING[page.number])
     extra = ''
+    if page.url == '/india/revenue-distribution/':
+        from build_hotel_revenue_markets import BY_PATH, article, related
+        topic = BY_PATH[page.url]
+        extra = article(topic)
+        links.extend(related(topic))
     if page.slug == 'ota-management':
         extra = (ROOT / 'components/india-hotel-ota.template').read_text().rstrip()
         links += [('Compare channel fees', '/global/hotel-distribution/technology/channel-manager-pricing-for-hotels/#compare-fees')]
@@ -382,6 +394,12 @@ def render(page, pages):
     contact_copy = (page.second_body if is_hub else
                     'Share your property, target audience and the dates or segments you want to grow.')
     hero_cta = 'Discuss your project'
+    if page.url == '/india/revenue-distribution/':
+        hero_cta = 'Request a revenue review'
+        contact_title = 'Discuss your hotel’s revenue and distribution'
+        contact_copy = 'Share your hotel, priority stay dates and the pricing or distribution decision you want to review.'
+        message = quote('Hello Koonafa Global, I would like to discuss a hotel revenue review in India.')
+        action = f'<a class="btn btn-light" href="https://wa.me/919172712982?text={message}">Ask on WhatsApp</a>'
     if page.slug == 'ota-management':
         hero_cta = 'Request an OTA review'
         contact_title = 'Discuss an OTA review for your hotel'
