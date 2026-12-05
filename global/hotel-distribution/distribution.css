@@ -49,3 +49,10 @@ aside.related { align-self: start; background: var(--soft); padding: 1rem 1.25re
 .conversion-fields input, .conversion-fields select { width: 100%; min-height: 44px; border: 1px solid #767676; background: white; color: var(--ink); padding: .4rem .65rem; font: inherit; }
 .conversion-panel button { cursor: pointer; font: inherit; font-weight: 800; }
 .conversion-panel output:not(:empty) { display: block; margin-block-start: 1rem; font-weight: 700; }
+
+.distribution-services { scroll-margin-top: 1rem; }
+.distribution-services nav ul { background: var(--ink); border-color: var(--ink); }
+.distribution-services li { min-width: 0; }
+.distribution-services li a { display: grid; gap: .2rem; align-content: start; min-height: 5.25rem; padding: .8rem 1rem; text-decoration: none; }
+.distribution-services li a:hover strong { text-decoration: underline; }
+.distribution-services span { font-size: .9rem; }
