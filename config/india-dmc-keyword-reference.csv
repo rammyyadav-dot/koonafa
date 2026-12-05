@@ -1,0 +1,101 @@
+reference_id,keyword,reported_volume,intent,format
+1,dmc in india,"5,000",Transactional,Core Service Page
+2,destination management company in india,"5,000",Transactional,Core Service Page
+3,b2b tour operator in india,500,Transactional,B2B Service Page
+4,inbound tour operator in india,500,Transactional,Service Page
+5,best travel agency in india,"5,000",Transactional,Service Page
+6,international travel agency in india,500,Transactional,Service Page
+7,ground handling agency in india,50,Transactional,B2B Service Page
+8,b2b travel portal india,500,Transactional,B2B Portal Page
+9,wholesale tour operator india,50,Transactional,B2B Service Page
+10,mice dmc in india,50,Transactional,MICE Service Page
+11,luxury dmc india,50,Transactional,Luxury Service Page
+12,buddhist circuit dmc india,50,Transactional,Specialty DMC Page
+13,golden triangle tour operator india,500,Transactional,Tour Package Page
+14,corporate travel agency in india,500,Transactional,Corporate Service
+15,group tour operator in india,500,Transactional,Service Page
+16,kerala dmc tour operator,50,Transactional,Regional DMC Page
+17,rajasthan dmc tour operator,50,Transactional,Regional DMC Page
+18,varanasi and bodhgaya dmc,50,Transactional,Regional DMC Page
+19,ladakh and kashmir dmc,50,Transactional,Regional DMC Page
+20,goa dmc tour operator,50,Transactional,Regional DMC Page
+21,india nepal bhutan dmc,50,Transactional,Multi-Country DMC
+22,sri lanka and india dmc,50,Transactional,Multi-Country DMC
+23,custom india tour packages,500,Transactional,Service Page
+24,india visa and tour operator,50,Transactional,Service Page
+25,charter flight ground handling india,50,Transactional,B2B Aviation Service
+26,destination management companies in india,500,Commercial,Comparison / Hub
+27,tour operators in india,"5,000",Commercial,Directory / Hub
+28,travel agencies in india,"5,000",Commercial,Directory / Hub
+29,best dmc in india for inbound tours,50,Commercial,Comparison Guide
+30,hotel contracting company in india,50,Commercial,B2B Contracting Page
+31,gsa representation in india,50,Commercial,Representation Page
+32,outbound tour operators in india,500,Commercial,B2B Network Page
+33,dmc in delhi,500,Commercial,City DMC Page
+34,dmc in mumbai,500,Commercial,City DMC Page
+35,dmc in jaipur,50,Commercial,City DMC Page
+36,dmc in bangalore,50,Commercial,City DMC Page
+37,dmc in kolkata,50,Commercial,City DMC Page
+38,dmc in patna and bodhgaya,50,Commercial,City DMC Page
+39,dmc in chennai,50,Commercial,City DMC Page
+40,dmc in hyderabad,50,Commercial,City DMC Page
+41,b2b travel agents in india,500,Commercial,B2B Partner Page
+42,inbound travel agency india,50,Commercial,Service Page
+43,spiritual tour operator india,50,Commercial,Specialty Tour Page
+44,wildlife tour operator india,50,Commercial,Specialty Tour Page
+45,ayurveda and wellness dmc india,50,Commercial,Specialty Tour Page
+46,destination wedding dmc india,50,Commercial,Specialty DMC Page
+47,cruise shore excursion dmc india,50,Commercial,B2B Marine Service
+48,student educational tour operator india,50,Commercial,Specialty Tour Page
+49,luxury train tour operator india,50,Commercial,Luxury Rail Page
+50,fixed departure tours india,50,Commercial,Tour Schedule Page
+51,india dmc for uk tour operators,50,Commercial,Source-Market Page
+52,india dmc for usa travel agents,50,Commercial,Source-Market Page
+53,india dmc for european tour operators,50,Commercial,Source-Market Page
+54,india dmc for middle east agencies,50,Commercial,Source-Market Page
+55,india dmc for southeast asia,50,Commercial,Source-Market Page
+56,india dmc for sri lankan tour operators,50,Commercial,Source-Market Page
+57,india dmc for japanese tour operators,50,Commercial,Source-Market Page
+58,india dmc for australian travel agents,50,Commercial,Source-Market Page
+59,dmc services in india,50,Commercial,Service Overview
+60,role of dmc in tourism india,50,Commercial,Industry Guide
+61,how to choose a dmc in india,50,Commercial,Buyer’s Guide
+62,iata accredited travel agency in india,50,Commercial,Credentials Page
+63,ministry of tourism approved tour operator,50,Commercial,Credentials Page
+64,iato member tour operator india,50,Commercial,Credentials Page
+65,dmc vs tour operator india,50,Commercial,Comparison Guide
+66,travel agency vs dmc,50,Commercial,Comparison Guide
+67,india travel trade exhibitions 2026,50,Commercial,Events & Trade Hub
+68,b2b hotel rates in india,50,Commercial,Contracting Guide
+69,tourist transport operator in india,50,Commercial,Fleet Service Page
+70,multilingual tour guides in india,50,Commercial,Service Page
+71,india destination marketing for tour operators,50,Commercial,B2B Marketing Page
+72,fam trip to india for travel agents,50,Commercial,B2B Trade Program
+73,white label india tour packages,50,Commercial,B2B Solution Page
+74,api xml hotel integration india dmc,50,Commercial,Tech & API Page
+75,sustainable tourism dmc india,50,Commercial,ESG & Specialty
+76,what is a dmc in travel industry,500,Informational,Pillar Explainer
+77,how to start a travel agency in india,"5,000",Informational,Startup Guide
+78,how to start a dmc company in india,50,Informational,Startup Guide
+79,travel agency registration in india,500,Informational,Compliance Guide
+80,tour operator license in india,50,Informational,Compliance Guide
+81,gst on tour operator services in india,500,Informational,Tax & Finance Guide
+82,tcs on foreign tour packages india,500,Informational,Tax & Finance Guide
+83,best time to visit india for tourists,"5,000",Informational,Planning Guide
+84,india travel itinerary 10 days,500,Informational,Sample Itinerary
+85,india travel itinerary 14 days,500,Informational,Sample Itinerary
+86,buddhist circuit itinerary 7 days,50,Informational,Sample Itinerary
+87,india tourist visa requirements,"5,000",Informational,Visa Guide
+88,safety tips for international travelers in india,500,Informational,Traveler Guide
+89,top 10 tourist destinations in india,"5,000",Informational,Listicle Guide
+90,b2b travel business ideas in india,50,Informational,Business Guide
+91,marketing strategies for travel agencies in india,50,Informational,Marketing Guide
+92,seo for tour operators and dmcs,50,Informational,SEO Guide
+93,travel agency software and crm india,50,Informational,Tech Guide
+94,ota vs travel agent in india,50,Informational,Industry Analysis
+95,medical tourism facilitator in india,500,Commercial,Specialty Service
+96,adventure tour operator in india,500,Commercial,Specialty Service
+97,rural and heritage village tours india,50,Commercial,Specialty Service
+98,private chauffeur car rental india for tourists,50,Transactional,Transport Service
+99,india group airfare ticketing b2b,50,Transactional,B2B Aviation Service
+100,partner with koonafa global india dmc,,Transactional,B2B Onboarding Page
