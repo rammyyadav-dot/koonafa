@@ -7,7 +7,7 @@ Planner source: supplied December 5, 2026 extract, November 2025 to October 2026
 | Page # | Primary Target Keyword | Monthly Search Volume | Search Intent | SEO Title Tag (<60 chars) | Conversion Tagline (Hero Subtitle) | Page Format |
 | ---: | --- | ---: | --- | --- | --- | --- |
 | 1 | destination marketing international | 5000 | Transactional | International Destination Marketing | Make your destination easier to sell abroad. | [Service Page](https://www.koonafa.com/global/destination-marketing/destination-marketing-international/) |
-| 2 | destination marketing | 5000 | Commercial | Destination Marketing for Tourism Leaders | Make the case for a better-balanced visitor economy. | [Pillar & Directory](https://www.koonafa.com/global/destination-marketing/) |
+| 2 | destination marketing | 5000 | Commercial | Destination Marketing for Tourism Boards & DMOs | Turn destination interest into bookable trips. | [Pillar & Directory](https://www.koonafa.com/global/destination-marketing/) |
 | 3 | destination branding | 5000 | Commercial | Destination Branding for Tourism Leaders | Show travelers what makes your place worth visiting. | [Guide](https://www.koonafa.com/global/destination-marketing/destination-branding/) |
 | 4 | destination marketing agency | 500 | Transactional | Destination Marketing Agency | Grow demand with a focused market brief. | [Service Page](https://www.koonafa.com/global/destination-marketing/destination-marketing-agency/) |
 | 5 | destination management company marketing | 500 | Transactional | Destination Management Company Marketing | Turn inbound expertise into qualified trade leads. | [Service Page](https://www.koonafa.com/global/destination-marketing/destination-management-company-marketing/) |

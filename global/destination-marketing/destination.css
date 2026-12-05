@@ -55,3 +55,20 @@
     position: static;
   }
 }
+
+.hub-guide-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .25rem 1.25rem;
+}
+.hub-guide-nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+.hub-guides article + article {
+  margin-top: 2rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--line);
+}
+.hub-brief { border-top: 1px solid var(--line); }
