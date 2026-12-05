@@ -13,6 +13,13 @@ SITE = ROOT / HUB.strip("/")
 ROWS = json.loads((ROOT / "config/hotel-distribution.json").read_text())
 EDITORIAL = json.loads((ROOT / "config/hotel-distribution-editorial.json").read_text())
 FOOTER = (ROOT / "components/global-footer.template").read_text()
+REVIEW_NOTES = {}
+for line in (ROOT / "config/hotel-distribution-review-notes.tsv").read_text().splitlines():
+    topic_id, evidence, decision = line.split("\t")
+    assert int(topic_id) not in REVIEW_NOTES
+    REVIEW_NOTES[int(topic_id)] = (evidence, decision)
+assert set(REVIEW_NOTES) == {row["id"] for row in ROWS}
+
 GROUPS = {
     "services": ("OTA & distribution services", "hotel"),
     "technology": ("Channel management technology", "technology"),
@@ -118,7 +125,7 @@ def page(title, h1, tagline, description, path, group, body, cta, interactive=Fa
       <a class="wordmark" href="/global">KOONAFA</a>
       <nav aria-label="Primary">
         <a href="/global">Global</a>
-        <a href="{HUB}">Hotel Distribution</a>
+        <a href="{HUB}#service-menu">Revenue &amp; Distribution</a>
         <a href="/reports-and-resources/">Resources</a>
       </nav>
     </div>
@@ -219,8 +226,14 @@ def render_topic(row, grouped):
     sections = [(first, row["lead"]), (second, row["test"])]
     sections.extend(EDITORIAL.get(str(row_id), [SHARED[category]]))
     article = "".join(f"<h2>{escape(heading)}</h2><p>{escape(copy)}</p>" for heading, copy in sections)
+    evidence, decision = REVIEW_NOTES[row_id]
+    article += f"<h2>What to test on your property</h2><p>{escape(evidence)}</p>"
+    article += f"<h2>What to document before rollout</h2><p>{escape(decision)}</p>"
     if row_id == 2:
+        article += (ROOT / "components/hotel-distribution-service-topics.template").read_text()
         article += ota_audit()
+    if row_id == 360:
+        article += (ROOT / "components/hotel-distribution-sales-topics.template").read_text()
     if row_id == 62:
         article += commission_calculator()
     if row_id == 354:
@@ -265,7 +278,27 @@ directory = "".join(
     items([(r["title"], route(r)) for r in grouped[group]]) + "</ul></section>"
     for group, (label, _) in GROUPS.items()
 )
+SERVICE_MENU = [
+    ("Revenue Management", "Review rate decisions and net revenue by stay date", 260, ""),
+    ("OTA Management", "Review listings, availability and channel economics", 2, ""),
+    ("OTA Ads", "Evaluate sponsored OTA placements and acquisition cost", 2, "#ota-ads"),
+    ("Express Setup", "Prepare and verify new property listings", 2, "#express-setup"),
+    ("Channel Manager", "Compare room inventory and rate connectivity", 1, ""),
+    ("Booking Engine", "Review direct website reservations and checkout", 324, ""),
+    ("Sales Support", "Structure account outreach and enquiry follow-up", 360, "#sales-support"),
+    ("Hotel Audit", "Request a first review of OTA listings and rates", 2, "#audit"),
+    ("Hotel Consultancy", "Scope an opening, turnaround or distribution brief", 360, "#consultancy"),
+]
+service_menu = "".join(
+    f'<li><a href="{route(by_id[row_id]) + fragment}">'
+    f'<strong>{escape(label)}</strong><span>{escape(copy)}</span></a></li>'
+    for label, copy, row_id, fragment in SERVICE_MENU
+)
 hub_body = f"""<div class="wrap directory" id="topics">
+    <section class="distribution-services" id="service-menu" aria-labelledby="service-menu-title">
+      <h2 id="service-menu-title">Revenue &amp; Distribution services</h2>
+      <nav aria-label="Revenue and Distribution services"><ul>{service_menu}</ul></nav>
+    </section>
     <nav aria-label="Browse distribution topics"><ul>{items([(label, f"#{group}") for group, (label, _) in GROUPS.items()])}</ul></nav>
     {directory}
     <section aria-labelledby="regional-title"><h2 id="regional-title">Regional support</h2><ul>{items(REGIONAL)}</ul></section>
