@@ -18,6 +18,7 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/global/hotel-distribution/distribution.css">
   <link rel="stylesheet" href="/global-footer.css">
+<script defer src="/global/hotel-distribution/conversion.js"></script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.koonafa.com/global/hotel-distribution/technology/channel-manager-pricing-for-hotels/#webpage", "url": "https://www.koonafa.com/global/hotel-distribution/technology/channel-manager-pricing-for-hotels/", "name": "Channel Manager Pricing for Hotels", "description": "Request an itemized quote for rooms, properties, activation, integrations and support.", "inLanguage": "en", "breadcrumb": {"@id": "https://www.koonafa.com/global/hotel-distribution/technology/channel-manager-pricing-for-hotels/#breadcrumbs"}}, {"@type": "BreadcrumbList", "@id": "https://www.koonafa.com/global/hotel-distribution/technology/channel-manager-pricing-for-hotels/#breadcrumbs", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.koonafa.com/"}, {"@type": "ListItem", "position": 2, "name": "Global Hospitality", "item": "https://www.koonafa.com/global"}, {"@type": "ListItem", "position": 3, "name": "Hotel Distribution", "item": "https://www.koonafa.com/global/hotel-distribution/"}, {"@type": "ListItem", "position": 4, "name": "Channel management technology", "item": "https://www.koonafa.com/global/hotel-distribution/#technology"}, {"@type": "ListItem", "position": 5, "name": "Channel Manager Pricing for Hotels", "item": "https://www.koonafa.com/global/hotel-distribution/technology/channel-manager-pricing-for-hotels/"}]}]}</script>
 </head>
 <body>
@@ -37,13 +38,28 @@
     <section class="hero" aria-labelledby="page-title">
       <div class="wrap hero-layout">
         <div><h1 id="page-title">Channel Manager Pricing for Hotels</h1><p>Compare the full cost of each contract</p>
-          <div class="actions"><a class="button" href="#details">Read the guide</a></div></div>
+          <div class="actions"><a class="button" href="#compare-fees">Compare monthly fees</a></div></div>
         <img src="/global/hotel-distribution/media/technology-900.webp" srcset="/global/hotel-distribution/media/technology-480.webp 480w, /global/hotel-distribution/media/technology-900.webp 900w"
           sizes="(max-width: 740px) calc(100vw - 40px), 550px" width="900" height="540" alt="" fetchpriority="high">
       </div>
     </section>
     <div class="wrap content" id="details">
-      <article><h2>What to evaluate</h2><p>Request an itemized quote for rooms, properties, activation, integrations and support.</p><h2>How to compare results</h2><p>Add required modules, overage fees, taxes and contract exit costs to a 12-month model.</p><h2>What belongs in total cost?</h2><p>Include setup, licensing, booking or transaction charges, extra interfaces, training, migrations and export or termination fees. Separate optional services from integrations required to keep today&#x27;s channels live.</p><h2>Use a common comparison period</h2><p>Normalize quotes to 12 months and the same room count. Add internal time during onboarding and expected manual work after launch. Record payment schedules separately so the team can evaluate cash flow as well as total cost.</p><h2>What if a vendor quotes only a monthly fee?</h2><p>Request a written list of supported channels, module limits and available support. Ask for the price at the next volume band and the fees for adding a new property or removing a connection.</p></article>
+      <article><h2>What to evaluate</h2><p>Request an itemized quote for rooms, properties, activation, integrations and support.</p><h2>How to compare results</h2><p>Add required modules, overage fees, taxes and contract exit costs to a 12-month model.</p><h2>What belongs in total cost?</h2><p>Include setup, licensing, booking or transaction charges, extra interfaces, training, migrations and export or termination fees. Separate optional services from integrations required to keep today&#x27;s channels live.</p><h2>Use a common comparison period</h2><p>Normalize quotes to 12 months and the same room count. Add internal time during onboarding and expected manual work after launch. Record payment schedules separately so the team can evaluate cash flow as well as total cost.</p><h2>What if a vendor quotes only a monthly fee?</h2><p>Request a written list of supported channels, module limits and available support. Ask for the price at the next volume band and the fees for adding a new property or removing a connection.</p><section class="conversion-panel" id="compare-fees" aria-labelledby="fee-heading">
+<h2 id="fee-heading">Compare commission and management fees</h2>
+<p>Use one month of eligible room revenue for all inputs. OTA commission is a channel cost. A retainer or revenue-share fee is the management cost you pay separately.</p>
+<form id="commission-calculator" hidden>
+  <div class="conversion-fields">
+    <label>Currency <select name="currency"><option>INR</option><option>AED</option><option>USD</option><option>EUR</option></select></label>
+    <label>Monthly room revenue <input name="revenue" type="number" inputmode="decimal" min="0" max="1000000000000" step="0.01" required></label>
+    <label>OTA commission (%) <input name="commission" type="number" inputmode="decimal" min="0" max="100" step="0.01" required></label>
+    <label>Monthly fixed retainer <input name="fee" type="number" inputmode="decimal" min="0" max="1000000000000" step="0.01" required></label>
+    <label>Management revenue share (%) <input name="share" type="number" inputmode="decimal" min="0" max="100" step="0.01" required></label>
+  </div>
+  <button type="submit" class="button dark">Compare monthly fees</button>
+  <output aria-live="polite"></output>
+</form>
+<p>For a manual comparison, multiply room revenue by the applicable percentage divided by 100. Compare the resulting management fee with your monthly retainer. Enter amounts in the selected currency. Estimates exclude taxes, refunds and discounts unless reflected in your inputs.</p>
+</section></article>
       <aside class="related" aria-labelledby="related"><h2 id="related">Related pages</h2><ul><li><a href="/global/hotel-distribution/technology/holiday-rental-channel-managers/">Holiday Rental Channel Managers</a></li><li><a href="/global/hotel-distribution/technology/channel-managers-for-small-hotels-and-b-bs/">Channel Managers for Small Hotels and B&amp;Bs</a></li><li><a href="/global/hotel-distribution/technology/traveline-channel-manager-review/">Traveline Channel Manager Review</a></li><li><a href="/global/hotel-distribution/#technology">Channel management technology</a></li><li><a href="/global/hotel-distribution/services/ota-management-for-hotels/">OTA management for hotels</a></li></ul></aside>
     </div>
     <section class="inquiry" id="contact" aria-labelledby="contact-heading">
