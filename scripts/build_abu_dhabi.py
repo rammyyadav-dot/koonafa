@@ -319,12 +319,17 @@ def build():
             owner = keyword_owners.setdefault(normalized, topic["slug"])
             if owner != topic["slug"]:
                 raise ValueError(f"Keyword assigned to both {owner} and {topic['slug']}: {term}")
+    from build_uae_gsa import existing_page, load as load_gsa
+    gsa_edits = {row["path"]: row for row in load_gsa() if row["city"] == "A"}
     for topic in topics:
         preferred = [by_slug[slug] for slug in RELATED.get(topic["slug"], ())]
         peers = [t for t in topics if t["cluster"] == topic["cluster"] and t != topic and t not in preferred]
         path = ROOT / url(topic).strip("/") / "index.html"
         path.parent.mkdir(parents=True, exist_ok=True)
-        path.write_text(page(topic, (preferred + peers)[:3]), encoding="utf-8")
+        document = page(topic, (preferred + peers)[:3])
+        if url(topic) in gsa_edits:
+            document = existing_page(document, gsa_edits[url(topic)])
+        path.write_text(document, encoding="utf-8")
 
     alias_path = REGION + "abudhabi"
     redirects = [f"{alias_path}{suffix} {HUB} 301" for suffix in ("", "/", "/index.html")]

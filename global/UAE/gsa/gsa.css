@@ -1,0 +1,7 @@
+.breadcrumbs .wrap { padding-block: .65rem; font-size: .9rem; }
+.gsa-market { scroll-margin-top: 1rem; margin-block: 2rem; }
+.directory p { max-width: 70ch; }
+@media (max-width: 420px) {
+  .mast .wrap { align-items: flex-start; flex-direction: column; }
+  .mast nav { gap: .25rem .8rem; }
+}
