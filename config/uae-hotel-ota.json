@@ -1,0 +1,92 @@
+[
+  {
+    "market": "UAE",
+    "path": "/global/UAE/hotel-ota-management/",
+    "hub": "/global/UAE/",
+    "type": "Country",
+    "tagline": "Keep rates, listings and availability aligned across your portfolio",
+    "description": "Hotel OTA management in the UAE for independent hotels and portfolios. Review listing quality, inventory, promotional costs and stayed revenue by property.",
+    "intro": "Koonafa Global helps UAE hotels define how their online travel agency listings, inventory and promotions should be managed. A multi-property engagement starts with a common operating standard and assigns property-level owners for account approvals and day-to-day exceptions.",
+    "sections": [
+      ["Build one channel inventory for the portfolio", "For each property, record the connected OTAs, property IDs, channel manager, rate owners and extranet access. Include Booking.com, Agoda, Expedia and other relevant channels according to actual production. Document when a property needs a separate cancellation or payment policy and who approves the exception."],
+      ["Standardise listing checks without flattening property differences", "Use a shared checklist for amenities, imagery, occupancy, meal plans and mandatory charges. Keep room descriptions and inclusions specific to each hotel. Compare final guest prices for one UAE point of sale and one meaningful international source market, using the same dates, occupancy and cancellation rules."],
+      ["Protect inventory during portfolio changes", "Test a stop-sell, reopening and booking amendment on one representative property, then expand to the next. Keep a change log showing the affected property, room, rate plan, channel and confirmation status. Give hotels an escalation contact for rejected updates and duplicate reservations."],
+      ["Report net channel performance by property", "Compare stayed room nights and stayed average daily rate (ADR) with commissions, hotel-funded promotions and refunds. Record campaign spend separately and show performance beside a comparable period. Use the differences to decide which properties should repeat an offer and which need a mapping or listing fix first."]
+    ],
+    "review": ["Share your property list, priority markets and main distribution channels.", "Choose one property and sample the same room across its key booking channels.", "Agree portfolio standards, property-level exceptions and the first set of fixes."],
+    "faq": [["Can the OTA review cover more than one emirate?", "Yes. A portfolio brief can use one reporting format while keeping approval limits, taxes and fees, availability rules and commercial terms specific to each property."], ["How is the scope priced?", "The proposal can reflect the number of properties, active channels, operating hours and support needed. Share a representative property first so the work can be defined."]],
+    "source": ["Official UAE tourism overview", "https://u.ae/en/information-and-services/visiting-and-exploring-the-uae/uae-an-ideal-tourist-destination"]
+  },
+  {
+    "market": "Dubai",
+    "path": "/global/UAE/dubai/hotel-ota-management/",
+    "hub": "/global/UAE/dubai/",
+    "type": "City",
+    "tagline": "Protect margin on peak dates and fill genuine gaps",
+    "description": "Hotel OTA management in Dubai for city hotels and serviced apartments. Audit listings, event-date restrictions, promotion stacking and net booking revenue.",
+    "intro": "Dubai city hotels and serviced apartments can face very different demand across business weekdays, exhibition dates and leisure weekends. Koonafa Global scopes OTA support around your property's booking patterns, room mix and event calendar.",
+    "sections": [
+      ["Review the guest-facing offer around busy dates", "Check a business weekday, an exhibition night and a leisure weekend. Compare the total shown at checkout for the same room, occupancy and refund terms. Verify how mandatory charges, breakfast inclusions and payment timing are displayed for each public rate plan."],
+      ["Protect event dates across channels", "Set a named owner for minimum stays, closeouts and reopening rules. Before a high-demand period, test a last-room sale and an amendment that crosses into a restricted date. If your system rejects an update, record the affected room-rate pair and agree which team resolves it."],
+      ["Audit apartments and larger-room mapping", "Compare the bedding, kitchen facilities, occupancy and cleaning inclusions for apartment categories. Check that an OTA listing shows the unit guests will actually receive and that long-stay discounts or mandatory charges appear consistently from search through checkout."],
+      ["Test discounts against stayed revenue", "Compare member, mobile and geo-targeted offers on comparable dates. Log whether hotel-funded discounts stack and how much room revenue remains after fees. Keep exhibition peak dates out of leisure discount tests unless the sales team deliberately approves them."]
+    ],
+    "review": ["Share your hotel or apartment listing and the dates you need to protect or fill.", "Sample checkout and inventory behaviour around an event date and a normal period.", "Review the pricing exceptions, mapping fixes and promotion rules to test first."],
+    "faq": [["Can you review OTA pricing around a Dubai exhibition?", "Yes. Share the relevant dates, room types and rate restrictions. The review can compare availability, total price and cancellation terms across OTAs and the hotel booking engine."], ["How do you review discounts for serviced apartments?", "Use a like-for-like occupancy and length of stay. Compare the final price, cleaning terms, deposits and restrictions before deciding whether the offer earns an incremental stay."]],
+    "source": ["Dubai destination and business events information", "https://www.visitdubai.com/en/"]
+  },
+  {
+    "market": "Abu Dhabi",
+    "path": "/global/UAE/abu-dhabi/hotel-ota-management/",
+    "hub": "/global/UAE/abu-dhabi/",
+    "type": "City",
+    "tagline": "Align event and leisure inventory with booking demand",
+    "description": "Hotel OTA management in Abu Dhabi for city, island and resort hotels. Review group release dates, family room mappings, offers and net channel revenue.",
+    "intro": "A capital-city business hotel, a Yas Island family property and a Saadiyat leisure resort need different OTA offers. Koonafa Global can help scope a review that separates event-related bookings, leisure demand and contracted room blocks.",
+    "sections": [
+      ["Coordinate group room blocks with public availability", "Use a real meeting or event date to review how a tentative room block changes public inventory. Check when unsold rooms return to the channel manager and who authorises a release if the block is extended. Test an amendment before committing wider inventory."],
+      ["Check family rooms and packaged stays", "Compare child ages, extra beds, meal plans and cancellation terms across the property system and its OTA listings. Where a room offer includes an attraction or other experience, confirm eligibility, redemption dates and the guest-facing checkout copy with the supplier."],
+      ["Separate city demand from leisure campaigns", "Benchmark one city-event week and one leisure period separately. Monitor stayed room nights, cancellations and average daily rate after the event window. Review whether a family or resort promotion adds incremental stays during the intended dates."],
+      ["Turn review themes into operational fixes", "Group feedback by issue, such as shuttle timing, package redemption or room assignment, and route recurring problems to a named hotel owner. Check that revised guest instructions are consistent across channels before measuring the next period."]
+    ],
+    "review": ["Share your group-release calendar, main room categories and relevant leisure offers.", "Test one event date and one family or resort stay across priority channels.", "Agree ownership for group release, package content and recurring review issues."],
+    "faq": [["Can group bookings affect OTA availability?", "They can when the group block draws from inventory also used by OTAs. Review the property’s block and release rules and test how a booking or amendment affects public stock."], ["Can OTA listings include Yas Island or other attraction access?", "Only where the specific rate plan includes it. Verify redemption terms, dates, age rules and what the OTA checkout actually promises."]],
+    "source": ["Experience Abu Dhabi", "https://visitabudhabi.ae/en"]
+  },
+  {
+    "market": "Ras Al Khaimah",
+    "path": "/global/UAE/ras-al-khaimah/hotel-ota-management/",
+    "hub": "/global/UAE/ras-al-khaimah/",
+    "type": "City",
+    "tagline": "Sell resort packages with clear inclusions and healthy margins",
+    "description": "Hotel OTA management in Ras Al Khaimah for coastal resorts and independent hotels. Check family occupancy, meal plans, channel rates and resort promotions.",
+    "intro": "Ras Al Khaimah resorts often sell the same rooms under different meal plans and stay packages. Koonafa Global can help scope an OTA review that compares those offers accurately and keeps child pricing, entitlements and availability consistent.",
+    "sections": [
+      ["Compare meal plans on equal terms", "Check room-only, bed-and-breakfast, half-board and all-inclusive rates separately. Document meal venues, children’s entitlements and any exclusions that affect the end price. Review the final OTA checkout view for one family and one couple on the same dates."],
+      ["Match villas and family units to real inventory", "Verify whether an OTA sells a room, a multi-bedroom unit or a shared room category. Compare bedding, maximum occupancy, extra beds and pool or beach access with the property record. Test amendments where more than one unit type can fulfil a booking."],
+      ["Set promotion limits before opening resort inventory", "Test a midweek or shoulder-period offer before using it on resort weekends. Check which channels support minimum stays and blackout dates. Log the funded discount, cancellation window and any experience costs included in the promotion."],
+      ["Measure the cost of the full stay", "Compare stayed room revenue with commissions, funded discounts and package delivery costs. Record cancellations and changes separately. If two offers sell similar room nights, check which leaves a better contribution after meals or other benefits."]
+    ],
+    "review": ["Share your resort listings, current meal plans and priority stay dates.", "Check family occupancy, checkout price and inventory for one sample package.", "Agree the first listing corrections and the demand window for a promotion test."],
+    "faq": [["Can the review cover all-inclusive or half-board rates?", "Yes. Share each package’s inclusions and child policies so equivalent offers can be compared and guest-facing wording can be reconciled."], ["What should hotels check before adding adventure experiences?", "Ask the operator to confirm availability, eligibility, access and cancellation terms. Make clear whether the hotel rate includes a confirmed activity, a voucher or a separate booking."]],
+    "source": ["Visit Ras Al Khaimah", "https://visitrasalkhaimah.com/"]
+  },
+  {
+    "market": "Sharjah",
+    "path": "/global/UAE/sharjah/hotel-ota-management/",
+    "hub": "/global/UAE/sharjah/",
+    "type": "City",
+    "tagline": "Make family, business and longer stays easier to book",
+    "description": "Hotel OTA management in Sharjah for family hotels, business stays and serviced apartments. Review occupancy, long-stay rates and channel performance.",
+    "intro": "Sharjah family hotels and serviced apartments can sell different packages to cultural visitors, business travellers and extended-stay guests. Koonafa Global can help define OTA support around accurate listings and the type of demand your property needs.",
+    "sections": [
+      ["Check family, cultural and business listing details", "Review language, location information, parking, breakfast and room occupancy on the mobile listing. For cultural itineraries and business stays, describe transfer arrangements or journey estimates only where they are verified and explain what the hotel rate includes."],
+      ["Audit weekly and monthly stay rules", "Compare your standard, weekly and monthly rates on identical stay dates. Check deposit amounts, utilities, housekeeping frequency, early departure conditions and any fixed fees. Confirm the long-stay offer is visible only for the appropriate booking window and room type."],
+      ["Keep channels aligned during extended stays", "Run a booking extension against one apartment category. Check whether unit allocation and public availability update together when guests stay longer or a room enters maintenance. Give the front desk a contact for channel-manager exceptions."],
+      ["Separate short-stay acquisition from extended-stay yield", "Compare costs and stayed ADR by length of stay instead of blending all bookings. Include promotional discounts and the operational costs of servicing longer stays when comparing channel offers. Review repeat account bookings separately from first-time OTA demand."]
+    ],
+    "review": ["Share your property listings, occupancy rules and weekly or monthly offer terms.", "Compare a short stay with a longer stay and test one availability extension.", "Review listing corrections and set separate benchmarks for the two booking patterns."],
+    "faq": [["Can OTA management support Sharjah serviced apartments?", "Yes. The scope can include room and unit mapping, long-stay rules and how cleaning, deposit and cancellation terms appear at checkout."], ["Should family and extended-stay promotions be reported together?", "Report them separately when booking windows, charges and service costs differ. This lets you see which rate plan is producing stayed room nights and contribution."]],
+    "source": ["Visit Sharjah", "https://www.visitsharjah.com/"]
+  }
+]

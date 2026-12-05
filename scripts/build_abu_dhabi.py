@@ -124,6 +124,9 @@ def directory(topics, legacy):
 
 
 def page(topic, related):
+    if topic["slug"] == "hotel-ota-management":
+        from build_uae_hotel_ota import TOPICS, render
+        return render(next(item for item in TOPICS if item["market"] == "Abu Dhabi"))
     title, tagline, approach, audience = (
         topic[key] for key in ("title", "tagline", "action", "audience")
     )
