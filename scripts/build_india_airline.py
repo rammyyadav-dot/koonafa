@@ -70,6 +70,9 @@ def planning_section(planning):
 
 
 def render(topic, topics, planning):
+    passenger_services = ""
+    if topic["slug"] == "passenger-gsa-india":
+        passenger_services = (ROOT / "components/india-passenger-gsa.template").read_text(encoding="utf-8")
     heading = topic["heading"]
     canonical = HOST + path(topic)
     body = topic["body"]
@@ -78,6 +81,10 @@ def render(topic, topics, planning):
     if len(description) > 160:
         description = tagline
     social_description = body if len(body) <= 180 else body.split(". ", 1)[0].rstrip(".") + "."
+    if passenger_services:
+        description = ("Passenger airline GSA services in India for route assessment, travel agency sales, "
+                       "trade marketing and airline-approved ticket servicing.")
+        social_description = description
     title = topic["seo_title"]
     is_hub = not topic["slug"]
     proposal = path(topics[-1])
@@ -166,7 +173,7 @@ def render(topic, topics, planning):
 <dl><dt>{"Planning resources" if topic["group"] == "guides" else "What we can scope"}</dt>
 <dd>{escape(topic["deliverable"])}.</dd></dl></div>
 </div></section>
-{planning_section(planning)}{directory(topics[1:]) if is_hub else related(topic, topics)}
+{passenger_services}{planning_section(planning)}{directory(topics[1:]) if is_hub else related(topic, topics)}
 <section class="callout" id="contact"><div class="wrap callout-inner">
 <div><h2>Speak with <em>Koonafa Global.</em></h2><p>Share the carrier, routes or commercial priorities you’d like to discuss.</p></div>
 <a class="btn" href="{enquiry}">Email Your Enquiry</a></div></section>

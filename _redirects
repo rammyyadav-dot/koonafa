@@ -78,3 +78,9 @@
 /global/UAE/abu-dhabi/bedbank-contracting-support/ /global/UAE/abu-dhabi/hotel-b2b-contracting/ 301
 /global/UAE/abu-dhabi/bedbank-contracting-support/index.html /global/UAE/abu-dhabi/hotel-b2b-contracting/ 301
 # ABU DHABI KEYWORD ALIASES END
+
+# Passenger airline GSA canonical page
+/gsa/passenger-airline-gsa-india /global/india/airline-representation-in-india/passenger-gsa-india/ 301
+/gsa/passenger-airline-gsa-india.html /global/india/airline-representation-in-india/passenger-gsa-india/ 301
+/gsa/passenger-airline-gsa-india/ /global/india/airline-representation-in-india/passenger-gsa-india/ 301
+/gsa/passenger-airline-gsa-india/index.html /global/india/airline-representation-in-india/passenger-gsa-india/ 301
