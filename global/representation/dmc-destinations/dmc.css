@@ -14,3 +14,43 @@
 .dmc-wa-close { position: absolute; right: .35rem; top: .25rem; width: 44px; height: 44px; border: 0; background: transparent; color: #1a1a1a; cursor: pointer; font: inherit; }
 .dmc-wa-panel strong { display: block; padding-right: 2.4rem; }
 @media print { .dmc-wa { display: none; } }
+
+.dmc-convert-wrap { width: min(74rem, calc(100% - 2rem)); margin-inline: auto; }
+.dmc-convert-hero { background: #0D0F12; color: #F8F7F4; padding-block: clamp(2.25rem, 6vw, 5rem); }
+.gsa-page .dmc-convert-hero { padding-top: clamp(7rem, 12vw, 10rem); }
+.dmc-convert-layout { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); align-items: center; gap: clamp(1rem, 4vw, 4rem); }
+.dmc-convert-hero h1 { color: #F8F7F4; font: 500 clamp(2.25rem, 5.5vw, 5rem)/1.04 "Cormorant Garamond", Georgia, serif; margin: .6rem 0 1rem; text-wrap: balance; }
+.dmc-convert-eyebrow { font: 700 .83rem/1.4 "Plus Jakarta Sans", system-ui, sans-serif; color: #C5A46D; letter-spacing: .08em; }
+.dmc-convert-subtitle { font-size: clamp(1.05rem, 2.25vw, 1.35rem); color: #F8F7F4; }
+.dmc-convert-pills, .dmc-convert-trust ul, .dmc-convert-grid { list-style: none; padding: 0; }
+.dmc-convert-pills { display: flex; flex-wrap: wrap; gap: .45rem; }
+.dmc-convert-pills li { border: 1px solid #A18B63; border-radius: 2rem; padding: .38rem .65rem; font-size: .84rem; }
+.dmc-convert-card { background: #F8F7F4; color: #0D0F12; padding: clamp(1rem, 3vw, 1.75rem); border: 1px solid #C5A46D; border-radius: .7rem; }
+.dmc-convert-card h2 { font-size: 1.45rem; margin: 0 0 1rem; }
+.dmc-convert-card fieldset { min-width: 0; margin: 0; padding: 0; border: 0; }
+.dmc-convert-card legend { font-weight: 750; margin-bottom: .5rem; }
+.dmc-convert-card label { margin-bottom: .6rem; font-size: .92rem; }
+.dmc-convert-options label { display: flex; align-items: center; gap: .5rem; min-height: 44px; padding: .2rem .45rem; border: 1px solid #B5AB9B; }
+.dmc-convert-fields { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: .5rem; }
+.dmc-convert-fields label { display: grid; gap: .25rem; min-width: 0; }
+.dmc-convert-fields input, .dmc-convert-fields select { width: 100%; min-height: 44px; border: 1px solid #766B59; background: #fff; color: #0D0F12; font: inherit; padding-inline: .45rem; }
+.dmc-convert-button, .dmc-convert-secondary, [data-dmc-tabs] button, [data-dmc-exit] button { min-height: 44px; font: inherit; cursor: pointer; padding: .45rem .8rem; }
+.dmc-convert-button { background: #C5A46D; border: 1px solid #0D0F12; color: #0D0F12; border-radius: 2rem; font-weight: 800; }
+.dmc-convert-secondary { background: transparent; color: #0D0F12; border: 0; text-decoration: underline; }
+.dmc-convert-actions { display: flex; gap: .5rem; flex-wrap: wrap; }
+.dmc-convert-trust { background: #F8F7F4; color: #0D0F12; padding-block: .8rem; }
+.dmc-convert-trust ul, .dmc-convert-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr)); gap: .75rem; margin-block: .35rem; }
+.dmc-convert-trust strong, .dmc-convert-grid strong { display: block; }
+.dmc-convert-grid li { background: #F8F7F4; border: 1px solid #D9D0C0; padding: .8rem; }
+.dmc-convert-body { margin-block: 2rem; }
+.dmc-convert-body a { text-decoration: underline; }
+.dmc-convert-body summary { cursor: pointer; min-height: 44px; padding-block: .6rem; }
+.dmc-convert-body details { border-bottom: 1px solid #D9D0C0; }
+[data-dmc-tabs] [role="tablist"]:not([hidden]) { display: flex; flex-wrap: wrap; gap: .45rem; }
+[data-dmc-tabs] button { border: 1px solid #766B59; background: #F8F7F4; color: #0D0F12; }
+[data-dmc-tabs] [aria-selected="true"] { background: #0D0F12; color: #F8F7F4; }
+[data-dmc-exit] { position: fixed; inset: 0; margin: auto; width: min(30rem, calc(100% - 2rem)); padding: 1.5rem; border: 1px solid #C5A46D; background: #F8F7F4; color: #0D0F12; }
+[data-dmc-exit]::backdrop { background: #0D0F12AA; }
+.dmc-convert-hero [hidden], [data-dmc-tabs] [hidden] { display: none !important; }
+@media (max-width: 740px) { .dmc-convert-layout { grid-template-columns: 1fr; } }
+@media (max-width: 380px) { .dmc-convert-fields { grid-template-columns: 1fr; } }
