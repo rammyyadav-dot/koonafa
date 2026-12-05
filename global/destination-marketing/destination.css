@@ -1,0 +1,57 @@
+.hero {
+  background: var(--charcoal);
+}
+.hero::after {
+  background: #4a4a4a;
+}
+.mast-inner {
+  gap: .75rem 2rem;
+  flex-wrap: wrap;
+  padding-block: .75rem;
+}
+.destination-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .2rem 1.2rem;
+  align-items: center;
+}
+.destination-nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-size: .8rem;
+}
+.destination-copy {
+  max-width: min(90%, 74ch);
+}
+.destination-copy h2, .directory h2, .directory h3 {
+  color: var(--charcoal);
+  font: 500 var(--fs-h2)/1.2 var(--serif);
+}
+.destination-copy h2:not(:first-child) {
+  margin-top: 2rem;
+}
+.destination-copy a, .directory a {
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+.directory ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr));
+  list-style: none;
+  padding: 0;
+  gap: .2rem 1.25rem;
+}
+.directory a {
+  display: flex;
+  min-height: 44px;
+  align-items: center;
+}
+.hero .btn {
+  margin: .4rem .35rem .4rem 0;
+}
+@media (max-width: 42rem) {
+  .mast {
+    position: static;
+  }
+}
