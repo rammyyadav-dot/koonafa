@@ -360,6 +360,7 @@ def render(page, pages):
                     link('GSA', '/GSA'), link('About', 'https://www.koonafa.com/About')))
     if is_hub:
         nav += ' ' + link('India DMC', '/india/dmc/')
+        nav += ' ' + link('Trade Representation', '/india/trade-representation/')
     contact_title = page.second_heading if is_hub else 'Discuss your India brief'
     contact_copy = (page.second_body if is_hub else
                     'Share your property, target audience and the dates or segments you want to grow.')

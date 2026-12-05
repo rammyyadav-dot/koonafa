@@ -1,0 +1,101 @@
+id,keyword,brief_volume,intent
+1,tourism representation agency in india,1000,Transactional
+2,gsa representation in india,1000,Transactional
+3,tourism representation in mumbai,500,Transactional
+4,tourism representation in delhi,500,Transactional
+5,tourism board representation india,100,Transactional
+6,tourism board gsa delhi,50,Transactional
+7,hotel representation company in india,1000,Transactional
+8,hotel sales representation mumbai,100,Transactional
+9,dmc representation in india,1000,Transactional
+10,dmc sales representation india,100,Transactional
+11,attractions representation in india,100,Transactional
+12,tours and activities gsa india,100,Transactional
+13,airline gsa representation india,1000,Transactional
+14,b2b travel wholesaler representation india,100,Transactional
+15,transport and car rental gsa india,100,Transactional
+16,tmc representation in india,100,Transactional
+17,b2b hotel contracting india,1000,Transactional
+18,pan india travel trade representation,100,Transactional
+19,destination marketing agency india,1000,Transactional
+20,mice representation agency india,100,Transactional
+21,luxury hospitality representation india,100,Transactional
+22,cruise and ferry gsa india,100,Transactional
+23,b2b travel portal sales india,100,Transactional
+24,appoint gsa representative in india,100,Transactional
+25,travel wholesalers in india,1000,Commercial
+26,travel wholesalers in mumbai,500,Commercial
+27,travel wholesalers in delhi,500,Commercial
+28,travel wholesalers in bengaluru,500,Commercial
+29,tours attractions and activities india b2b,500,Commercial
+30,theme park ticket distribution india,500,Commercial
+31,international attractions b2b contracting india,100,Commercial
+32,sightseeing tours b2b sales india,100,Commercial
+33,tourism boards in india,1000,Commercial
+34,national tourism office representation india,100,Commercial
+35,tourist transport companies in india,1000,Commercial
+36,luxury chauffeur and coach contracting india,100,Commercial
+37,airport transfer suppliers india,100,Commercial
+38,travel management companies in india,1000,Commercial
+39,tmc corporate hotel program india,100,Commercial
+40,tmc ground transport and mice india,100,Commercial
+41,tour operators in india,10000,Commercial
+42,outbound tour operators in mumbai,1000,Commercial
+43,outbound tour operators in delhi,1000,Commercial
+44,outbound tour operators in bangalore,500,Commercial
+45,ticketing agencies in india,1000,Commercial
+46,iata air ticketing consolidators mumbai delhi,500,Commercial
+47,retail travel agencies in india,10000,Commercial
+48,travel agencies in mumbai delhi bangalore,1000,Commercial
+49,b2b hotel distribution india,500,Commercial
+50,b2b attraction api integration india,100,Commercial
+51,dmc partner network india,500,Commercial
+52,india outbound market entry for hotels,500,Commercial
+53,india to uae travel trade representation,500,Commercial
+54,india to southeast asia travel sales,500,Commercial
+55,india to europe travel trade representation,500,Commercial
+56,india to middle east travel representation,500,Commercial
+57,satte exhibition representation delhi,500,Commercial-Info
+58,ttf mumbai and bittb representation,500,Commercial-Info
+59,india tourism roadshows and trade workshops,500,Commercial-Info
+60,luxury travel roadshows india,100,Commercial-Info
+61,fam trips to international destinations for indian agents,500,Commercial-Info
+62,travel agent training webinars india,500,Commercial-Info
+63,hotel contracting rates india outbound 2026,500,Commercial-Info
+64,international hotel contracting for indian market,500,Commercial-Info
+65,tcs and tcs on foreign tour packages india,500,Commercial-Info
+66,rbi lrs guidelines for travel agents india,500,Commercial-Info
+67,gst on tour operators and travel agents india,500,Commercial-Info
+68,iata bsp india accreditation for gsa,100,Commercial-Info
+69,how to sell to indian travel trade,500,Commercial-Info
+70,how to pitch tourism boards in india,100,Commercial-Info
+71,attractions dynamic pricing for indian market,100,Commercial-Info
+72,tmc corporate procurement rfq india,500,Commercial-Info
+73,gsa vs direct branch office in india,500,Commercial-Info
+74,wholesaler vs dmc in indian travel market,500,Commercial-Info
+75,india outbound travel market report 2026,1000,Commercial-Info
+76,indian family and wedding tourism trends,500,Commercial-Info
+77,koonafa global india representation case studies,100,Commercial-Info
+78,setting up travel representation office in mumbai,100,Commercial-Info
+79,setting up travel representation office in delhi,100,Commercial-Info
+80,pan india sales network for international tourism,500,Commercial-Info
+81,what is a gsa in travel and tourism india,500,Informational
+82,what does a hotel representation company do india,500,Informational
+83,how to start a travel agency in india,5000,Informational
+84,how to start a tour operator business in india,1000,Informational
+85,how to partner with indian tour operators,500,Informational
+86,top source cities for indian outbound travel,1000,Informational
+87,mice and corporate offsite venues for indian companies,500,Informational
+88,best time for travel trade roadshows in india,500,Informational
+89,b2b travel trade directory india,500,Informational
+90,hotel rate parity and b2b contracting india,100,Informational
+91,xml api connectivity for indian travel portals,100,Informational
+92,vegetarian and jain food catering for global hotels,500,Informational
+93,cultural nuances in indian travel sales,500,Informational
+94,luxury and uhnw travel preferences in india,500,Informational
+95,visa facilitation and support for indian travelers,1000,Informational
+96,sustainable tourism initiatives in india outbound,100,Informational
+97,india tourism representation proposal template,100,Informational
+98,roi calculator for india gsa representation,100,Commercial-Info
+99,case study scaling indian outbound arrivals,100,Commercial-Info
+100,partner with koonafa global india,,Transactional
