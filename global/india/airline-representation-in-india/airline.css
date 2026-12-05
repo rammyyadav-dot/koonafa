@@ -15,3 +15,13 @@ body { font-size: 16px; }
 .air-footer { padding: 1.5rem 0; background: var(--cream); }
 @media (max-width: 950px) { .air-list { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 570px) { .air-list { grid-template-columns: 1fr; } }
+
+.passenger-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,16rem),1fr)); gap: 1rem; margin-top: 1.5rem; }
+.passenger-grid article { padding: 1.15rem; background: #fff; border: 1px solid var(--line); }
+.passenger-grid h3 { margin: 0 0 .55rem; font-size: 1.15rem; }
+.passenger-grid p { margin: 0; }
+.passenger-steps { padding-left: 1.4rem; }
+.passenger-steps li + li { margin-top: .75rem; }
+.passenger-faq details { border-bottom: 1px solid var(--line); }
+.passenger-faq summary { cursor: pointer; padding: .7rem 0; min-height: 44px; font-weight: 700; }
+.passenger-faq p { max-width: 72ch; margin-top: 0; }
