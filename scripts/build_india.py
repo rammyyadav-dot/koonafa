@@ -98,6 +98,10 @@ class Page:
         return branded if len(branded) <= 60 else self.title
 
     @property
+    def updated(self):
+        return '2026-12-05' if self.slug == 'ota-management' else CONTENT_UPDATED
+
+    @property
     def cluster(self):
         return next(key for key, (numbers, _, _, _) in CLUSTERS.items() if self.number in numbers)
 
@@ -173,7 +177,7 @@ def markup(page, trail, pages):
         'publisher': {'@id': organization['@id']},
         'breadcrumb': {'@id': crumbs['@id']},
         'about': {'@type': 'Thing', 'name': page.title},
-        'abstract': page.answer, 'spatialCoverage': places, 'dateModified': CONTENT_UPDATED,
+        'abstract': page.answer, 'spatialCoverage': places, 'dateModified': page.updated,
         'primaryImageOfPage': {'@id': image['@id']},
     }
     graph = [organization, webpage, crumbs, image]
@@ -190,11 +194,19 @@ def markup(page, trail, pages):
         }
         webpage['mainEntity'] = {'@id': listing['@id']}
         graph.append(listing)
+    elif page.slug == 'ota-management':
+        service = {
+            '@type': 'Service', '@id': canonical + '#service',
+            'name': page.title, 'description': page.description,
+            'url': canonical, 'provider': {'@id': organization['@id']}, 'areaServed': COUNTRY,
+        }
+        webpage['mainEntity'] = {'@id': service['@id']}
+        graph.append(service)
     else:
         article = {
             '@type': 'Article', '@id': canonical + '#article', 'headline': page.title,
             'description': page.description, 'abstract': page.answer, 'inLanguage': 'en-IN',
-            'dateModified': CONTENT_UPDATED, 'spatialCoverage': places,
+            'dateModified': page.updated, 'spatialCoverage': places,
             'mainEntityOfPage': {'@id': webpage['@id']},
             'articleSection': CLUSTERS[page.cluster][2],
             'author': {'@id': organization['@id']}, 'publisher': {'@id': organization['@id']},
@@ -260,13 +272,17 @@ def topic_sections(page, pages):
         links.insert(0, (f'All {label.lower()} topics', pages[pillar].url))
     if page.number in EXISTING:
         links.append(EXISTING[page.number])
+    extra = ''
+    if page.slug == 'ota-management':
+        extra = (ROOT / 'components/india-hotel-ota.template').read_text().rstrip()
+        links += [('Compare channel fees', '/global/hotel-distribution/technology/channel-manager-pricing-for-hotels/#compare-fees')]
     detail = f'''<section class="section" id="overview">
   <div class="wrap india-copy-layout">
     <div class="india-copy">
       <h2>{escape(page.heading)}</h2>
       <p>{escape(page.body)}</p>
       <h2>{escape(page.second_heading)}</h2>
-      <p>{escape(page.second_body)}</p>
+      <p>{escape(page.second_body)}</p>{chr(10) + extra if extra else ''}
     </div>
     <aside class="india-related" aria-labelledby="related-title">
       <h2 id="related-title">Related reading</h2>
@@ -364,13 +380,20 @@ def render(page, pages):
     contact_title = page.second_heading if is_hub else 'Discuss your India brief'
     contact_copy = (page.second_body if is_hub else
                     'Share your property, target audience and the dates or segments you want to grow.')
+    hero_cta = 'Discuss your project'
+    if page.slug == 'ota-management':
+        hero_cta = 'Request an OTA review'
+        contact_title = 'Discuss an OTA review for your hotel'
+        contact_copy = 'Share your property name, city and active OTAs. Tell us which listing, availability or commission issue you want to review first.'
+        message = quote('Hello Koonafa Global, I would like to discuss an OTA review for my hotel in India.')
+        action = f'<a class="btn btn-light" href="https://wa.me/919172712982?text={message}">Ask on WhatsApp</a>'
     title, description = escape(page.title), escape(page.description)
     seo_title = escape(page.seo_title)
     social_title = escape(f'{page.title} | Koonafa Global')
-    is_article = page.number not in COLLECTIONS
+    is_article = page.number not in COLLECTIONS and page.slug != 'ota-management'
     social_type = 'article' if is_article else 'website'
     article_section = (f'\n  <meta property="article:section" content="{escape(cluster_label)}">'
-                       f'\n  <meta property="article:modified_time" content="{CONTENT_UPDATED}">'
+                       f'\n  <meta property="article:modified_time" content="{page.updated}">'
                        if is_article else '')
     region = LOCAL_MARKETS.get(page.number, ('India', 'Country', 'IN'))[2]
     return f'''<!doctype html>
@@ -428,7 +451,7 @@ def render(page, pages):
         <p class="eyebrow">{escape(cluster_label)}</p>
         <h1 id="page-title">{title}</h1>
         <p class="hero-lead" id="summary">{escape(page.answer)}</p>
-        <div class="btns"><a class="btn btn-gold" href="#contact">Discuss your project</a>{action}</div>
+        <div class="btns"><a class="btn btn-gold" href="#contact">{hero_cta}</a>{action}</div>
       </div>
     </section>
 {sections}
@@ -452,7 +475,7 @@ def expected_files():
     for page in pages.values():
         entry = ET.SubElement(sitemap, 'url')
         ET.SubElement(entry, 'loc').text = HOST + page.url
-        ET.SubElement(entry, 'lastmod').text = CONTENT_UPDATED
+        ET.SubElement(entry, 'lastmod').text = page.updated
     ET.indent(sitemap, space='  ')
     files[ROOT / 'sitemap-india.xml'] = '<?xml version="1.0" encoding="UTF-8"?>\n' + ET.tostring(
         sitemap, encoding='unicode') + '\n'
