@@ -9,7 +9,8 @@
     "path": "/global/representation/dmc-destinations/andaman/",
     "existing": false,
     "intent": "Transactional",
-    "format": "B2B Service Guide"
+    "format": "B2B Service Guide",
+    "keyword": "andaman dmc"
   },
   {
     "slug": "india-dmc",
@@ -21,7 +22,8 @@
     "path": "/india/dmc/",
     "existing": true,
     "intent": "Transactional",
-    "format": "B2B Service Guide"
+    "format": "B2B Service Guide",
+    "keyword": "dmc in india"
   },
   {
     "slug": "goa",
@@ -33,7 +35,8 @@
     "path": "/india/dmc/goa-dmc-tour-operator/",
     "existing": true,
     "intent": "Transactional",
-    "format": "B2B Service Guide"
+    "format": "B2B Service Guide",
+    "keyword": "goa dmc b2b"
   },
   {
     "slug": "gujarat",
@@ -45,7 +48,8 @@
     "path": "/global/representation/dmc-destinations/gujarat/",
     "existing": false,
     "intent": "Transactional",
-    "format": "B2B Service Guide"
+    "format": "B2B Service Guide",
+    "keyword": "gujarat dmc"
   },
   {
     "slug": "himachal",
@@ -57,7 +61,8 @@
     "path": "/global/representation/dmc-destinations/himachal/",
     "existing": false,
     "intent": "Transactional",
-    "format": "B2B Service Guide"
+    "format": "B2B Service Guide",
+    "keyword": "himachal dmc"
   },
   {
     "slug": "kashmir-ladakh",
@@ -69,7 +74,8 @@
     "path": "/india/dmc/ladakh-and-kashmir-dmc/",
     "existing": true,
     "intent": "Transactional",
-    "format": "B2B Service Guide"
+    "format": "B2B Service Guide",
+    "keyword": "kashmir dmc"
   },
   {
     "slug": "kerala",
@@ -81,7 +87,8 @@
     "path": "/india/dmc/kerala-dmc-tour-operator/",
     "existing": true,
     "intent": "Transactional",
-    "format": "B2B Service Guide"
+    "format": "B2B Service Guide",
+    "keyword": "dmc in kerala"
   },
   {
     "slug": "madhya-pradesh",
@@ -93,7 +100,8 @@
     "path": "/global/representation/dmc-destinations/madhya-pradesh/",
     "existing": false,
     "intent": "Transactional",
-    "format": "B2B Service Guide"
+    "format": "B2B Service Guide",
+    "keyword": "madhya pradesh dmc"
   },
   {
     "slug": "rajasthan",
@@ -105,7 +113,8 @@
     "path": "/india/dmc/rajasthan-dmc-tour-operator/",
     "existing": true,
     "intent": "Transactional",
-    "format": "B2B Service Guide"
+    "format": "B2B Service Guide",
+    "keyword": "dmc rajasthan"
   },
   {
     "slug": "amritsar",
@@ -117,7 +126,8 @@
     "path": "/global/representation/dmc-destinations/amritsar/",
     "existing": false,
     "intent": "Transactional",
-    "format": "B2B Service Guide"
+    "format": "B2B Service Guide",
+    "keyword": "dmc amritsar"
   },
   {
     "slug": "karnataka",
@@ -129,7 +139,8 @@
     "path": "/global/representation/dmc-destinations/karnataka/",
     "existing": false,
     "intent": "Transactional",
-    "format": "B2B Service Guide"
+    "format": "B2B Service Guide",
+    "keyword": "karnataka dmc"
   },
   {
     "slug": "lakshadweep",
@@ -141,7 +152,8 @@
     "path": "/global/representation/dmc-destinations/lakshadweep/",
     "existing": false,
     "intent": "Transactional",
-    "format": "B2B Service Guide"
+    "format": "B2B Service Guide",
+    "keyword": "lakshadweep dmc in india"
   },
   {
     "slug": "manali",
@@ -153,7 +165,8 @@
     "path": "/global/representation/dmc-destinations/manali/",
     "existing": false,
     "intent": "Transactional",
-    "format": "B2B Service Guide"
+    "format": "B2B Service Guide",
+    "keyword": "manali dmc"
   },
   {
     "slug": "nainital",
@@ -165,7 +178,8 @@
     "path": "/global/representation/dmc-destinations/nainital/",
     "existing": false,
     "intent": "Transactional",
-    "format": "B2B Service Guide"
+    "format": "B2B Service Guide",
+    "keyword": "nainital dmc"
   },
   {
     "slug": "northeast-india",
@@ -177,7 +191,8 @@
     "path": "/global/representation/dmc-destinations/northeast-india/",
     "existing": false,
     "intent": "Transactional",
-    "format": "B2B Service Guide"
+    "format": "B2B Service Guide",
+    "keyword": "north east india dmc"
   },
   {
     "slug": "sikkim-darjeeling",
@@ -189,7 +204,8 @@
     "path": "/global/representation/dmc-destinations/sikkim-darjeeling/",
     "existing": false,
     "intent": "Transactional",
-    "format": "B2B Service Guide"
+    "format": "B2B Service Guide",
+    "keyword": "sikkim darjeeling dmc"
   },
   {
     "slug": "srinagar",
@@ -201,7 +217,8 @@
     "path": "/global/representation/dmc-destinations/srinagar/",
     "existing": false,
     "intent": "Transactional",
-    "format": "B2B Service Guide"
+    "format": "B2B Service Guide",
+    "keyword": "srinagar dmc"
   },
   {
     "slug": "uttarakhand",
@@ -213,7 +230,8 @@
     "path": "/global/representation/dmc-destinations/uttarakhand/",
     "existing": false,
     "intent": "Transactional",
-    "format": "B2B Service Guide"
+    "format": "B2B Service Guide",
+    "keyword": "dmc for uttarakhand"
   },
   {
     "slug": "mumbai",
@@ -225,7 +243,8 @@
     "path": "/india/dmc/dmc-in-mumbai/",
     "existing": true,
     "intent": "Commercial",
-    "format": "Procurement Guide"
+    "format": "Procurement Guide",
+    "keyword": "dmc in mumbai"
   },
   {
     "slug": "europe",
@@ -237,7 +256,8 @@
     "path": "/gsa/europe-dmc-representation-india",
     "existing": true,
     "intent": "Commercial",
-    "format": "Procurement Guide"
+    "format": "Procurement Guide",
+    "keyword": "europe dmc in india"
   },
   {
     "slug": "japan",
@@ -249,7 +269,8 @@
     "path": "/global/representation/dmc-destinations/japan/",
     "existing": false,
     "intent": "Commercial",
-    "format": "Procurement Guide"
+    "format": "Procurement Guide",
+    "keyword": "japan dmc in india"
   },
   {
     "slug": "sri-lanka",
@@ -261,7 +282,8 @@
     "path": "/global/representation/dmc-destinations/sri-lanka/",
     "existing": false,
     "intent": "Commercial",
-    "format": "Procurement Guide"
+    "format": "Procurement Guide",
+    "keyword": "sri lanka dmc in india"
   },
   {
     "slug": "thailand",
@@ -273,7 +295,8 @@
     "path": "/global/representation/dmc-destinations/thailand/",
     "existing": false,
     "intent": "Commercial",
-    "format": "Procurement Guide"
+    "format": "Procurement Guide",
+    "keyword": "thailand dmc in india"
   },
   {
     "slug": "vietnam",
@@ -285,7 +308,8 @@
     "path": "/global/representation/dmc-destinations/vietnam/",
     "existing": false,
     "intent": "Commercial",
-    "format": "Procurement Guide"
+    "format": "Procurement Guide",
+    "keyword": "vietnam dmc in india"
   },
   {
     "slug": "almaty",
@@ -297,7 +321,8 @@
     "path": "/global/representation/dmc-destinations/almaty/",
     "existing": false,
     "intent": "Commercial",
-    "format": "Procurement Guide"
+    "format": "Procurement Guide",
+    "keyword": "almaty dmc in india"
   },
   {
     "slug": "australia",
@@ -309,7 +334,8 @@
     "path": "/global/representation/dmc-destinations/australia/",
     "existing": false,
     "intent": "Commercial",
-    "format": "Procurement Guide"
+    "format": "Procurement Guide",
+    "keyword": "australia dmc in india"
   },
   {
     "slug": "baku",
@@ -321,7 +347,8 @@
     "path": "/global/representation/dmc-destinations/baku/",
     "existing": false,
     "intent": "Commercial",
-    "format": "Procurement Guide"
+    "format": "Procurement Guide",
+    "keyword": "baku dmc in india"
   },
   {
     "slug": "bali",
@@ -333,7 +360,8 @@
     "path": "/global/representation/dmc-destinations/bali/",
     "existing": false,
     "intent": "Commercial",
-    "format": "Procurement Guide"
+    "format": "Procurement Guide",
+    "keyword": "bali dmc in india"
   },
   {
     "slug": "bhutan",
@@ -345,7 +373,8 @@
     "path": "/global/representation/dmc-destinations/bhutan/",
     "existing": false,
     "intent": "Commercial",
-    "format": "Procurement Guide"
+    "format": "Procurement Guide",
+    "keyword": "bhutan dmc in india"
   },
   {
     "slug": "cambodia",
@@ -357,7 +386,8 @@
     "path": "/global/representation/dmc-destinations/cambodia/",
     "existing": false,
     "intent": "Commercial",
-    "format": "Procurement Guide"
+    "format": "Procurement Guide",
+    "keyword": "cambodia dmc in india"
   },
   {
     "slug": "canada",
@@ -369,7 +399,8 @@
     "path": "/global/representation/dmc-destinations/canada/",
     "existing": false,
     "intent": "Commercial",
-    "format": "Procurement Guide"
+    "format": "Procurement Guide",
+    "keyword": "canada dmc in india"
   },
   {
     "slug": "croatia",
@@ -381,7 +412,8 @@
     "path": "/global/representation/dmc-destinations/croatia/",
     "existing": false,
     "intent": "Commercial",
-    "format": "Procurement Guide"
+    "format": "Procurement Guide",
+    "keyword": "croatia dmc in india"
   },
   {
     "slug": "bengaluru",
@@ -393,7 +425,8 @@
     "path": "/india/dmc/dmc-in-bangalore/",
     "existing": true,
     "intent": "Commercial",
-    "format": "Procurement Guide"
+    "format": "Procurement Guide",
+    "keyword": "dmc bangalore"
   },
   {
     "slug": "delhi",
@@ -405,7 +438,8 @@
     "path": "/india/dmc/dmc-in-delhi/",
     "existing": true,
     "intent": "Commercial",
-    "format": "Procurement Guide"
+    "format": "Procurement Guide",
+    "keyword": "dmc company delhi"
   },
   {
     "slug": "dubai",
@@ -417,7 +451,8 @@
     "path": "/gsa/middle-east-dmc-representation-india",
     "existing": true,
     "intent": "Commercial",
-    "format": "Procurement Guide"
+    "format": "Procurement Guide",
+    "keyword": "dubai dmc in india"
   },
   {
     "slug": "egypt",
@@ -429,7 +464,8 @@
     "path": "/global/representation/dmc-destinations/egypt/",
     "existing": false,
     "intent": "Commercial",
-    "format": "Procurement Guide"
+    "format": "Procurement Guide",
+    "keyword": "egypt dmc in india"
   },
   {
     "slug": "georgia",
@@ -441,7 +477,8 @@
     "path": "/global/representation/dmc-destinations/georgia/",
     "existing": false,
     "intent": "Commercial",
-    "format": "Procurement Guide"
+    "format": "Procurement Guide",
+    "keyword": "georgia dmc in india"
   },
   {
     "slug": "hong-kong",
@@ -453,7 +490,8 @@
     "path": "/global/representation/dmc-destinations/hong-kong/",
     "existing": false,
     "intent": "Commercial",
-    "format": "Procurement Guide"
+    "format": "Procurement Guide",
+    "keyword": "hong kong dmc in india"
   },
   {
     "slug": "iceland",
@@ -465,7 +503,8 @@
     "path": "/global/representation/dmc-destinations/iceland/",
     "existing": false,
     "intent": "Commercial",
-    "format": "Procurement Guide"
+    "format": "Procurement Guide",
+    "keyword": "iceland dmc in india"
   },
   {
     "slug": "india-directory",
@@ -477,7 +516,8 @@
     "path": "/global/representation/dmc-destinations/india-directory/",
     "existing": false,
     "intent": "Commercial",
-    "format": "Buyer Checklist"
+    "format": "Buyer Checklist",
+    "keyword": "list of dmc companies in india"
   },
   {
     "slug": "indonesia",
@@ -489,7 +529,8 @@
     "path": "/global/representation/dmc-destinations/indonesia/",
     "existing": false,
     "intent": "Commercial",
-    "format": "Procurement Guide"
+    "format": "Procurement Guide",
+    "keyword": "indonesia dmc in india"
   },
   {
     "slug": "israel",
@@ -501,7 +542,8 @@
     "path": "/global/representation/dmc-destinations/israel/",
     "existing": false,
     "intent": "Commercial",
-    "format": "Procurement Guide"
+    "format": "Procurement Guide",
+    "keyword": "israel dmc in india"
   },
   {
     "slug": "italy",
@@ -513,7 +555,8 @@
     "path": "/global/representation/dmc-destinations/italy/",
     "existing": false,
     "intent": "Commercial",
-    "format": "Procurement Guide"
+    "format": "Procurement Guide",
+    "keyword": "italy dmc in india"
   },
   {
     "slug": "jordan",
@@ -525,7 +568,8 @@
     "path": "/global/representation/dmc-destinations/jordan/",
     "existing": false,
     "intent": "Commercial",
-    "format": "Procurement Guide"
+    "format": "Procurement Guide",
+    "keyword": "jordan dmc in india"
   },
   {
     "slug": "kenya",
@@ -537,7 +581,8 @@
     "path": "/global/representation/dmc-destinations/kenya/",
     "existing": false,
     "intent": "Commercial",
-    "format": "Procurement Guide"
+    "format": "Procurement Guide",
+    "keyword": "kenya dmc in india"
   },
   {
     "slug": "london",
@@ -549,7 +594,8 @@
     "path": "/global/representation/dmc-destinations/london/",
     "existing": false,
     "intent": "Commercial",
-    "format": "Procurement Guide"
+    "format": "Procurement Guide",
+    "keyword": "london dmc in india"
   },
   {
     "slug": "malaysia",
@@ -561,7 +607,8 @@
     "path": "/global/representation/dmc-destinations/malaysia/",
     "existing": false,
     "intent": "Commercial",
-    "format": "Procurement Guide"
+    "format": "Procurement Guide",
+    "keyword": "malaysia dmc in india"
   },
   {
     "slug": "maldives",
@@ -573,7 +620,8 @@
     "path": "/global/representation/dmc-destinations/maldives/",
     "existing": false,
     "intent": "Commercial",
-    "format": "Procurement Guide"
+    "format": "Procurement Guide",
+    "keyword": "maldives dmc in delhi"
   },
   {
     "slug": "mauritius",
@@ -585,7 +633,8 @@
     "path": "/global/representation/dmc-destinations/mauritius/",
     "existing": false,
     "intent": "Commercial",
-    "format": "Procurement Guide"
+    "format": "Procurement Guide",
+    "keyword": "mauritius b2b dmc in india"
   },
   {
     "slug": "morocco",
@@ -597,7 +646,8 @@
     "path": "/global/representation/dmc-destinations/morocco/",
     "existing": false,
     "intent": "Commercial",
-    "format": "Procurement Guide"
+    "format": "Procurement Guide",
+    "keyword": "morocco dmc in india"
   },
   {
     "slug": "nepal",
@@ -609,7 +659,8 @@
     "path": "/global/representation/dmc-destinations/nepal/",
     "existing": false,
     "intent": "Commercial",
-    "format": "Procurement Guide"
+    "format": "Procurement Guide",
+    "keyword": "nepal dmc in india"
   },
   {
     "slug": "new-zealand",
@@ -621,7 +672,8 @@
     "path": "/global/representation/dmc-destinations/new-zealand/",
     "existing": false,
     "intent": "Commercial",
-    "format": "Procurement Guide"
+    "format": "Procurement Guide",
+    "keyword": "new zealand dmc in india"
   },
   {
     "slug": "norway",
@@ -633,7 +685,8 @@
     "path": "/global/representation/dmc-destinations/norway/",
     "existing": false,
     "intent": "Commercial",
-    "format": "Procurement Guide"
+    "format": "Procurement Guide",
+    "keyword": "norway dmc in india"
   },
   {
     "slug": "oman",
@@ -645,7 +698,8 @@
     "path": "/global/representation/dmc-destinations/oman/",
     "existing": false,
     "intent": "Commercial",
-    "format": "Procurement Guide"
+    "format": "Procurement Guide",
+    "keyword": "oman dmc in india"
   },
   {
     "slug": "qatar",
@@ -657,7 +711,8 @@
     "path": "/global/representation/dmc-destinations/qatar/",
     "existing": false,
     "intent": "Commercial",
-    "format": "Procurement Guide"
+    "format": "Procurement Guide",
+    "keyword": "qatar dmc in india"
   },
   {
     "slug": "russia",
@@ -669,7 +724,8 @@
     "path": "/global/representation/dmc-destinations/russia/",
     "existing": false,
     "intent": "Commercial",
-    "format": "Procurement Guide"
+    "format": "Procurement Guide",
+    "keyword": "russia dmc in india"
   },
   {
     "slug": "scandinavia",
@@ -681,7 +737,8 @@
     "path": "/global/representation/dmc-destinations/scandinavia/",
     "existing": false,
     "intent": "Commercial",
-    "format": "Procurement Guide"
+    "format": "Procurement Guide",
+    "keyword": "scandinavia dmc in india"
   },
   {
     "slug": "singapore",
@@ -693,7 +750,8 @@
     "path": "/global/representation/dmc-destinations/singapore/",
     "existing": false,
     "intent": "Commercial",
-    "format": "Procurement Guide"
+    "format": "Procurement Guide",
+    "keyword": "singapore dmc in india"
   },
   {
     "slug": "south-africa",
@@ -705,7 +763,8 @@
     "path": "/global/representation/dmc-destinations/south-africa/",
     "existing": false,
     "intent": "Commercial",
-    "format": "Procurement Guide"
+    "format": "Procurement Guide",
+    "keyword": "south africa dmc in india"
   },
   {
     "slug": "south-india",
@@ -717,7 +776,8 @@
     "path": "/global/representation/dmc-destinations/south-india/",
     "existing": false,
     "intent": "Commercial",
-    "format": "Procurement Guide"
+    "format": "Procurement Guide",
+    "keyword": "dmc for south india"
   },
   {
     "slug": "south-korea",
@@ -729,7 +789,8 @@
     "path": "/global/representation/dmc-destinations/south-korea/",
     "existing": false,
     "intent": "Commercial",
-    "format": "Procurement Guide"
+    "format": "Procurement Guide",
+    "keyword": "south korea dmc in india"
   },
   {
     "slug": "spain",
@@ -741,7 +802,8 @@
     "path": "/global/representation/dmc-destinations/spain/",
     "existing": false,
     "intent": "Commercial",
-    "format": "Procurement Guide"
+    "format": "Procurement Guide",
+    "keyword": "spain dmc in india"
   },
   {
     "slug": "switzerland",
@@ -753,7 +815,8 @@
     "path": "/global/representation/dmc-destinations/switzerland/",
     "existing": false,
     "intent": "Commercial",
-    "format": "Procurement Guide"
+    "format": "Procurement Guide",
+    "keyword": "switzerland dmc in india"
   },
   {
     "slug": "turkey",
@@ -765,7 +828,8 @@
     "path": "/global/representation/dmc-destinations/turkey/",
     "existing": false,
     "intent": "Commercial",
-    "format": "Procurement Guide"
+    "format": "Procurement Guide",
+    "keyword": "turkey dmc in india"
   },
   {
     "slug": "uk",
@@ -777,7 +841,8 @@
     "path": "/global/representation/dmc-destinations/uk/",
     "existing": false,
     "intent": "Commercial",
-    "format": "Procurement Guide"
+    "format": "Procurement Guide",
+    "keyword": "uk dmc in india"
   },
   {
     "slug": "usa",
@@ -789,7 +854,8 @@
     "path": "/global/representation/dmc-destinations/usa/",
     "existing": false,
     "intent": "Commercial",
-    "format": "Procurement Guide"
+    "format": "Procurement Guide",
+    "keyword": "usa dmc in india"
   },
   {
     "slug": "uzbekistan",
@@ -801,7 +867,8 @@
     "path": "/global/representation/dmc-destinations/uzbekistan/",
     "existing": false,
     "intent": "Commercial",
-    "format": "Procurement Guide"
+    "format": "Procurement Guide",
+    "keyword": "uzbekistan dmc in india"
   },
   {
     "slug": "vietnam-cambodia",
@@ -813,7 +880,8 @@
     "path": "/global/representation/dmc-destinations/vietnam-cambodia/",
     "existing": false,
     "intent": "Commercial",
-    "format": "Procurement Guide"
+    "format": "Procurement Guide",
+    "keyword": "vietnam and cambodia dmc in india"
   },
   {
     "slug": "partner-rate-approval",
@@ -825,7 +893,8 @@
     "path": "/global/representation/dmc-destinations/partner-rate-approval/",
     "existing": false,
     "intent": "Commercial",
-    "format": "Procurement Guide"
+    "format": "Procurement Guide",
+    "keyword": "dmc partner rate approval matrix"
   },
   {
     "slug": "product-launch-availability",
@@ -837,7 +906,8 @@
     "path": "/global/representation/dmc-destinations/product-launch-availability/",
     "existing": false,
     "intent": "Commercial",
-    "format": "Procurement Guide"
+    "format": "Procurement Guide",
+    "keyword": "dmc product launch availability checklist"
   },
   {
     "slug": "representation-conflict-disclosure",
@@ -849,7 +919,8 @@
     "path": "/global/representation/dmc-destinations/representation-conflict-disclosure/",
     "existing": false,
     "intent": "Commercial",
-    "format": "Procurement Guide"
+    "format": "Procurement Guide",
+    "keyword": "dmc representation conflict disclosure"
   },
   {
     "slug": "representation-offboarding",
@@ -861,7 +932,8 @@
     "path": "/global/representation/dmc-destinations/representation-offboarding/",
     "existing": false,
     "intent": "Commercial",
-    "format": "Procurement Guide"
+    "format": "Procurement Guide",
+    "keyword": "dmc representation offboarding checklist"
   },
   {
     "slug": "performance-review-template",
@@ -873,7 +945,8 @@
     "path": "/global/representation/dmc-destinations/performance-review-template/",
     "existing": false,
     "intent": "Commercial",
-    "format": "Procurement Guide"
+    "format": "Procurement Guide",
+    "keyword": "dmc representation performance review"
   },
   {
     "slug": "trade-sales-handoff",
@@ -885,7 +958,8 @@
     "path": "/global/representation/dmc-destinations/trade-sales-handoff/",
     "existing": false,
     "intent": "Commercial",
-    "format": "Procurement Guide"
+    "format": "Procurement Guide",
+    "keyword": "dmc sales to operations handoff"
   },
   {
     "slug": "source-market-price-localisation",
@@ -897,7 +971,8 @@
     "path": "/global/representation/dmc-destinations/source-market-price-localisation/",
     "existing": false,
     "intent": "Commercial",
-    "format": "Procurement Guide"
+    "format": "Procurement Guide",
+    "keyword": "dmc source market price localisation"
   },
   {
     "slug": "supplier-commission-validation",
@@ -909,7 +984,8 @@
     "path": "/global/representation/dmc-destinations/supplier-commission-validation/",
     "existing": false,
     "intent": "Commercial",
-    "format": "Procurement Guide"
+    "format": "Procurement Guide",
+    "keyword": "dmc supplier commission validation"
   },
   {
     "slug": "territory-exclusivity-review",
@@ -921,7 +997,8 @@
     "path": "/global/representation/dmc-destinations/territory-exclusivity-review/",
     "existing": false,
     "intent": "Commercial",
-    "format": "Procurement Guide"
+    "format": "Procurement Guide",
+    "keyword": "dmc territory exclusivity review"
   },
   {
     "slug": "trade-booking-date-changes",
@@ -933,7 +1010,8 @@
     "path": "/global/representation/dmc-destinations/trade-booking-date-changes/",
     "existing": false,
     "intent": "Commercial",
-    "format": "Procurement Guide"
+    "format": "Procurement Guide",
+    "keyword": "dmc trade booking date change procedure"
   },
   {
     "slug": "buyer-account-qualification",
@@ -945,7 +1023,8 @@
     "path": "/global/representation/dmc-destinations/buyer-account-qualification/",
     "existing": false,
     "intent": "Commercial",
-    "format": "Procurement Guide"
+    "format": "Procurement Guide",
+    "keyword": "dmc trade buyer qualification checklist"
   },
   {
     "slug": "joint-funding-workflow",
@@ -957,7 +1036,8 @@
     "path": "/global/representation/dmc-destinations/joint-funding-workflow/",
     "existing": false,
     "intent": "Commercial",
-    "format": "Procurement Guide"
+    "format": "Procurement Guide",
+    "keyword": "dmc trade campaign funding workflow"
   },
   {
     "slug": "trade-quote-turnaround",
@@ -969,7 +1049,8 @@
     "path": "/global/representation/dmc-destinations/trade-quote-turnaround/",
     "existing": false,
     "intent": "Commercial",
-    "format": "Procurement Guide"
+    "format": "Procurement Guide",
+    "keyword": "dmc trade quote turnaround workflow"
   },
   {
     "slug": "channel-commission-attribution",
@@ -981,7 +1062,8 @@
     "path": "/global/representation/dmc-destinations/channel-commission-attribution/",
     "existing": false,
     "intent": "Commercial",
-    "format": "Procurement Guide"
+    "format": "Procurement Guide",
+    "keyword": "dmc trade sales commission attribution"
   },
   {
     "slug": "agency-credit-review",
@@ -993,7 +1075,8 @@
     "path": "/global/representation/dmc-destinations/agency-credit-review/",
     "existing": false,
     "intent": "Commercial",
-    "format": "Procurement Guide"
+    "format": "Procurement Guide",
+    "keyword": "dmc travel agency credit review"
   },
   {
     "slug": "principal-launch-readiness",
@@ -1005,7 +1088,8 @@
     "path": "/global/representation/dmc-destinations/principal-launch-readiness/",
     "existing": false,
     "intent": "Commercial",
-    "format": "Procurement Guide"
+    "format": "Procurement Guide",
+    "keyword": "overseas dmc principal launch readiness"
   },
   {
     "slug": "coach-loading-plan",
@@ -1017,7 +1101,8 @@
     "path": "/global/representation/dmc-destinations/coach-loading-plan/",
     "existing": false,
     "intent": "Informational",
-    "format": "Operations Checklist"
+    "format": "Operations Checklist",
+    "keyword": "dmc coach loading and luggage plan"
   },
   {
     "slug": "contingency-supplier-activation",
@@ -1029,7 +1114,8 @@
     "path": "/global/representation/dmc-destinations/contingency-supplier-activation/",
     "existing": false,
     "intent": "Informational",
-    "format": "Operations Checklist"
+    "format": "Operations Checklist",
+    "keyword": "dmc contingency supplier activation plan"
   },
   {
     "slug": "departure-return-report",
@@ -1041,7 +1127,8 @@
     "path": "/global/representation/dmc-destinations/departure-return-report/",
     "existing": false,
     "intent": "Informational",
-    "format": "Operations Checklist"
+    "format": "Operations Checklist",
+    "keyword": "dmc departure return report template"
   },
   {
     "slug": "ground-quote-scope",
@@ -1053,7 +1140,8 @@
     "path": "/global/representation/dmc-destinations/ground-quote-scope/",
     "existing": false,
     "intent": "Informational",
-    "format": "Operations Checklist"
+    "format": "Operations Checklist",
+    "keyword": "dmc ground quote scope template"
   },
   {
     "slug": "meal-deadline-tracker",
@@ -1065,7 +1153,8 @@
     "path": "/global/representation/dmc-destinations/meal-deadline-tracker/",
     "existing": false,
     "intent": "Informational",
-    "format": "Operations Checklist"
+    "format": "Operations Checklist",
+    "keyword": "dmc group meal deadline tracker"
   },
   {
     "slug": "group-rooming-revisions",
@@ -1077,7 +1166,8 @@
     "path": "/global/representation/dmc-destinations/group-rooming-revisions/",
     "existing": false,
     "intent": "Informational",
-    "format": "Operations Checklist"
+    "format": "Operations Checklist",
+    "keyword": "dmc group rooming list revision guide"
   },
   {
     "slug": "seat-allocation-signoff",
@@ -1089,7 +1179,8 @@
     "path": "/global/representation/dmc-destinations/seat-allocation-signoff/",
     "existing": false,
     "intent": "Informational",
-    "format": "Operations Checklist"
+    "format": "Operations Checklist",
+    "keyword": "dmc group seat allocation signoff"
   },
   {
     "slug": "venue-access-assessment",
@@ -1101,7 +1192,8 @@
     "path": "/global/representation/dmc-destinations/venue-access-assessment/",
     "existing": false,
     "intent": "Informational",
-    "format": "Operations Checklist"
+    "format": "Operations Checklist",
+    "keyword": "dmc group venue access assessment"
   },
   {
     "slug": "guide-language-matching",
@@ -1113,7 +1205,8 @@
     "path": "/global/representation/dmc-destinations/guide-language-matching/",
     "existing": false,
     "intent": "Informational",
-    "format": "Operations Checklist"
+    "format": "Operations Checklist",
+    "keyword": "dmc guide language assignment matrix"
   },
   {
     "slug": "hosted-delegate-arrivals",
@@ -1125,7 +1218,8 @@
     "path": "/global/representation/dmc-destinations/hosted-delegate-arrivals/",
     "existing": false,
     "intent": "Informational",
-    "format": "Operations Checklist"
+    "format": "Operations Checklist",
+    "keyword": "dmc hosted delegate arrival brief"
   },
   {
     "slug": "late-arrival-entitlements",
@@ -1137,7 +1231,8 @@
     "path": "/global/representation/dmc-destinations/late-arrival-entitlements/",
     "existing": false,
     "intent": "Informational",
-    "format": "Operations Checklist"
+    "format": "Operations Checklist",
+    "keyword": "dmc late arrival hotel entitlements"
   },
   {
     "slug": "multi-gateway-arrivals",
@@ -1149,7 +1244,8 @@
     "path": "/global/representation/dmc-destinations/multi-gateway-arrivals/",
     "existing": false,
     "intent": "Informational",
-    "format": "Operations Checklist"
+    "format": "Operations Checklist",
+    "keyword": "dmc multi-gateway arrival coordination"
   },
   {
     "slug": "service-voucher-reconciliation",
@@ -1161,7 +1257,8 @@
     "path": "/global/representation/dmc-destinations/service-voucher-reconciliation/",
     "existing": false,
     "intent": "Informational",
-    "format": "Operations Checklist"
+    "format": "Operations Checklist",
+    "keyword": "dmc service voucher reconciliation"
   },
   {
     "slug": "supplier-insurance-evidence",
@@ -1173,7 +1270,8 @@
     "path": "/global/representation/dmc-destinations/supplier-insurance-evidence/",
     "existing": false,
     "intent": "Informational",
-    "format": "Operations Checklist"
+    "format": "Operations Checklist",
+    "keyword": "dmc supplier insurance evidence checklist"
   },
   {
     "slug": "option-expiry-approvals",
@@ -1185,7 +1283,8 @@
     "path": "/global/representation/dmc-destinations/option-expiry-approvals/",
     "existing": false,
     "intent": "Informational",
-    "format": "Operations Checklist"
+    "format": "Operations Checklist",
+    "keyword": "dmc supplier option expiry checklist"
   },
   {
     "slug": "supplier-substitution-approval",
@@ -1197,6 +1296,7 @@
     "path": "/global/representation/dmc-destinations/supplier-substitution-approval/",
     "existing": false,
     "intent": "Informational",
-    "format": "Operations Checklist"
+    "format": "Operations Checklist",
+    "keyword": "dmc supplier substitution approval workflow"
   }
 ]

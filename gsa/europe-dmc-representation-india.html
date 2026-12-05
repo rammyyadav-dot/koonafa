@@ -13,7 +13,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Montserrat:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","name":"Europe DMC Representation in India","serviceType":"DMC sales representation and B2B travel trade distribution","description":"Representation for European DMCs in India — Schengen specialists, city experts and alpine operators reaching Indian agents and group planners.","provider":{"@type":"Organization","name":"Koonafa Global","url":"https://www.koonafa.com/global","email":"Hello@koonafa.com"},"areaServed":{"@type":"Country","name":"India"},"keywords":"Europe DMC representation India, European destination sales India, Schengen DMC India, Europe tour operator partner India, European DMC agent network India"}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How does DMC representation in India work?","acceptedAnswer":{"@type":"Answer","text":"We act as your local sales team: promoting your destination products to Indian travel agents, tour operators and MICE planners, generating files and growing your India production."}},{"@type":"Question","name":"Which DMCs benefit most from India representation?","acceptedAnswer":{"@type":"Answer","text":"DMCs in destinations with strong Indian outbound demand — Europe, Southeast Asia, the Middle East, Africa, the Americas and emerging destinations building Indian market share."}},{"@type":"Question","name":"Do you train Indian agents on our products?","acceptedAnswer":{"@type":"Answer","text":"Yes. Product workshops, webinars, certification programs and fam trips are core to how we build agent preference for your DMC."}},{"@type":"Question","name":"Can you support MICE and group business for our DMC?","acceptedAnswer":{"@type":"Answer","text":"We actively pitch your destination to Indian corporates, incentive houses and wedding planners alongside leisure trade sales."}}]}</script>
+
 <style>
 :root{--navy:#1E3A5F;--blue:#284c73;--charcoal:#1A1A1A;--ink:#333;--muted:#666;--sand:#D4C5B9;--sand-light:#EBE4DD;--white:#fff;--border:#E8E8E8;--serif:'Cormorant Garamond',Georgia,serif;--sans:'Montserrat',Arial,sans-serif;--head:'Plus Jakarta Sans',Arial,sans-serif}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#fff;color:var(--ink);font-family:var(--sans);font-weight:400;line-height:1.65}button,input{font:inherit}a{color:inherit}img{display:block;width:100%}.wrap{max-width:1320px;margin:auto;padding-left:5%;padding-right:5%}.eyebrow{font:600 10px/1.5 var(--sans);text-transform:uppercase;letter-spacing:.34em;color:var(--navy)}h1,h2,h3,p{margin-top:0}h2{font:400 clamp(45px,5.2vw,78px)/.99 var(--serif);letter-spacing:-.025em;color:var(--charcoal);margin:15px 0 22px}h2 em,h1 em{font-weight:300;font-style:italic}h1 .h1-kw{display:block;font:600 13px/1.5 var(--sans);letter-spacing:.24em;text-transform:uppercase;margin-bottom:18px}h3{font:500 31px/1.15 var(--serif)}.lead{max-width:680px;color:var(--muted);font-size:14px;line-height:1.9}.section{padding:105px 0}
@@ -38,14 +38,51 @@ header{position:fixed;inset:0 0 auto;z-index:100;background:rgba(255,255,255,.96
 <!-- DMC DESTINATION STYLES START -->
 <link rel="stylesheet" href="/global/representation/dmc-destinations/dmc.css">
 <script defer src="/global/representation/dmc-destinations/widget.js"></script>
+<script defer src="/global/representation/dmc-destinations/conversion.js"></script>
 <!-- DMC DESTINATION STYLES END -->
 </head>
 <body>
 <a class="skip-link" href="#main-content" style="position:absolute;left:-9999px">Skip to content</a>
 <header id="header"><div class="inner wrap"><a class="wordmark" href="/global" aria-label="Koonafa Global home"><strong>KOONAFA</strong><small>Global Hospitality &amp; Tourism Marketing &amp; Representation</small></a><button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="nav" aria-label="Toggle navigation">☰</button><nav class="nav" id="nav" aria-label="Main navigation"><a href="/GSA">India GSA</a><a href="https://www.koonafa.com/About">About</a><a href="#faq">FAQs</a><a href="/reports-and-resources/">Reports &amp; Resources</a><a class="nav-cta" href="#contact">Partner With Us ↗</a></nav></div></header>
 <main id="main-content">
-<section class="hero" aria-label="Europe DMC Representation">
-<div class="hero-picture"></div><div class="wrap"><div class="eyebrow">KOONAFA GLOBAL / DMC REPRESENTATION</div><h1><span class="h1-kw">Europe DMC in India: Representation</span>European DMCs.<br><em>Indian Outbound.</em></h1><p>Compare Europe land offers on the same terms</p><div class="hero-actions"><a href="#contact" class="btn btn-white">Appoint Your India DMC Partner <span>↗</span></a><a href="#service-overview" class="btn btn-outline">Explore Our Expertise <span>↓</span></a></div></div></section>
+<section class="dmc-convert-hero" aria-labelledby="dmc-convert-title">
+<div class="dmc-convert-wrap dmc-convert-layout"><div>
+<p class="dmc-convert-eyebrow">KOONAFA GLOBAL · B2B TRAVEL TRADE DESK</p>
+<h1 id="dmc-convert-title">Europe DMC in India</h1><p class="dmc-convert-subtitle">Compare Europe land offers on the same terms</p>
+<ul class="dmc-convert-pills" aria-label="What to expect">
+<li>Trade brief review</li><li>Itemised scope and terms</li><li>Direct WhatsApp access</li>
+</ul></div>
+<div class="dmc-convert-card" id="fast-track"><h2>Fast-track inquiry</h2>
+<form data-dmc-inquiry hidden>
+<input type="hidden" name="primary_keyword" value="europe dmc in india">
+<input type="hidden" name="page_url"><input type="hidden" name="utm_source"><input type="hidden" name="utm_campaign">
+<fieldset data-dmc-step="1"><legend>1. Tell us what you need</legend>
+<div class="dmc-convert-options">
+<label><input type="radio" name="intent" value="Travel agent or MICE planner" checked> Indian travel agent or MICE planner</label>
+<label><input type="radio" name="intent" value="Overseas DMC seeking India representation"> Overseas DMC seeking India representation</label>
+</div>
+<div class="dmc-convert-fields">
+<label>Destination or market<input name="destination" required maxlength="100" placeholder="e.g. Thailand"></label>
+<label>Group size<select name="group_size" required><option value="">Choose a size</option><option>1–9 travellers</option><option>10–24 travellers</option><option>25–49 travellers</option><option>50+ travellers</option><option>Not applicable</option></select></label>
+</div>
+<button type="button" data-dmc-next class="dmc-convert-button">Continue →</button></fieldset>
+<fieldset data-dmc-step="2" hidden><legend>2. Add your contact details</legend>
+<div class="dmc-convert-fields">
+<label>Name<input name="name" autocomplete="name" maxlength="100" required></label>
+<label>Agency or company<input name="company" autocomplete="organization" maxlength="100" required></label>
+<label>Work email<input type="email" name="email" autocomplete="email" maxlength="180" required></label>
+<label>WhatsApp number<input type="tel" name="phone" autocomplete="tel" maxlength="24" pattern="\+?[0-9][0-9 ]{6,22}" required></label>
+</div>
+<p>WhatsApp or your email app opens a draft. Send it there to reach the trade desk.</p>
+<div class="dmc-convert-actions"><button class="dmc-convert-button" name="channel" value="whatsapp">Get Net B2B Tariff / Proposal ↗</button>
+<button name="channel" value="email" class="dmc-convert-secondary">Continue by email</button>
+<button type="button" data-dmc-back class="dmc-convert-secondary">Back</button></div>
+</fieldset></form>
+<p data-dmc-fallback><a href="https://wa.me/919172712982">WhatsApp +91 91727 12982</a> · <a href="mailto:Hello@koonafa.com">Email Koonafa</a></p>
+</div></div></section><section class="dmc-convert-trust" aria-label="Commercial review">
+<div class="dmc-convert-wrap"><ul><li><strong>Rate basis</strong> Inclusions and exclusions reviewed</li>
+<li><strong>Buyer protection</strong> Account ownership discussed before launch</li>
+<li><strong>Operational handoff</strong> Confirmed with the ground team</li></ul></div></section>
 <section class="intro section" id="service-overview"><div class="wrap intro-layout"><div class="reveal"><div class="eyebrow">INDIA MARKET ENTRY / BUILT FOR GROWTH</div><h2>From market entry<br>to <em>market leadership.</em></h2><p>Representation for European DMCs in India — Schengen specialists, city experts and alpine operators reaching Indian agents and group planners. As a trusted destination management companies representation partner, Koonafa Global connects your brand to relevant Indian buyers, develops B2B partnerships and brings commercial strategy closer to the market — from Delhi NCR and Mumbai to every emerging outbound hub.</p><p><em style="font-family:var(--serif);font-size:19px;color:var(--navy)">"Your On-the-Ground Strategic Sales Engine Across India's Outbound Ecosystem."</em></p><a class="btn btn-blue" href="#contact">Discuss India Expansion ↗</a></div><div class="intro-side reveal"><div><b>01</b><span>Agent Networks</span></div><div><b>02</b><span>Product Training</span></div><div><b>03</b><span>Trade Sales</span></div></div></div></section>
 <section class="services section" id="services"><div class="wrap"><div class="eyebrow reveal">WHAT WE DO / FULL-SERVICE REPRESENTATION</div><h2 class="reveal">One partner.<br><em>Every commercial advantage.</em></h2><div class="grid"><div class="feature reveal"><h3>DMC Representation</h3><p>Dedicated India sales presence</p></div><div class="feature reveal"><h3>Agent Distribution</h3><p>Retail · Consolidators · OTAs</p></div><div class="feature reveal"><h3>Product Training</h3><p>Workshops · Webinars · Certification</p></div><div class="feature reveal"><h3>Trade Marketing</h3><p>Campaigns · Roadshows · Fam trips</p></div><div class="feature reveal"><h3>MICE Pipeline</h3><p>Corporate groups · Incentives</p></div><div class="feature reveal"><h3>Reporting</h3><p>Pipeline · Production · Market insight</p></div></div></div></section>
 <section class="editorial"><div class="editorial-image" role="img" aria-label="Scenic international destination landscape"></div><div class="editorial-copy"><div class="eyebrow reveal">BESPOKE CRAFTSMANSHIP. GLOBAL REACH.</div><h2 class="reveal">Global ambition.<br><em>Local intelligence.</em></h2><p class="reveal">From European specialists to emerging-destination experts, we connect overseas DMCs with the agents, operators and planners who move India's outbound travelers.</p><a class="btn btn-white reveal" href="#contact">Start a Conversation ↗</a></div></section>
@@ -59,7 +96,22 @@ header{position:fixed;inset:0 0 auto;z-index:100;background:rgba(255,255,255,.96
 <h2>What to scope</h2><p>Treat countries as separate operating units. Confirm coach hours, city taxes, hotel distances and which attractions require timed bookings across the route.</p>
 <h2>What to verify before you commit</h2><p>Ask who handles country-to-country handovers and how fees, allowances and exclusions appear on the trade quote.</p>
 <h2>Build your trade brief</h2><ol><li>Quote one land programme for the same market, dates, group size and room basis.</li><li>Check intercity transfers, inclusions and time-bound reservations.</li>
-<li>Confirm the deadline, operating responsibilities and change or cancellation terms in writing.</li></ol><p><a href="https://wa.me/919172712982?text=Hello%20Koonafa%20Global%2C%20I%20would%20like%20to%20discuss%20Europe%20DMC%20in%20India%20for%20Travel%20Trade.%0A%0ACompany%3A%20%0ATravel%20dates%20or%20launch%20window%3A%20%0AGroup%20size%20or%20target%20buyers%3A%20%0AServices%20or%20scope%3A%20">Discuss this DMC brief on WhatsApp</a></p><ul><li><a href="/global/representation/dmc-destinations/japan/">Japan DMC for India Travel Trade</a></li><li><a href="/global/representation/dmc-destinations/sri-lanka/">Sri Lanka DMC for India Travel Trade</a></li><li><a href="/global/representation/dmc-destinations/thailand/">Thailand DMC for India Travel Trade</a></li><li><a href="/global/representation/dmc-destinations/">Browse DMC Destinations &amp; Trade Guides</a></li></ul>
+<li>Confirm the deadline, operating responsibilities and change or cancellation terms in writing.</li></ol><section class="dmc-convert-body" aria-labelledby="dmc-product-title">
+<h2 id="dmc-product-title">Choose a programme to brief</h2><div data-dmc-tabs>
+<div role="tablist" aria-label="Programme types" hidden>
+<button type="button" id="dmc-tab-fit" role="tab" aria-controls="dmc-panel-fit">Fixed Series &amp; FIT</button>
+<button type="button" id="dmc-tab-mice" role="tab" aria-controls="dmc-panel-mice">Corporate MICE &amp; Incentives</button>
+<button type="button" id="dmc-tab-luxury" role="tab" aria-controls="dmc-panel-luxury">Luxury &amp; Weddings</button></div>
+<section id="dmc-panel-fit" aria-labelledby="dmc-tab-fit"><h3>Fixed Series &amp; FIT</h3><p>Sample outline. Day 1 arrival and transfer, Day 2 guided touring, Day 3 onward travel. Confirm room basis, release dates and admission availability before quoting.</p></section>
+<section id="dmc-panel-mice" aria-labelledby="dmc-tab-mice"><h3>Corporate MICE &amp; Incentives</h3><p>Specify room blocks, venue layout, AV, menus, gala timings and arrival waves. Ask for a supplier check on capacity and a weather alternative for outdoor functions.</p></section>
+<section id="dmc-panel-luxury" aria-labelledby="dmc-tab-luxury"><h3>Luxury &amp; Destination Weddings</h3><p>Brief venue exclusivity, guest logistics and accommodation. Confirm exclusivity in writing alongside staffing, access and cancellation terms.</p></section>
+</div><p><a href="#fast-track" data-dmc-purpose="tariff">Request current B2B tariffs and blackout dates ↗</a></p></section><section class="dmc-convert-body" aria-labelledby="dmc-rep-title">
+<h2 id="dmc-rep-title">India representation for overseas DMCs</h2>
+<ul class="dmc-convert-grid"><li><strong>B2B sales coverage</strong> Define target buyers, named account owners and territories.</li>
+<li><strong>Trade events and FAM trips</strong> Plan buyer meetings and practical destination training.</li>
+<li><strong>Contracting and credit</strong> Agree checks, escalation and reporting responsibilities before activation.</li>
+<li><strong>Co-op marketing and PR</strong> Set campaign ownership, approvals and lead follow-up.</li></ul>
+<p><a href="#fast-track" data-dmc-purpose="discovery">Request a 15-minute market-entry call ↗</a></p></section><section class="dmc-convert-body"><h2>Trade inquiry FAQs</h2><details><summary>How quickly can I get a custom FIT or MICE quote?</summary><p>Turnaround depends on the itinerary, travel dates and supplier availability. Share your client deadline and the trade desk can confirm what is feasible.</p></details><details><summary>Can you request Jain or vegetarian meals and Hindi or English tour managers?</summary><p>Include dietary requirements and guide languages in the brief. The ground supplier confirms availability and scope for the chosen dates before those services are quoted.</p></details><details><summary>How are trade rates and agency accounts protected?</summary><p>Confirm rate eligibility, onward distribution, account ownership and price visibility in the commercial terms before booking or appointing a representative.</p></details><details><summary>How does an overseas DMC start India representation?</summary><p>Share your destinations, product range and target buyers. An initial discussion identifies account ownership, sales coverage, reporting and terms to agree before launch.</p></details></section><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How quickly can I get a custom FIT or MICE quote?", "acceptedAnswer": {"@type": "Answer", "text": "Turnaround depends on the itinerary, travel dates and supplier availability. Share your client deadline and the trade desk can confirm what is feasible."}}, {"@type": "Question", "name": "Can you request Jain or vegetarian meals and Hindi or English tour managers?", "acceptedAnswer": {"@type": "Answer", "text": "Include dietary requirements and guide languages in the brief. The ground supplier confirms availability and scope for the chosen dates before those services are quoted."}}, {"@type": "Question", "name": "How are trade rates and agency accounts protected?", "acceptedAnswer": {"@type": "Answer", "text": "Confirm rate eligibility, onward distribution, account ownership and price visibility in the commercial terms before booking or appointing a representative."}}, {"@type": "Question", "name": "How does an overseas DMC start India representation?", "acceptedAnswer": {"@type": "Answer", "text": "Share your destinations, product range and target buyers. An initial discussion identifies account ownership, sales coverage, reporting and terms to agree before launch."}}]}</script><p><a href="https://wa.me/919172712982?text=Hello%20Koonafa%20Global%2C%20I%20would%20like%20to%20discuss%20Europe%20DMC%20in%20India%20for%20Travel%20Trade.%0A%0ACompany%3A%20%0ATravel%20dates%20or%20launch%20window%3A%20%0AGroup%20size%20or%20target%20buyers%3A%20%0AServices%20or%20scope%3A%20">Discuss this DMC brief on WhatsApp</a></p><ul><li><a href="/global/representation/dmc-destinations/japan/">Japan DMC for India Travel Trade</a></li><li><a href="/global/representation/dmc-destinations/sri-lanka/">Sri Lanka DMC for India Travel Trade</a></li><li><a href="/global/representation/dmc-destinations/thailand/">Thailand DMC for India Travel Trade</a></li><li><a href="/global/representation/dmc-destinations/">Browse DMC Destinations &amp; Trade Guides</a></li></ul>
 </div></section>
 <!-- DMC DESTINATION BRIEF END -->
 </main>
@@ -111,6 +163,10 @@ document.getElementById('year').textContent=new Date().getFullYear();
 <strong>Koonafa Global</strong><button class="dmc-wa-close" type="button" data-dmc-wa-close aria-label="Close WhatsApp enquiry" hidden>×</button>
 <p>Send us your trade brief for Europe DMC in India for Travel Trade. Add your dates, group size or target buyers in WhatsApp.</p>
 <a href="https://wa.me/919172712982?text=Hello%20Koonafa%20Global%2C%20I%20would%20like%20to%20discuss%20Europe%20DMC%20in%20India%20for%20Travel%20Trade.%0A%0ACompany%3A%20%0ATravel%20dates%20or%20launch%20window%3A%20%0AGroup%20size%20or%20target%20buyers%3A%20%0AServices%20or%20scope%3A%20">Chat on +91 91727 12982</a>
-</div></details>
+</div></details><dialog data-dmc-exit aria-labelledby="dmc-exit-title">
+<h2 id="dmc-exit-title">Need a B2B rate check?</h2>
+<p>Share the destination, dates and your client’s decision deadline.</p>
+<a href="#fast-track" data-dmc-exit-continue>Send a priority brief ↗</a>
+<form method="dialog"><button type="submit">Close</button></form></dialog>
 <!-- DMC WHATSAPP WIDGET END -->
 </body></html>
