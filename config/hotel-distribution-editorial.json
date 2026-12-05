@@ -1,0 +1,32 @@
+{
+  "2": [
+    ["What the OTA review covers", "Compare a flexible rate and a prepaid rate on each priority OTA using the same room, stay dates, occupancy and point of sale. Record the final price, included meals, cancellation deadline and payment responsibility. Use the guest checkout view alongside the extranet and PMS."],
+    ["A 30-day operating brief", "Start with recent conversion, stayed room nights, cancellations, commission and funded promotions. Prioritize inconsistent listing terms, availability gaps and high-spend promotions. Assign one person to clear each exception and log the date it was verified."],
+    ["How do we tell whether a promotion is worthwhile?", "Compare contribution on stays consumed, including discounts, platform fees and refunds. Keep weekdays and demand conditions comparable. A higher booking count can still leave the hotel with less contribution on the same nights."]
+  ],
+  "360": [
+    ["Build a portfolio channel register", "For each property, record the channel, market, rate owner, late-booking policy, cancellation cost and partner contacts. Include whether inventories are shared or split by contract. Flag rate distribution that the property team cannot trace back to a buyer."],
+    ["Agree a stop-sale workflow", "Specify the inventory owner, trigger, affected channels and the person on call. A written acknowledgment gives the team an audit trail when an upstream change and a downstream booking arrive close together."],
+    ["What belongs in the weekly review?", "Review stayed net revenue, unacknowledged updates, allocation breaches and changes in source-market mix. Keep contract exceptions visible next to performance measures so the team can adjust availability before problems spread."]
+  ],
+  "260": [
+    ["Calculate net ADR by stay date", "Divide stayed room revenue after commission and hotel-funded discounts by stayed room nights. Reconcile tax handling and refunds consistently. Review occupancy and remaining inventory alongside net ADR to see whether an offer filled a genuine demand gap."],
+    ["Design a promotion with an exit point", "Specify eligible dates, funded share, blackout dates and booking window. Start with a narrow segment and compare it with a similar period. Recheck cancellation rates before expanding an offer that appears to improve pickup."],
+    ["Which report matters after a promotion ends?", "Look at consumed stays after refunds and adjustments settle. Compare net room revenue and channel costs against your baseline, and review whether the offer shifted existing demand from direct or higher-value channels."]
+  ],
+  "1": [
+    ["How a channel manager fits your stack", "A channel manager sends rates, availability and restrictions between a hotel's source system and its connected sales channels. Confirm the reservation delivery path separately. A property management system handles operating records, while a booking engine handles direct checkout."],
+    ["Compare API behavior before choosing", "Ask each supplier to run the same test using one room family, a derived rate and a restriction change. Compare delivery latency, failure alerts, manual fallback and support ownership across your highest-volume OTAs."],
+    ["What should I bring to a demo?", "Bring a sample inventory map, rate plans, current property systems, a list of connected OTAs and three exceptions from the last month. Ask for written confirmation of the exact contract and interfaces demonstrated."]
+  ],
+  "8": [
+    ["Build a weighted shortlist", "Start with coverage for channels that produce stayed revenue. Weight inventory behavior, booking modifications, support and price. A sample scorecard can assign 30% to compatibility, 30% to reliability, 25% to support and 15% to ownership cost."],
+    ["Compare tools using one property scenario", "Give vendors the same room mix and a peak-date closure to demonstrate. Record what takes an extra module, what the property team must keep doing by hand, and which functions vary by channel."],
+    ["Is one provider best for every property?", "The right shortlist depends on room complexity, geography, ownership model and who supports the property after hours. Rank vendors against a common scenario, then verify the commercial terms for the exact configuration."]
+  ],
+  "62": [
+    ["What belongs in total cost?", "Include setup, licensing, booking or transaction charges, extra interfaces, training, migrations and export or termination fees. Separate optional services from integrations required to keep today's channels live."],
+    ["Use a common comparison period", "Normalize quotes to 12 months and the same room count. Add internal time during onboarding and expected manual work after launch. Record payment schedules separately so the team can evaluate cash flow as well as total cost."],
+    ["What if a vendor quotes only a monthly fee?", "Request a written list of supported channels, module limits and available support. Ask for the price at the next volume band and the fees for adding a new property or removing a connection."]
+  ]
+}
