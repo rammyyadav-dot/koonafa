@@ -1,0 +1,185 @@
+"""Build the DMC destination directory, new guides, and sections on canonical owners."""
+import json
+import re
+from collections import defaultdict
+from html import escape
+from urllib.parse import quote
+
+from build_uae_gsa import BASE as HOST, ROOT, FOOTER, link, links, update_block
+
+HUB = "/global/representation/dmc-destinations/"
+ASSET = "/india/media/dmc-hero"
+PHONE = "919172712982"
+ROWS = json.loads((ROOT / "config/dmc-destination-pages.json").read_text(encoding="utf-8"))
+OWNERS = {row["path"]: row for row in ROWS if row["existing"]}
+CATEGORY_IDS = {
+    "Outbound markets": "outbound", "India destinations": "domestic", "India trade cities": "cities",
+    "Trade sourcing": "sourcing", "Trade operations": "operations", "Trade contracting": "contracting",
+    "Representation": "representation",
+}
+GROUPED = defaultdict(list)
+for row in ROWS:
+    GROUPED[row["category"]].append(row)
+assert len(ROWS) == len({row["path"] for row in ROWS}) == 100
+assert all(len(row["title"]) < 60 and len(row["tagline"].split()) < 12 for row in ROWS)
+PAGES_BY_CATEGORY = {
+    "Outbound markets": ("Quote one land programme for the same market, dates, group size and room basis.", "Check intercity transfers, inclusions and time-bound reservations."),
+    "India destinations": ("Ask for a realistic day plan, accommodation location and named local service coordinator.", "Check room release, coach access and fallback plans for the most time-sensitive leg."),
+    "India trade cities": ("Clarify where the local team starts and where an onward supplier takes over.", "Verify emergency contacts, confirmed vehicles and response time for arrival changes."),
+    "Trade sourcing": ("Give shortlisted buyers or operators the same scope, dates and number of travellers.", "Assess the delivery evidence, change terms and rate ownership before making an appointment."),
+    "Trade operations": ("Test the checklist on a provisional booking or a past departure before rolling it out.", "Assign the accountable owner, decision deadline and fallback for unresolved items."),
+    "Trade contracting": ("Use the same target market, dates, currency and numbers for all trial quotes.", "Record what the operator has confirmed, what remains on option and who approves changes."),
+    "Representation": ("Start with one source market and a named principal, product and commercial objective.", "Agree account ownership, timing and what will count as a qualified opportunity."),
+}
+
+def navigation():
+    return f'<link rel="stylesheet" href="{HUB}dmc.css">\n<script defer src="{HUB}widget.js"></script>'
+
+def whatsapp(topic):
+    text = f"Hello Koonafa Global, I would like to discuss {topic}.\n\nCompany: \nTravel dates or launch window: \nGroup size or target buyers: \nServices or scope: "
+    return f"https://wa.me/{PHONE}?text={quote(text)}"
+
+def widget(topic):
+    href = escape(whatsapp(topic), quote=True)
+    return f"""<details class="dmc-wa" data-dmc-wa>
+<summary aria-label="Open Koonafa Global WhatsApp enquiry">WhatsApp</summary>
+<div class="dmc-wa-panel">
+<strong>Koonafa Global</strong><button class="dmc-wa-close" type="button" data-dmc-wa-close aria-label="Close WhatsApp enquiry" hidden>×</button>
+<p>Send us your trade brief for {escape(topic)}. Add your dates, group size or target buyers in WhatsApp.</p>
+<a href="{href}">Chat on +91 91727 12982</a>
+</div></details>"""
+
+def related(row):
+    peers = [item for item in GROUPED[row["category"]] if item != row]
+    if not peers:
+        peers = ROWS[:3]
+    return [(r["title"], r["path"]) for r in peers[:3]] + [("Browse DMC Destinations & Trade Guides", HUB)]
+
+def brief(row):
+    first, second = PAGES_BY_CATEGORY[row["category"]]
+    return f"""<h2>What to scope</h2><p>{escape(row["lead"])}</p>
+<h2>What to verify before you commit</h2><p>{escape(row["check"])}</p>
+<h2>Build your trade brief</h2><ol><li>{escape(first)}</li><li>{escape(second)}</li>
+<li>Confirm the deadline, operating responsibilities and change or cancellation terms in writing.</li></ol>"""
+
+def enrich_existing(document, path):
+    row = OWNERS.get(path)
+    if row is None:
+        return document
+    title, tagline = escape(row["title"]), escape(row["tagline"])
+    document, count = re.subn(r"<title>.*?</title>", lambda _: f"<title>{title}</title>", document, count=1, flags=re.S)
+    assert count == 1, path
+    if path.startswith("/gsa/"):
+        subtitle_pattern = r"(</h1>\s*<p>).*?(</p>)"
+    else:
+        subtitle_pattern = r'(<p class="(?:hero-lead|rp-hook)">).*?(</p>)'
+    document, count = re.subn(subtitle_pattern, lambda m: m[1] + tagline + m[2], document, count=1, flags=re.S)
+    assert count == 1, path
+    section = f"""<section class="dmc-existing-brief" aria-label="DMC trade brief"><div class="wrap">
+{brief(row)}<p>{link("Discuss this DMC brief on WhatsApp", whatsapp(row["title"]))}</p>{links(related(row))}
+</div></section>"""
+    document = update_block(document, "DMC DESTINATION STYLES", navigation(), "</head>")
+    document = update_block(document, "DMC DESTINATION BRIEF", section, "</main>")
+    return update_block(document, "DMC WHATSAPP WIDGET", widget(row["title"]), "</body>")
+
+def render(title, tagline, description, path, content, directory=False):
+    url = HOST + path
+    label = "DMC Destinations & Trade Guides"
+    trails = [("Home", "/"), ("DMC Representation", "/DMC")]
+    if not directory:
+        trails.append((label, HUB))
+    trails.append((title, path))
+    crumb_links = "".join(f"<li>{link(*item)}</li>" for item in trails[:-1])
+    schema = {"@context": "https://schema.org", "@graph": [
+        {"@type": "CollectionPage" if directory else "WebPage", "url": url, "name": title,
+         "description": description, "inLanguage": "en-IN",
+         "publisher": {"@type": "Organization", "name": "Koonafa Global", "url": HOST + "/global"}},
+        {"@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": i, "name": name, "item": HOST + route}
+            for i, (name, route) in enumerate(trails, 1)]}]}
+    action = ("#directory", "Browse destinations") if directory else (whatsapp(title), "Discuss your brief on WhatsApp")
+    return f"""<!doctype html>
+<!-- Generated by scripts/build_dmc_destinations.py -->
+<html lang="en-IN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{escape(title)}</title><meta name="description" content="{escape(description, quote=True)}">
+<link rel="canonical" href="{url}"><meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="website"><meta property="og:title" content="{escape(title, quote=True)}">
+<meta property="og:description" content="{escape(description, quote=True)}"><meta property="og:url" content="{url}">
+<meta property="og:site_name" content="Koonafa Global"><meta property="og:image" content="{HOST}{ASSET}-1080.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/global/hotel-distribution/distribution.css">
+{navigation()}<link rel="stylesheet" href="/global-footer.css">
+<script type="application/ld+json">{json.dumps(schema, ensure_ascii=False).replace("<", chr(92) + "u003c")}</script>
+</head><body><a class="skip" href="#main">Skip to content</a>
+<header class="mast"><div class="wrap"><a class="wordmark" href="/global">KOONAFA</a>
+<nav aria-label="Primary">{link("DMC Representation", "/DMC")}{link("Destinations & Trade Guides", HUB)}{link("Contact", "#contact")}</nav></div></header>
+<nav class="breadcrumbs" aria-label="Breadcrumb"><ol class="wrap">{crumb_links}<li aria-current="page">{escape(title)}</li></ol></nav>
+<main id="main"><section class="hero" aria-labelledby="page-title"><div class="wrap hero-layout">
+<div><h1 id="page-title">{escape(title)}</h1><p>{escape(tagline)}</p>
+<a class="button" href="{escape(action[0], quote=True)}">{action[1]}</a></div>
+<img src="{ASSET}-1080.webp" srcset="{ASSET}-640.webp 640w, {ASSET}-1080.webp 1080w"
+sizes="(max-width:740px) calc(100vw - 40px), 550px" width="1080" height="718" alt="" fetchpriority="high">
+</div></section>
+{content}
+<section class="inquiry" id="contact"><div class="wrap"><h2>Share your trade brief</h2>
+<p>Include your company, destination, dates, group size or target buyers and the ground services you need.</p>
+<div class="actions"><a class="button dark" href="{escape(whatsapp(title), quote=True)}">WhatsApp +91 91727 12982</a>
+<a class="button" href="mailto:Hello@koonafa.com?subject={quote(title)}">Email Koonafa</a></div>
+</div></section></main>
+{FOOTER}
+{widget(title)}
+</body></html>"""
+
+def write(path, text):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(text, encoding="utf-8")
+
+def build():
+    for row in ROWS:
+        relative = row["path"].strip("/")
+        path = ROOT / (relative + ".html" if not row["path"].endswith("/") else relative + "/index.html")
+        if row["existing"]:
+            write(path, enrich_existing(path.read_text(encoding="utf-8"), row["path"]))
+        else:
+            body = f"""<div class="wrap content"><article>{brief(row)}</article>
+<aside class="related" aria-labelledby="related-title"><h2 id="related-title">Related DMC guides</h2>{links(related(row))}</aside></div>"""
+            description = row["lead"].split(". ", 1)[0].rstrip(".") + "."
+            if len(description) > 155:
+                description = description[:151].rsplit(" ", 1)[0] + "…"
+            write(path, render(row["title"], row["tagline"], description, row["path"], body))
+    categories = links([(label, "#" + anchor) for label, anchor in CATEGORY_IDS.items()])
+    directory = "".join(
+        f'<section id="{anchor}" class="dmc-directory"><h2>{escape(label)}</h2>'
+        f'{links([(r["title"], r["path"]) for r in GROUPED[label]])}</section>'
+        for label, anchor in CATEGORY_IDS.items()
+    )
+    body = f"""<div class="wrap directory" id="directory"><p>Source a ground partner, plan destination services or scope a representation brief. Explore India’s domestic DMC markets and overseas programmes built for the Indian travel trade.</p>
+<nav aria-label="DMC guide categories">{categories}</nav>{directory}</div>"""
+    write(ROOT / HUB.strip("/") / "index.html",
+          render("DMC Destinations & Trade Guides", "Find ground partners and scope destination representation",
+                 "Compare destination management, ground services and DMC representation by market. Explore 100 destination and trade guides with Koonafa Global.",
+                 HUB, body, directory=True))
+    landing = ROOT / "DMC.html"
+    document = landing.read_text(encoding="utf-8")
+    nav = link("Destinations & Trade Guides", HUB)
+    if nav not in document:
+        anchor = '<a href="#process">Approach</a>'
+        assert document.count(anchor) == 1
+        document = document.replace(anchor, anchor + nav)
+    document = update_block(document, "DMC DESTINATION DIRECTORY",
+        f'<section class="section dmc-existing-brief"><div class="wrap"><h2>DMC destinations and trade guides</h2><p>{link("Browse destination sourcing and DMC trade guides", HUB)}</p></div></section>', '</main>')
+    document = update_block(document, "DMC DESTINATION STYLES", navigation(), "</head>")
+    write(landing, update_block(document, "DMC WHATSAPP WIDGET", widget("DMC representation"), "</body>"))
+    sitemap = ROOT / "sitemap-dmc-destinations.xml"
+    entries = "\n".join(f"  <url><loc>{HOST}{path}</loc></url>"
+                        for path in [HUB, *[r["path"] for r in ROWS if not r["existing"]]])
+    write(sitemap, '<?xml version="1.0" encoding="UTF-8"?>\n'
+          '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + entries + "\n</urlset>\n")
+    index = ROOT / "sitemap-index.xml"
+    write(index, update_block(index.read_text(), "DMC DESTINATIONS SITEMAP",
+          f"  <sitemap><loc>{HOST}/{sitemap.name}</loc></sitemap>", "</sitemapindex>"))
+
+if __name__ == "__main__":
+    build()

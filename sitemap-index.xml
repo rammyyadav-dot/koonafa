@@ -12,4 +12,7 @@
   <sitemap><loc>https://www.koonafa.com/sitemap-uae-cruise.xml</loc></sitemap>
   <sitemap><loc>https://www.koonafa.com/sitemap-india-trade-representation.xml</loc></sitemap>
   <sitemap><loc>https://www.koonafa.com/sitemap-hotel-distribution.xml</loc></sitemap>
+<!-- DMC DESTINATIONS SITEMAP START -->
+  <sitemap><loc>https://www.koonafa.com/sitemap-dmc-destinations.xml</loc></sitemap>
+<!-- DMC DESTINATIONS SITEMAP END -->
 </sitemapindex>

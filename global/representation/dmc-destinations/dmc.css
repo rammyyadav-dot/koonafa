@@ -1,0 +1,16 @@
+.dmc-directory { scroll-margin-top: 1rem; }
+.dmc-directory nav a { min-height: 44px; }
+.dmc-card-links { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); }
+.dmc-existing-brief { padding-block: clamp(2rem, 5vw, 4rem); }
+.dmc-existing-brief .wrap { width: min(70rem, calc(100% - 2.5rem)); margin-inline: auto; }
+.dmc-existing-brief p, .dmc-existing-brief li { max-width: 72ch; }
+.dmc-wa { position: fixed; right: max(1rem, env(safe-area-inset-right)); bottom: max(1rem, env(safe-area-inset-bottom)); z-index: 90; font: 600 1rem/1.45 "Plus Jakarta Sans", system-ui, sans-serif; color: #1a1a1a; }
+.dmc-wa summary { display: flex; align-items: center; gap: .4rem; width: max-content; min-height: 48px; padding: .55rem 1rem; margin-left: auto; background: #1a1a1a; color: #fff; border: 1px solid #fff; border-radius: .25rem; cursor: pointer; list-style: none; }
+.dmc-wa summary::-webkit-details-marker { display: none; }
+.dmc-wa summary:focus-visible, .dmc-wa a:focus-visible, .dmc-wa button:focus-visible { outline: 3px solid #926835; outline-offset: 3px; }
+.dmc-wa-panel { position: absolute; right: 0; bottom: calc(100% + .5rem); width: min(20rem, calc(100vw - 2rem)); padding: .9rem; background: #fff; border: 1px solid #d8d6d3; border-radius: .25rem; box-shadow: 0 .5rem 1.3rem #0002; }
+.dmc-wa-panel p { margin: .55rem 0; font-size: .9rem; color: #1a1a1a; }
+.dmc-wa-panel a { display: inline-flex; min-height: 44px; padding: .45rem .7rem; align-items: center; background: #5b3a1e; color: #fff; text-decoration: none; }
+.dmc-wa-close { position: absolute; right: .35rem; top: .25rem; width: 44px; height: 44px; border: 0; background: transparent; color: #1a1a1a; cursor: pointer; font: inherit; }
+.dmc-wa-panel strong { display: block; padding-right: 2.4rem; }
+@media print { .dmc-wa { display: none; } }
