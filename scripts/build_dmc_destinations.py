@@ -10,6 +10,8 @@ from build_uae_gsa import BASE as HOST, ROOT, FOOTER, link, links, update_block
 from dmc_conversion import EXIT, decision_blocks, faq, heading_for, hero, replace_hero, trust_strip
 
 HUB = "/global/representation/dmc-destinations/"
+NAV_LABEL = "India DMC Rep"
+DIRECTORY_LABEL = "India DMC Rep Destinations & Trade Guides"
 ASSET = "/india/media/dmc-hero"
 PHONE = "919172712982"
 ROWS = json.loads((ROOT / "config/dmc-destination-pages.json").read_text(encoding="utf-8"))
@@ -32,7 +34,7 @@ GROUPED = defaultdict(list)
 for row in ROWS:
     GROUPED[row["category"]].append(row)
 assert len(ROWS) == len({row["path"] for row in ROWS}) == 100
-assert all(len(row["title"]) < 60 and len(row["tagline"].split()) < 12 for row in ROWS)
+assert all(len(heading_for(row["keyword"])) < 60 and len(row["tagline"].split()) < 12 for row in ROWS)
 PAGES_BY_CATEGORY = {
     "Outbound markets": ("Quote one land programme for the same market, dates, group size and room basis.", "Check intercity transfers, inclusions and time-bound reservations."),
     "India destinations": ("Ask for a realistic day plan, accommodation location and named local service coordinator.", "Check room release, coach access and fallback plans for the most time-sensitive leg."),
@@ -60,45 +62,82 @@ def widget(topic):
 <a href="{href}">Chat on +91 91727 12982</a>
 </div></details>"""
 
+def page_name(row):
+    return heading_for(row["keyword"])
+
+
 def related(row):
     peers = [item for item in GROUPED[row["category"]] if item != row]
     if not peers:
         peers = ROWS[:3]
-    return [(r["title"], r["path"]) for r in peers[:3]] + [("Browse DMC Destinations & Trade Guides", HUB)]
+    return [(page_name(r), r["path"]) for r in peers[:3]] + [(f"Browse {NAV_LABEL} guides", HUB)]
+
+QUOTE_CHECKS = {
+    "Outbound markets": ("Equivalent land quote", "Give two operators the same dates, party size, room basis, currency and ground scope. Compare checkout costs, deposits and what each operator would do if a leg changes."),
+    "India destinations": ("Ground readiness", "Ask for a day-by-day operating sheet with vehicles, local guides, activity confirmation and realistic travel windows. Ask who covers last-minute changes."),
+    "India trade cities": ("Airport-to-programme handover", "Record the actual pickup point, flight windows, coach access and the team responsible beyond the city. Confirm who meets travellers when connections change."),
+    "Trade sourcing": ("Comparable evidence", "Use the same brief for each bidder. Collect a sample quote, supplier responsibilities, inclusions and the named contact who can resolve exceptions."),
+    "Trade operations": ("Acceptance record", "Before releasing the itinerary, log the confirmation, owner, deadline and fallback for the item named on this page. Share the decision with reservations and the buyer."),
+    "Trade contracting": ("Commercial sign-off", "Record whether terms are contracted or provisional, when the option expires and who approves a deposit, amendment or release. Bring the same record into the sales handover."),
+    "Representation": ("Mandate approval", "Record territories, account exclusions and the first measurable outcome. Agree who can approve rate changes, trade activity or extensions before an agency starts outreach."),
+}
+
 
 def brief(row):
     first, second = PAGES_BY_CATEGORY[row["category"]]
+    proof_title, proof = QUOTE_CHECKS[row["category"]]
     return f"""<h2>What to scope</h2><p>{escape(row["lead"])}</p>
 <h2>What to verify before you commit</h2><p>{escape(row["check"])}</p>
 <h2>Build your trade brief</h2><ol><li>{escape(first)}</li><li>{escape(second)}</li>
-<li>Confirm the deadline, operating responsibilities and change or cancellation terms in writing.</li></ol>"""
+<li>Confirm the deadline, operating responsibilities and change or cancellation terms in writing.</li></ol>
+<h2>{escape(proof_title)}</h2><p>{escape(proof)}</p>"""
 
 def enrich_existing(document, path):
     row = OWNERS.get(path)
     if row is None:
         return document
-    title, tagline = escape(row["title"]), escape(row["tagline"])
+    display_name = page_name(row)
+    title = escape(display_name, quote=True)
     document = re.sub(r'<script type="application/ld\+json">\s*\{[^<]*?"@type":\s*"FAQPage"[^<]*?</script>',
                       lambda m: "" if json.loads(m[0].split(">", 1)[1].rsplit("<", 1)[0]).get("@type") == "FAQPage" else m[0],
                       document)
     document, count = re.subn(r"<title>.*?</title>", lambda _: f"<title>{title}</title>", document, count=1, flags=re.S)
     assert count == 1, path
+    for tag in ("og:title", "twitter:title"):
+        pattern = rf'(<meta (?:property|name)="{tag}" content=")[^"]*(">)'
+        document, found = re.subn(pattern, lambda m: m[1] + title + m[2], document, count=1)
+        if not found:
+            attribute = "property" if tag == "og:title" else "name"
+            document = document.replace("</head>", f'<meta {attribute}="{tag}" content="{title}">\n</head>', 1)
+    def update_page_name(match):
+        graph = json.loads(match[1])
+        for item in graph.get("@graph", [graph]):
+            if item.get("url") == HOST + path and item.get("@type") in {"WebPage", "CollectionPage", "Service"}:
+                item["name"] = display_name
+            if item.get("@type") == "BreadcrumbList":
+                for crumb in item.get("itemListElement", []):
+                    if crumb.get("item") == HOST + path:
+                        crumb["name"] = display_name
+        encoded = json.dumps(graph, ensure_ascii=False).replace("<", "\\u003c")
+        return f'<script type="application/ld+json">{encoded}</script>'
+    document = re.sub(r'<script type="application/ld\+json">(.*?)</script>', update_page_name,
+                      document, flags=re.S)
     partner = row["category"] == "Representation"
-    new_hero = hero(heading_for(row["keyword"]), row["tagline"], row["keyword"], partner=partner)
+    new_hero = hero(display_name, row["tagline"], row["keyword"], partner=partner)
     if path == "/india/dmc/":
         new_hero += '<div class="dmc-convert-wrap"><p><a href="#trade">Browse travel trade topics</a> · <a href="#traveler">Browse traveller guides</a></p></div>'
     document = replace_hero(document, new_hero + trust_strip())
     section = f"""<section class="dmc-existing-brief" aria-label="DMC trade brief"><div class="wrap">
-{brief(row)}{decision_blocks(partner)}{faq()}<p>{link("Discuss this DMC brief on WhatsApp", whatsapp(row["title"]))}</p>{links(related(row))}
+{brief(row)}{decision_blocks(partner)}{faq()}<p>{link("Discuss this DMC brief on WhatsApp", whatsapp(display_name))}</p>{links(related(row))}
 </div></section>"""
     document = update_block(document, "DMC DESTINATION STYLES", navigation(), "</head>")
     document = update_block(document, "DMC DESTINATION BRIEF", section, "</main>")
-    return update_block(document, "DMC WHATSAPP WIDGET", widget(row["title"]) + EXIT, "</body>")
+    return update_block(document, "DMC WHATSAPP WIDGET", widget(display_name) + EXIT, "</body>")
 
 def render(title, tagline, description, path, content, directory=False, row=None):
     url = HOST + path
-    label = "DMC Destinations & Trade Guides"
-    trails = [("Home", "/"), ("DMC Representation", "/DMC")]
+    label = DIRECTORY_LABEL
+    trails = [("Home", "/"), (NAV_LABEL, "/DMC")]
     if not directory:
         trails.append((label, HUB))
     trails.append((title, path))
@@ -120,14 +159,14 @@ def render(title, tagline, description, path, content, directory=False, row=None
 <meta property="og:type" content="website"><meta property="og:title" content="{escape(title, quote=True)}">
 <meta property="og:description" content="{escape(description, quote=True)}"><meta property="og:url" content="{url}">
 <meta property="og:site_name" content="Koonafa Global"><meta property="og:image" content="{HOST}{ASSET}-1080.webp">
-<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{escape(title, quote=True)}">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/global/hotel-distribution/distribution.css">
 {navigation()}<link rel="stylesheet" href="/global-footer.css">
 <script type="application/ld+json">{json.dumps(schema, ensure_ascii=False).replace("<", chr(92) + "u003c")}</script>
 </head><body><a class="skip" href="#main">Skip to content</a>
 <header class="mast"><div class="wrap"><a class="wordmark" href="/global">KOONAFA</a>
-<nav aria-label="Primary">{link("DMC Representation", "/DMC")}{link("Destinations & Trade Guides", HUB)}{link("Contact", "#contact")}</nav></div></header>
+<nav aria-label="Primary">{link(NAV_LABEL, "/DMC")}{link("Destinations & Trade Guides", HUB)}{link("Contact", "#contact")}</nav></div></header>
 <nav class="breadcrumbs" aria-label="Breadcrumb"><ol class="wrap">{crumb_links}<li aria-current="page">{escape(title)}</li></ol></nav>
 <main id="main"><section class="hero" aria-labelledby="page-title"><div class="wrap hero-layout">
 <div><h1 id="page-title">{escape(title)}</h1><p>{escape(tagline)}</p>
@@ -168,19 +207,19 @@ def build():
             description = row["lead"].split(". ", 1)[0].rstrip(".") + "."
             if len(description) > 155:
                 description = description[:151].rsplit(" ", 1)[0] + "…"
-            write(path, render(row["title"], row["tagline"], description, row["path"], body, row=row))
+            write(path, render(page_name(row), row["tagline"], description, row["path"], body, row=row))
     rep = ROOT / "gsa/dmc-representation-india.html"
     write(rep, enrich_existing(rep.read_text(encoding="utf-8"), REPRESENTATION_PATH))
     categories = links([(label, "#" + anchor) for label, anchor in CATEGORY_IDS.items()])
     directory = "".join(
         f'<section id="{anchor}" class="dmc-directory"><h2>{escape(label)}</h2>'
-        f'{links([(r["title"], r["path"]) for r in GROUPED[label]])}</section>'
+        f'{links([(page_name(r), r["path"]) for r in GROUPED[label]])}</section>'
         for label, anchor in CATEGORY_IDS.items()
     )
     body = f"""<div class="wrap directory" id="directory"><p>Source a ground partner, plan destination services or scope a representation brief. Explore India’s domestic DMC markets and overseas programmes built for the Indian travel trade.</p>
 <nav aria-label="DMC guide categories">{categories}</nav>{directory}</div>"""
     write(ROOT / HUB.strip("/") / "index.html",
-          render("DMC Destinations & Trade Guides", "Find ground partners and scope destination representation",
+          render(DIRECTORY_LABEL, "Find ground partners and scope destination representation",
                  "Compare destination management, ground services and DMC representation by market. Explore 100 destination and trade guides with Koonafa Global.",
                  HUB, body, directory=True))
     landing = ROOT / "DMC.html"
@@ -191,7 +230,7 @@ def build():
         assert document.count(anchor) == 1
         document = document.replace(anchor, anchor + nav)
     document = update_block(document, "DMC DESTINATION DIRECTORY",
-        f'<section class="section dmc-existing-brief"><div class="wrap"><h2>DMC destinations and trade guides</h2><p>{link("Browse destination sourcing and DMC trade guides", HUB)}</p></div></section>', '</main>')
+        f'<section class="section dmc-existing-brief"><div class="wrap"><h2>India DMC Rep destinations and trade guides</h2><p>{link("Browse India DMC Rep destinations and trade guides", HUB)}</p></div></section>', '</main>')
     document = update_block(document, "DMC DESTINATION STYLES", navigation(), "</head>")
     write(landing, update_block(document, "DMC WHATSAPP WIDGET", widget("DMC representation"), "</body>"))
     sitemap = ROOT / "sitemap-dmc-destinations.xml"
