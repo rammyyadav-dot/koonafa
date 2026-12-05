@@ -1,0 +1,5 @@
+.ota-review { padding-left: 1.5rem; }
+.ota-review li + li { margin-top: .65rem; }
+.ota-faq details { border-bottom: 1px solid var(--line); }
+.ota-faq summary { cursor: pointer; padding-block: .7rem; min-height: 44px; font-weight: 700; }
+.ota-faq p { margin-block: 0 1rem; }
