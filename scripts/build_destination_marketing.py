@@ -137,11 +137,74 @@ def links(items):
     return "<ul>" + "".join(f"<li>{link(path, title)}</li>" for path, title in items) + "</ul>"
 
 
+def render_hub_editorial(cta):
+    return f"""<section class="section" aria-labelledby="destination-marketing-overview">
+<div class="wrap destination-copy">
+<h2 id="destination-marketing-overview">What is destination marketing?</h2>
+<p>Destination marketing gives travellers a reason to choose a place and a practical way to visit. It aligns the destination brand, visitor experiences, travel trade and consumer campaigns around a shared objective. For a tourism board, that objective might be more overnight stays, stronger shoulder-season demand or wider spending across local businesses.</p>
+<p>Koonafa Global helps tourism boards, destination management organisations (DMOs), attractions and hospitality partners develop source-market strategies, prepare products for the travel trade and plan campaigns with measurable outcomes.</p>
+<nav class="hub-guide-nav" aria-label="On this page">
+<a href="#source-markets">Choose source markets</a>
+<a href="#travel-trade">Build bookable itineraries</a>
+<a href="#measurement">Measure campaigns</a>
+</nav>
+</div>
+</section>
+<section class="section cream" aria-labelledby="guides-heading">
+<div class="wrap destination-copy hub-guides">
+<h2 id="guides-heading">Destination marketing guides</h2>
+<article id="source-markets" aria-labelledby="source-markets-heading">
+<h3 id="source-markets-heading">How to choose a tourism source market</h3>
+<p>Start with the outcome you need and the dates you can serve. Compare origin markets on current guest nights, spend, travel time, air or rail access and the fit between the visitors you want to attract and the experiences you can deliver. Check the booking window against the date your partners can release inventory.</p>
+<p>For a region looking to fill midweek rooms, test a short-stay segment that can travel midweek. Verify rail schedules, opening days and rates before briefing buyers. Interview tour operators about what stalls a sale, then test one itinerary with a small group of partners before committing to a broader campaign.</p>
+<p><a href="{BASE}destination-marketing-research/">Plan your source-market research</a> · <a href="{BASE}destination-marketing-international/">Evaluate international markets</a></p>
+</article>
+<article id="travel-trade" aria-labelledby="travel-trade-heading">
+<h3 id="travel-trade-heading">How to turn destination interest into bookable itineraries</h3>
+<p>Give tour operators and travel advisors a sample itinerary they can quote. Include a realistic journey time between stops, the dates each experience operates, net rates, group sizes, accessibility details, cancellation terms and a named contact for changes. Ask a buyer to quote the itinerary using only the information in the pack.</p>
+<p>For a heritage trail, check timed entry and guide availability before promising a departure. Agree who can confirm a booking when a site closes or capacity changes. A trade training session or roadshow can then focus on selling the itinerary, with follow-up assigned to the partner who owns the next quote or listing.</p>
+<p><a href="{BASE}tourism-trade-sales-enablement-playbook/">Build a travel trade sales pack</a> · <a href="{BASE}tourism-board-roadshow-planning/">Plan a tourism roadshow</a></p>
+</article>
+<article id="measurement" aria-labelledby="measurement-heading">
+<h3 id="measurement-heading">How to measure a destination marketing campaign</h3>
+<p>Set the baseline before launch. If the goal is off-season room nights, compare the same weeks year over year and ask partners to report by stay date and source market. Document changes in air capacity, event schedules and hotel supply that might influence the comparison.</p>
+<ul>
+<li><strong>Consumer demand.</strong> Track itinerary engagement and referrals to live booking pages with agreed campaign tags.</li>
+<li><strong>Travel trade sales.</strong> Track qualified enquiries, newly listed products and partner-confirmed bookings, with a named owner for each figure.</li>
+<li><strong>Destination outcomes.</strong> Review overnight stays, spend or visitor distribution alongside partner capacity and resident feedback.</li>
+</ul>
+<p>Agree the reporting window and which partners can share aggregate booking data. Report confirmed bookings where the evidence supports it and label estimated results clearly.</p>
+<p><a href="{BASE}destination-marketing-measurement-framework/">Build a campaign scorecard</a> · <a href="{BASE}tourism-visitor-dispersion-metrics/">Measure where visitors go</a></p>
+</article>
+</div>
+</section>
+<section class="section" aria-labelledby="destination-faq">
+<div class="wrap destination-copy">
+<h2 id="destination-faq">Questions tourism teams ask</h2>
+<h3>How does destination marketing fit into destination management?</h3>
+<p>Marketing builds demand through positioning, promotion and distribution. Destination management brings together the organisations responsible for the visitor experience, infrastructure and community priorities. UN Tourism describes DMOs as coordinating these activities under a shared destination strategy. <a href="https://www.untourism.int/policy-destination-management">UN Tourism destination management guidance</a></p>
+<h3>When should a tourism board bring in an agency?</h3>
+<p>Bring in specialist support when you need source-market research, trade access or campaign delivery that your team cannot cover internally. Give agencies the same brief and ask each to propose a pilot with specific outputs, approval responsibilities and reporting. <a href="{BASE}destination-marketing-agency/">Scope an agency brief</a></p>
+<h3>What should be in the first marketing brief?</h3>
+<p>Share the destination, priority travel periods, intended visitors, available experiences, partner commitments and one measurable objective. Include budget and approval deadlines when available so the proposal can be scoped around them.</p>
+</div>
+</section>
+<section class="section hub-brief" aria-labelledby="destination-brief">
+<div class="wrap destination-copy">
+<h2 id="destination-brief">Discuss your destination marketing brief</h2>
+<p>Tell Koonafa Global which travellers you want to reach, when they should visit and what they can book. We can help shape the market, trade and campaign scope.</p>
+<a class="btn btn-soft" href="{e(cta)}">Discuss your brief on WhatsApp</a>
+</div>
+</section>"""
+
+
 def render(topic, topics):
     title, tagline = e(topic.title), e(topic.tagline)
     url = HOST + topic.path
     description = f"{topic.tagline} {topic.question}"
     description = re.sub(r"\s+\S*$", "", description[:156]) + "…" if len(description) > 156 else description
+    if topic.path == BASE:
+        description = "Destination marketing for tourism boards, DMOs and attractions. Plan source markets, build bookable itineraries and measure campaigns with Koonafa Global."
     group = [candidate for candidate in topics if candidate.group == topic.group and candidate != topic]
     related = sorted(group, key=lambda candidate: abs(topics.index(candidate) - topics.index(topic)))[:3]
     directory = ""
@@ -167,6 +230,11 @@ def render(topic, topics):
              "publisher": {"@type": "Organization", "name": "Koonafa Global", "url": HOST + "/global"}},
         ],
     }).replace("<", "\\u003c")
+    editorial = render_hub_editorial(cta) if directory else f"""<section class="section"><div class="wrap destination-copy">
+<h2>{e(topic.question)}</h2><p>{e(topic.approach)}</p>
+<h2>{"How to evaluate the results" if topic.intent != "I" else "What to check"}</h2><p>{e(topic.measure)}</p>
+{example}{source}{other}
+</div></section>"""
     return f"""<!doctype html>
 <html lang="en">
 <head>
@@ -205,11 +273,7 @@ def render(topic, topics):
 <a class="btn btn-light" href="{e(cta)}">Discuss your brief on WhatsApp</a>
 {"<a class='btn btn-light' href='#topics'>Browse topics</a>" if directory else ""}
 </div></section>
-<section class="section"><div class="wrap destination-copy">
-<h2>{e(topic.question)}</h2><p>{e(topic.approach)}</p>
-<h2>{"How to evaluate the results" if topic.intent != "I" else "What to check"}</h2><p>{e(topic.measure)}</p>
-{example}{source}{other}
-</div></section>
+{editorial}
 {directory}
 <aside class="section cream"><div class="wrap destination-copy">
 <h2>Continue exploring</h2>{links((p.path, p.title) for p in related)}
