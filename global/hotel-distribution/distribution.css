@@ -39,3 +39,13 @@ aside.related { align-self: start; background: var(--soft); padding: 1rem 1.25re
 .checksheet th, .checksheet td { padding: .65rem .4rem; border: 1px solid #777; text-align: left; }
 @media (max-width: 740px) { .hero-layout, .content { grid-template-columns: 1fr; } .hero img { max-height: 230px; } }
 @media print { .mast, .breadcrumbs, .hero img, .hero .actions, .related, .inquiry, .kg-footer-system, .skip { display: none; } .hero { padding: 0; background: white; color: black; } .hero p { color: black; } .content { display: block; padding: 0; } }
+
+.conversion-panel { margin-block: 2rem; padding: 1.25rem; border: 1px solid var(--line); background: var(--soft); }
+.conversion-panel h2 { margin-top: 0; }
+.conversion-panel table { width: 100%; border-collapse: collapse; }
+.conversion-panel th, .conversion-panel td { padding: .65rem .45rem; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+.conversion-fields { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr)); gap: .75rem; margin-block: 1rem; }
+.conversion-fields label { display: grid; gap: .3rem; font-weight: 700; }
+.conversion-fields input, .conversion-fields select { width: 100%; min-height: 44px; border: 1px solid #767676; background: white; color: var(--ink); padding: .4rem .65rem; font: inherit; }
+.conversion-panel button { cursor: pointer; font: inherit; font-weight: 800; }
+.conversion-panel output:not(:empty) { display: block; margin-block-start: 1rem; font-weight: 700; }
