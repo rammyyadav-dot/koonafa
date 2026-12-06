@@ -9,6 +9,7 @@ from xml.etree import ElementTree as ET
 
 from build_uae_gsa import BASE, FOOTER, ROOT, link, update_block, write
 from dubai_mice_editorial import HUB_TITLE, WHY_DUBAI, add_editorial
+from dubai_event_company_guide import ROUTE as EVENT_COMPANIES, add_guide
 
 GLOBAL = ("/global", "Global", "/global/mice-dmc/")
 DUBAI = ("/global/UAE/dubai/services/mice-events/", "Dubai MICE & Events",
@@ -252,7 +253,7 @@ def build_sitemap(rows):
              for element in ET.parse(file).getroot().iter(namespace + "loc")}
     redirects = {parts[0] for line in (ROOT / "_redirects").read_text().splitlines()
                  if len(parts := line.split()) == 3 and parts[2] == "301"}
-    routes = [WHY_DUBAI, *[hub[2] for hub in HUB_NAMES], *[r["path"] for r in rows]]
+    routes = [EVENT_COMPANIES, WHY_DUBAI, *[hub[2] for hub in HUB_NAMES], *[r["path"] for r in rows]]
     urls = "\n".join(f"  <url><loc>{BASE}{route}</loc></url>" for route in routes
                      if BASE + route not in known and route not in redirects)
     write(ROOT / SITEMAP, '<?xml version="1.0" encoding="UTF-8"?>\n'
@@ -317,5 +318,6 @@ if __name__ == "__main__":
     rows = load_rows()
     build_pages(rows)
     add_editorial(document, DUBAI, file_for)
+    add_guide(document, DUBAI, file_for)
     build_sitemap(rows)
     build_maps(rows)
