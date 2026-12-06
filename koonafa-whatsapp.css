@@ -1,11 +1,16 @@
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap");
+:host {
+  display: block;
+  position: fixed;
+  inset: auto max(16px, env(safe-area-inset-right)) max(16px, env(safe-area-inset-bottom)) auto;
+  z-index: 2200;
+}
+:host([hidden]) { display: none; }
 #kg-wa-widget {
   --kg-wa-charcoal: #1b1917;
   --kg-wa-ivory: #faf7f1;
   --kg-wa-gold: #d7b377;
   --kg-wa-green: #146846;
-  position: fixed;
-  inset: auto max(16px, env(safe-area-inset-right)) max(16px, env(safe-area-inset-bottom)) auto;
-  z-index: 2200;
   display: grid;
   justify-items: end;
   gap: 10px;

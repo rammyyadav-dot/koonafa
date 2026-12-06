@@ -9,10 +9,18 @@
   ];
   const general = 'I’d like to discuss a B2B travel or hospitality enquiry with the Koonafa Global team.';
 
-  if (document.getElementById('kg-wa-widget')) return;
+  if (document.getElementById('kg-wa-host')) return;
 
   const bubble = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.4a8.4 8.4 0 0 1-12 7.6L4 20l1-4.4a8.4 8.4 0 1 1 15.5-4.2Z"/><path d="M8.4 8.2c.1 3.6 2 5.7 5.6 6.8l1.2-1.6-1.7-1-1 1c-1.4-.6-2.4-1.6-2.9-3l.7-.9-.9-1.7-1 .4Z"/></svg>';
   const close = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>';
+  const host = document.createElement('div');
+  host.id = 'kg-wa-host';
+  host.hidden = true;
+  const shadow = host.attachShadow({mode: 'open'});
+  const stylesheet = document.createElement('link');
+  stylesheet.rel = 'stylesheet';
+  stylesheet.href = '/koonafa-whatsapp.css';
+  stylesheet.addEventListener('load', () => { host.hidden = false; }, {once: true});
   const root = document.createElement('div');
   root.id = 'kg-wa-widget';
   root.innerHTML = `
@@ -35,7 +43,8 @@
       <span class="kg-wa-launch-icon">${bubble}</span><span class="kg-wa-dismiss-icon">${close}</span>
     </button>
   `;
-  document.body.append(root);
+  shadow.append(stylesheet, root);
+  document.body.append(host);
 
   const panel = root.querySelector('.kg-wa-card');
   const launcher = root.querySelector('.kg-wa-toggle');
@@ -85,7 +94,7 @@
   }
 
   function closeWidget() {
-    const restoreFocus = root.contains(document.activeElement);
+    const restoreFocus = root.contains(shadow.activeElement);
     panel.hidden = true;
     launcher.setAttribute('aria-expanded', 'false');
     launcher.setAttribute('aria-label', 'Open WhatsApp enquiries');
@@ -96,7 +105,7 @@
   dismiss.addEventListener('click', closeWidget);
   document.addEventListener('keydown', (event) => {
     if (event.key === 'Escape' && !event.defaultPrevented && !panel.hidden) {
-      if (root.contains(document.activeElement)) event.preventDefault();
+      if (root.contains(shadow.activeElement)) event.preventDefault();
       closeWidget();
     }
   });

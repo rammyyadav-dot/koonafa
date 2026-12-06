@@ -5,8 +5,7 @@ import re
 LEGACY_PANEL = re.compile(r'(?:<!-- DMC WHATSAPP WIDGET START -->\s*)?<details\b[^>]*\bdata-dmc-wa(?=[\s=>])[^>]*>.*?</details>(?:\s*<!-- DMC WHATSAPP WIDGET END -->)?', re.I | re.S)
 LEGACY_SCRIPT = re.compile(r'<script\b[^>]*\bsrc=["\']/global/representation/dmc-destinations/widget\.js["\'][^>]*>\s*</script>', re.I)
 REFRESH = re.compile(r'<meta\b[^>]*\bhttp-equiv\s*=\s*["\']?refresh\b', re.I)
-ASSETS = ('<link rel="stylesheet" href="/koonafa-whatsapp.css">\n'
-          '<script defer src="/koonafa-whatsapp.js"></script>\n')
+ASSETS = '<script defer src="/koonafa-whatsapp.js"></script>\n'
 
 
 def install_widget(html):
