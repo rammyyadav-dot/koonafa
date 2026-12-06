@@ -61,7 +61,7 @@ Canonical owners and the original attachment row IDs are in the PPC map.
 | 53 | ski resort marketing representation India | Pending GKP | Transactional | Ski Resort Marketing Representation India &#124; Koonafa | Make ski resort programmes easier for agents to sell | Service Page |
 | 54 | beach villa representation agency | Pending GKP | Transactional | Luxury Beach Villa Representation Agency &#124; Koonafa | Put private villas in front of suitable buyers | Service Page |
 | 55 | corporate event venues in Dubai | Pending GKP | Commercial | Corporate Event Venues in Dubai &#124; Koonafa | Shortlist venues that fit your agenda | Directory / Hub |
-| 56 | meetings and events in Dubai | Pending GKP | Commercial | Meetings & Events in Dubai &#124; MICE Planning &#124; Koonafa | Plan your Dubai business event from one brief | Pillar Hub |
+| 56 | meetings and events in Dubai | Pending GKP | Commercial | Dubai Business Events & MICE Planning &#124; Koonafa Global | Plan your Dubai business event from one brief | Pillar Hub |
 | 57 | luxury meeting venues in Dubai | Pending GKP | Commercial | Luxury Meeting Venues in Dubai for Executives &#124; Koonafa | Secure privacy and service for executive meetings | Service Page |
 | 58 | congress organisers and DMCs | Pending GKP | Commercial | Congress Organisers & DMCs for Events &#124; Koonafa | Give your congress clear ownership from bid to close | Service Page |
 | 59 | B2B travel agents in India | Pending GKP | Commercial | B2B Travel Agents in India &#124; Trade Network &#124; Koonafa | Reach travel agents who fit your product | Trade Hub |
