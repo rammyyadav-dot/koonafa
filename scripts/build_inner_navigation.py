@@ -13,6 +13,7 @@ from build_hospitality_marketing import build_hospitality
 from build_whatsapp_widget import build_whatsapp
 from build_abu_dhabi_events import build_events
 from gsa_india_images import applies_to as is_india_gsa, enrich as enrich_india_gsa
+from gsa_network_imagery import apply_photo, load_photos, photo_pages
 
 ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / ".site-build"
@@ -211,6 +212,8 @@ def transform(html, path):
 def build():
     tracked = subprocess.check_output(["git", "ls-files", "-z"], cwd=ROOT).decode().split("\0")
     counts = Counter()
+    network_photos = load_photos()
+    network_pages = photo_pages()
     for name in filter(None, tracked):
         relative = Path(name)
         if relative.parts[0] in {OUTPUT.name, ".github", "scripts"}:
@@ -226,12 +229,17 @@ def build():
             if category == "inner" and is_india_gsa(name):
                 result = enrich_india_gsa(result, name)
                 counts["india_gsa_images"] += 1
+            if category == "inner" and name in network_pages:
+                result = apply_photo(result, "/" + name.removesuffix("index.html"), network_photos)
+                counts["gsa_network_images"] += 1
             destination.write_bytes(result.encode("utf-8"))
             counts[category] += 1
         else:
             shutil.copyfile(source, destination)
     if counts["inner"] == 0:
         raise RuntimeError("No inner HTML pages were prepared")
+    if counts["gsa_network_images"] != len(network_pages):
+        raise RuntimeError("GSA image coverage does not match the canonical sitemap")
     print("Navigation build:", dict(counts))
     build_events(ROOT, OUTPUT, transform)
     build_hospitality(ROOT, OUTPUT, transform)

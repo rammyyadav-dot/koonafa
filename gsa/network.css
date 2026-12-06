@@ -321,3 +321,31 @@
     grid-template-columns: minmax(0, 1fr);
   }
 }
+
+/* The editorial image band follows the same grid as the GSA page copy. */
+.gsa-photo-band {
+  width: min(76rem, calc(100% - 2 * clamp(1rem, 4vw, 3.5rem)));
+  margin: clamp(1.5rem, 3vw, 3rem) auto 0;
+}
+.gsa-photo-band img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 2.45;
+  object-fit: cover;
+  object-position: center 45%;
+  border-radius: .35rem;
+}
+.gsa-photo-credit {
+  box-sizing: border-box;
+  width: min(76rem, calc(100% - 2 * clamp(1rem, 4vw, 3.5rem)));
+  margin: .5rem auto 0;
+  color: #60584c;
+  font-size: .72rem;
+  line-height: 1.5;
+}
+.gsa-photo-band .gsa-photo-credit { width: 100%; }
+.gsa-photo-credit a { color: inherit; text-underline-offset: .18em; }
+@media (max-width: 600px) {
+  .gsa-photo-band img { aspect-ratio: 1.65; }
+}
