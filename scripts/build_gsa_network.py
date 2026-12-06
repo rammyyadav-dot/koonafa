@@ -283,7 +283,8 @@ def migrate(route, file, redirects, labels, children):
 
     html = SCHEMA.sub(schema, html, count=1)
     html = re.sub(r'<nav\b[^>]*aria-label="Breadcrumb"[^>]*>.*?</nav>', "", html, flags=re.S | re.I)
-    html = html.replace("</head>", '<link rel="stylesheet" href="/gsa/network.css"></head>', 1)
+    if 'href="/gsa/network.css"' not in html:
+        html = html.replace("</head>", '<link rel="stylesheet" href="/gsa/network.css"></head>', 1)
     html = re.sub(r"(<main\b[^>]*>)", lambda m: m[1] + nav, html, count=1)
     sections = []
     if city := CITIES.get(route):

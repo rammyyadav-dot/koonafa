@@ -50,6 +50,9 @@ CHECKPOINT = """<section class="section gsa-local" aria-labelledby="gsa-local-he
 
 
 def apply_editorial(document):
+    document = document.replace("<body>", '<body class="gsa-refresh">', 1)
+    if 'href="/gsa/network.css"' not in document:
+        document = document.replace("</head>", '<link rel="stylesheet" href="/gsa/network.css"></head>', 1)
     document = re.sub(r'<title>.*?</title>', f'<title>{TITLE}</title>', document, count=1)
     for field, value in (("description", DESCRIPTION), ("title", TITLE)):
         fields = f"(?:og:|twitter:)?{field}" if field == "description" else "(?:og:|twitter:)title"
@@ -82,14 +85,17 @@ def apply_editorial(document):
 
 
 def buyer_brief():
-    answers = "".join(f"<h3>{escape(question)}</h3><p>{escape(answer)}</p>" for question, answer in FAQ)
+    answers = "".join(f"<details><summary>{escape(question)}</summary><p>{escape(answer)}</p></details>"
+                      for question, answer in FAQ)
     return f"""<section class="section" aria-labelledby="uae-gsa-brief"><div class="wrap shell copy">
 <h2 id="uae-gsa-brief">GSA representation in Dubai: Scope, governance and market fit</h2>
 <p>Compare an outsourced sales mandate and a direct Dubai office against the same buyer coverage, sales activities and ongoing obligations. Confirm the operating entity and any required approvals before agreeing the launch scope.</p>
 <h3>Key deliverables across trade outreach, contracting and reporting</h3>
 <p>Ask for a named account plan, a schedule for trade outreach and a sample pipeline report. The contract should establish who has authority to negotiate terms, approve offers and manage buyer issues.</p>
-<h2>Frequently asked questions on appointing a Dubai GSA</h2>
+<div class="gsa-faq" aria-labelledby="gsa-faq-title">
+<h2 id="gsa-faq-title">Frequently asked questions on appointing a Dubai GSA</h2>
 {answers}
+</div>
 <p>Koonafa Global provides independent commercial representation and trade marketing. Regulatory approvals and carrier-authorised activities depend on the agreed scope.</p>
 <p><a href="/uae-gsa/dubai/">Explore Dubai GSA services and buyer guides</a></p>
 </div></section>"""
