@@ -9,6 +9,8 @@ import shutil
 import subprocess
 from urllib.parse import urlsplit
 
+from gsa_india_images import applies_to as is_india_gsa, enrich as enrich_india_gsa
+
 ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / ".site-build"
 REFERENCE_PAGES = {"index.html", "global.html", "global/index.html"}
@@ -218,6 +220,9 @@ def build():
         if source.suffix.lower() == ".html":
             original = source.read_bytes()
             result, category = transform(original.decode("utf-8"), name)
+            if category == "inner" and is_india_gsa(name):
+                result = enrich_india_gsa(result, name)
+                counts["india_gsa_images"] += 1
             destination.write_bytes(result.encode("utf-8"))
             counts[category] += 1
         else:
@@ -229,3 +234,4 @@ def build():
 
 if __name__ == "__main__":
     build()
+
