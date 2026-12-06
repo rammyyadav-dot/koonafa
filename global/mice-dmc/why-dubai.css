@@ -1,0 +1,146 @@
+.why-dubai {
+  --wd-ink: #111315;
+  --wd-ivory: #faf8f4;
+  --wd-sand: #f1ece2;
+  --wd-gold: #b18b4f;
+  --wd-line: #ded5c7;
+  --wd-serif: "Cormorant Garamond", Georgia, serif;
+  background: var(--wd-ivory);
+  color: var(--wd-ink);
+}
+
+.why-dubai .wd-head {
+  color: var(--wd-ink);
+  background: transparent;
+}
+
+.why-dubai .wd-head .kb-section { padding: 1.25rem 0 0; }
+.why-dubai .wd-head h1 {
+  font: 500 clamp(3rem, 7vw, 6.25rem)/.96 var(--wd-serif);
+  letter-spacing: -.045em;
+  margin: .6rem 0 1.5rem;
+}
+
+.why-dubai .wd-panorama {
+  width: min(84rem, calc(100% - 2rem));
+  margin: 0 auto;
+}
+
+.why-dubai .wd-panorama img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 2.35;
+  object-fit: cover;
+  object-position: center 47%;
+  border-radius: .65rem;
+}
+
+.why-dubai .wd-panorama figcaption {
+  padding: .55rem 0 0;
+  color: #5c5246;
+  font-size: .8rem;
+}
+
+.why-dubai .wd-section {
+  padding-block: clamp(2rem, 5vw, 4.5rem);
+  border-bottom: 1px solid var(--wd-line);
+}
+
+.why-dubai .wd-section h2 {
+  font: 600 clamp(2.2rem, 4vw, 3.6rem)/1 var(--wd-serif);
+  letter-spacing: -.025em;
+  margin: 0 0 1.4rem;
+  text-wrap: balance;
+}
+
+.why-dubai .wd-lead {
+  font-size: clamp(1.15rem, 2vw, 1.4rem);
+  line-height: 1.55;
+  margin-top: 0;
+}
+
+.why-dubai .wd-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.why-dubai .wd-panel {
+  padding: 1.25rem;
+  border: 1px solid var(--wd-line);
+  background: #fffdf8;
+}
+
+.why-dubai .wd-panel h3 {
+  margin: 0 0 .65rem;
+  font-size: 1.02rem;
+}
+
+.why-dubai .wd-panel p { margin: 0; }
+.why-dubai .wd-panel > span {
+  display: block;
+  margin-bottom: .85rem;
+  color: #765522;
+  font: 600 1.65rem/1 var(--wd-serif);
+}
+
+.why-dubai .wd-card {
+  display: flex;
+  flex-direction: column;
+  background: var(--wd-ink);
+  color: var(--wd-ivory);
+  border-radius: .35rem;
+  overflow: hidden;
+}
+
+.why-dubai .wd-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1.55;
+  object-fit: cover;
+}
+
+.why-dubai .wd-card div { padding: 1.15rem; }
+.why-dubai .wd-card h3 { margin: 0 0 .6rem; font-size: 1.05rem; color: #e8c992; }
+.why-dubai .wd-card p { margin: 0; }
+.why-dubai .wd-card a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: inherit;
+  text-underline-offset: .2em;
+}
+
+.why-dubai .wd-callout {
+  margin-top: 1.6rem;
+  padding: clamp(1.25rem, 4vw, 2.5rem);
+  background: var(--wd-sand);
+  border-inline-start: .2rem solid var(--wd-gold);
+}
+
+.why-dubai .wd-callout h3 { margin: 0 0 .6rem; }
+.why-dubai .wd-callout p:last-child { margin-bottom: 0; }
+.why-dubai .wd-grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+
+.why-dubai .wd-contact {
+  padding: clamp(1.25rem, 4vw, 2.5rem);
+  background: var(--wd-ink);
+  color: var(--wd-ivory);
+}
+
+.why-dubai .wd-contact .kb-actions a {
+  background: #d0ae72;
+  color: #111315;
+}
+
+.why-dubai a:focus-visible { outline: 2px solid #946b2e; outline-offset: 3px; }
+
+@media (max-width: 950px) {
+  .why-dubai .wd-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 540px) {
+  .why-dubai .wd-grid { grid-template-columns: minmax(0, 1fr); }
+  .why-dubai .wd-panorama img { aspect-ratio: 1.55; }
+}
