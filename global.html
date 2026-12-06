@@ -36,8 +36,8 @@
 <meta name="twitter:image:alt" content="Aerial view of a beachfront resort beside turquoise water">
     
     <!-- Favicon -->
-    <link rel="icon" type="image/svg+xml" href="//favicon.svg">
-    <link rel="apple-touch-icon" href="//favicon.svg">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="apple-touch-icon" href="/favicon.svg">
     
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -380,7 +380,7 @@
         }
 
         /* Hamburger Icon */
-        .hamburger {
+        #navbar .hamburger {
             display: none;
             flex-direction: column;
             gap: 5px;
@@ -1730,7 +1730,7 @@
         /* ═══════════════════════════════════════════════════════ */
         @media (max-width: 1280px) {
             /* Show hamburger when the full navigation would crowd the wordmark. */
-            .hamburger {
+            #navbar .hamburger {
                 display: flex;
             }
 
@@ -2195,8 +2195,8 @@
 
 
     </style>
-<link rel="stylesheet" href="//site-accessibility.css">
-<script src="//site-accessibility.js" defer></script>
+<link rel="stylesheet" href="/site-accessibility.css">
+<script src="/site-accessibility.js" defer></script>
 <noscript><style>.reveal,.fade-in,.gs-fade,.gs-left,.gs-scale,.hero-content,.hero-eyebrow,.ceo-content,.service-card,#heroOverline,#heroSub,#heroScroll{opacity:1!important;transform:none!important}.hwi{transform:none!important}.work-wipe{display:none!important}</style></noscript>
 <link rel="stylesheet" href="/global-footer.css?v=planning-links">
 <link rel="stylesheet" href="/global-client-stories.css?v=2">
@@ -3016,12 +3016,23 @@
         // MOBILE MENU FUNCTIONS
         // ═══════════════════════════════════════════════════════
         function openMobileMenu() {
-            document.getElementById('mobileMenu').classList.add('open');
+            const menu = document.getElementById('mobileMenu');
+            menu.inert = false;
+            menu.setAttribute('aria-hidden', 'false');
+            menu.classList.add('open');
+            document.getElementById('hamburger').setAttribute('aria-expanded', 'true');
+            menu.querySelector('.mobile-menu-close').focus();
             document.body.style.overflow = 'hidden';
         }
 
         function closeMobileMenu() {
-            document.getElementById('mobileMenu').classList.remove('open');
+            const menu = document.getElementById('mobileMenu');
+            const trigger = document.getElementById('hamburger');
+            trigger.focus();
+            trigger.setAttribute('aria-expanded', 'false');
+            menu.classList.remove('open');
+            menu.inert = true;
+            menu.setAttribute('aria-hidden', 'true');
             document.body.style.overflow = '';
         }
 
