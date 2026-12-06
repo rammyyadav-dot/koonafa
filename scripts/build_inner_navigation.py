@@ -9,6 +9,7 @@ import shutil
 import subprocess
 from urllib.parse import urlsplit
 
+from build_hospitality_marketing import build_hospitality
 from build_whatsapp_widget import build_whatsapp
 from build_abu_dhabi_events import build_events
 from gsa_india_images import applies_to as is_india_gsa, enrich as enrich_india_gsa
@@ -233,11 +234,13 @@ def build():
         raise RuntimeError("No inner HTML pages were prepared")
     print("Navigation build:", dict(counts))
     build_events(ROOT, OUTPUT, transform)
+    build_hospitality(ROOT, OUTPUT, transform)
     build_whatsapp(OUTPUT)
 
 
 if __name__ == "__main__":
     build()
+
 
 
 
