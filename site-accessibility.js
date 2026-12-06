@@ -46,7 +46,7 @@
   const menu = document.querySelector(page === 'index' ? '#menuOverlay' : page === 'global' ? '#mobileMenu' : '#nav');
   const trigger = document.querySelector('#hamburger,#menuToggle');
   if (!menu || !trigger) return;
-  const breakpoint = matchMedia(`(max-width:${page === 'index' ? 1000 : page === 'global' ? 968 : 960}px)`);
+  const breakpoint = matchMedia(`(max-width:${page === 'index' ? 1000 : page === 'global' ? 1280 : 960}px)`);
   let open = false;
   let previousFocus;
   let previousOverflow = '';
