@@ -8,6 +8,7 @@ from urllib.parse import urlsplit
 
 from build_uae_gsa import BASE, FOOTER, ROOT, link, load as load_uae, update_block, write
 from build_uae_gsa_dual_hub import load_rows
+from dubai_gsa_conversion import DUBAI_ROUTE, render as render_dubai
 
 HUB = "/gsa/"
 COUNTRIES = {
@@ -286,12 +287,13 @@ def migrate(route, file, redirects, labels, children):
     if 'href="/gsa/network.css"' not in html:
         html = html.replace("</head>", '<link rel="stylesheet" href="/gsa/network.css"></head>', 1)
     html = re.sub(r"(<main\b[^>]*>)", lambda m: m[1] + nav, html, count=1)
+    if route == DUBAI_ROUTE:
+        city = CITIES[route]
+        corridors = [(labels[HUB + entry + "/"], HUB + entry + "/") for entry in city["corridors"].split(";")]
+        return render_dubai(html, children[route], corridors, service_org(route, city))
     sections = []
     if city := CITIES.get(route):
         sections.append(city_sections(route, city, labels, children))
-        if route == "/gsa/uae/dubai/":
-            sections.append('<section><h2>Dubai hospitality and tourism services</h2><p>' +
-                            link("Browse all Dubai expertise", "/global/UAE/dubai/services/") + "</p></section>")
         sections.append(f"<section><h2>Scoping FAQ</h2><details><summary>{FAQ_QUESTION}</summary><p>{escape(city['checkpoint'])}</p></details></section>")
         # Use a separate graph for organisation and add the new visible FAQ to any retained FAQ node.
         def city_schema(match):

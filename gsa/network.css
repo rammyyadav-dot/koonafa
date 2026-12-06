@@ -349,3 +349,30 @@
 @media (max-width: 600px) {
   .gsa-photo-band img { aspect-ratio: 1.65; }
 }
+
+.dubai-service-tabs:not([hidden]) {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .4rem;
+  margin-block: 1.5rem;
+  padding-bottom: .75rem;
+  border-bottom: 1px solid var(--gsa-line);
+}
+.dubai-service-tabs button {
+  min-height: 44px;
+  padding: .65rem 1rem;
+  border: 1px solid var(--gsa-line);
+  background: var(--gsa-paper);
+  color: var(--gsa-ink);
+  font: inherit;
+  font-weight: 650;
+  cursor: pointer;
+}
+.dubai-service-tabs button[aria-selected="true"] {
+  background: var(--gsa-ink);
+  color: var(--gsa-paper);
+  border-color: var(--gsa-ink);
+}
+.dubai-service-tabs button:focus-visible { outline: 2px solid #976b27; outline-offset: 3px; }
+.dubai-service-panel[hidden] { display: none; }
+.dubai-market-links { margin-top: 1.5rem; line-height: 1.7; }
