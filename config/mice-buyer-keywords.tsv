@@ -1,0 +1,101 @@
+source_row	keyword	intent	title	format	match	ad_group
+1	DMC for corporate events incentive travel & MICE	Transactional	DMC for Corporate Events, Incentive Travel & MICE	Service Page	Exact	Core MICE DMC
+2	corporate event packages meeting venues Dubai	Transactional	Corporate Event Packages & Meeting Venues Dubai	Service Page	Phrase	Dubai Corp Packages
+3	corporate event venues in Dubai	Commercial	Corporate Event Venues in Dubai: Book B2B Spaces	Directory / Hub	Exact	Dubai Event Venues
+4	book elegant venues for gala banquets meetings events	Transactional	Book Elegant Venues for Gala Banquets & Meetings	Landing Page	Phrase	Gala Banquet Booking
+5	Dubai wedding venues custom packages	Transactional	Dubai Wedding Venues & Custom Packages	Service Page	Exact	Dubai Wedding Packages
+6	meetings and events in Dubai	Commercial	Meetings & Events in Dubai: B2B Venue & DMC Hub	Pillar Hub	Phrase	Dubai MICE Hub
+7	luxury meeting venues in Dubai	Commercial	Luxury Meeting Venues in Dubai for Executives	Service Page	Exact	Luxury Dubai Venues
+8	congress organisers PCOs and DMCs	Commercial	Congress Organisers (PCOs) & DMCs for Events	Service Page	Phrase	PCO & DMC Partners
+9	B2B travel agents in India	Commercial	B2B Travel Agents in India: Trade Network	Trade Hub	Exact	India B2B Agents
+10	B2B travel portal India	Commercial	B2B Travel Portal India vs. Direct DMC Rates	Comparison	Phrase	B2B Portal Alternative
+11	luxury India DMC for foreign agents	Transactional	Luxury India DMC for Foreign Agents	Service Page	Exact	Inbound Luxury India DMC
+12	corporate travel management companies India	Commercial	Corporate Travel Management Companies India	Directory / Hub	Phrase	India TMC Solutions
+13	best DMC agencies in India	Commercial	Best DMC Agencies in India for MICE & Groups	Comparison	Exact	Top India DMCs
+14	outbound DMC services from India	Transactional	Outbound DMC Services from India for Agents	Service Page	Exact	India Outbound DMC
+15	overseas DMC representation in India	Transactional	Overseas DMC Representation in India	Service Page	Exact	DMC Representation India
+16	hospitality marketing agency in India	Commercial	Hospitality Marketing Agency in India	Service Page	Exact	India Hospitality Agency
+17	tourism board representation company India	Transactional	Tourism Board Representation Company India	Service Page	Exact	Tourism Board GSA
+18	outbound hotel marketing agency India	Commercial	Outbound Hotel Marketing Agency India	Service Page	Phrase	Outbound Hotel Sales
+19	MICE representation company India	Transactional	MICE Representation Company in India	Service Page	Exact	India MICE GSA
+20	hotel GSA representation India and UAE	Transactional	Hotel GSA Representation in India & UAE	Service Page	Exact	Hotel GSA India UAE
+21	incentive travel companies in Dubai	Commercial	Incentive Travel Companies in Dubai	Service Page	Exact	Dubai Incentive Travel
+22	incentive travel DMC India	Transactional	Incentive Travel DMC in India for Corporates	Service Page	Exact	India Incentive DMC
+23	corporate offsite venues near Delhi NCR	Transactional	Corporate Offsite Venues Near Delhi NCR	Venue Hub	Exact	Delhi NCR Offsites
+24	corporate offsite venues near Mumbai	Transactional	Corporate Offsite Venues Near Mumbai	Venue Hub	Exact	Mumbai Offsite Venues
+25	MICE hotels in New Delhi Yashobhoomi	Commercial	MICE Hotels Near Yashobhoomi New Delhi	Venue Hub	Phrase	Yashobhoomi MICE Hotels
+26	Dubai conference venues with accommodation	Transactional	Dubai Conference Venues with Accommodation	Venue Hub	Exact	Dubai Conference Hotels
+27	gala dinner venues in Dubai	Transactional	Gala Dinner Venues in Dubai for Corporate Events	Service Page	Exact	Dubai Gala Venues
+28	product launch venues in Dubai	Transactional	Product Launch Venues in Dubai	Venue Hub	Exact	Dubai Launch Venues
+29	desert camp corporate events Dubai	Transactional	Desert Camp Corporate Events in Dubai	Service Page	Phrase	Dubai Desert MICE
+30	luxury yacht corporate events Dubai	Transactional	Luxury Yacht Corporate Events in Dubai	Service Page	Phrase	Dubai Yacht Events
+31	DIFC corporate meeting rooms Dubai	Transactional	DIFC Corporate Meeting Rooms in Dubai	Venue Hub	Exact	DIFC Meeting Venues
+32	Downtown Dubai banquet halls	Transactional	Downtown Dubai Banquet Halls for Events	Venue Hub	Exact	Downtown Dubai Banquets
+33	Palm Jumeirah wedding resorts	Commercial	Palm Jumeirah Wedding Resorts & Packages	Venue Hub	Exact	Palm Jumeirah Weddings
+34	Indian wedding venues in Dubai	Transactional	Indian Wedding Venues in Dubai: Custom Packages	Service Page	Exact	Indian Weddings Dubai
+35	Dubai destination wedding planners B2B	Commercial	Dubai Destination Wedding Planners & Hotel Partners	Trade Hub	Phrase	Dubai Wedding B2B
+36	group hotel booking discounts Dubai	Transactional	Group Hotel Booking Discounts in Dubai	Landing Page	Exact	Dubai Group Room Rates
+37	day delegate rate packages Dubai	Transactional	Day Delegate Rate (DDR) Packages Dubai	Landing Page	Exact	Dubai DDR Packages
+38	Abu Dhabi MICE DMC and venues	Commercial	Abu Dhabi MICE DMC & Conference Venues	Service Page	Exact	Abu Dhabi MICE DMC
+39	Ras Al Khaimah corporate retreat venues	Transactional	Ras Al Khaimah Corporate Retreat Venues	Venue Hub	Exact	RAK Corporate Retreats
+40	GCC destination management company	Commercial	GCC Destination Management Company (DMC)	Service Page	Exact	GCC MICE DMC
+41	Saudi Arabia MICE DMC Riyadh	Commercial	Saudi Arabia MICE DMC in Riyadh & Jeddah	Service Page	Exact	Riyadh MICE DMC
+42	exhibition stand and event logistics Dubai	Commercial	Exhibition & Trade Show Logistics Dubai	Service Page	Phrase	Dubai Expo Logistics
+43	corporate team building activities Dubai	Commercial	Corporate Team Building Activities in Dubai	Guide / Service	Exact	Dubai Team Building
+44	hybrid conference venues Dubai	Commercial	Hybrid Conference Venues in Dubai	Venue Hub	Phrase	Hybrid Venues Dubai
+45	halal friendly MICE destinations and venues	Commercial	Halal-Friendly MICE Venues & Packages	Guide / Hub	Phrase	Halal MICE Venues
+46	sustainability MICE venues Dubai	Commercial	Sustainable MICE Venues in Dubai	Guide / Hub	Phrase	Green MICE Dubai
+47	VIP airport meet and greet Dubai groups	Transactional	VIP Airport Meet & Greet for Dubai Groups	Service Page	Exact	DXB Group Transfers
+48	Dubai corporate gala entertainment	Commercial	Dubai Corporate Gala Entertainment & Production	Service Page	Phrase	Dubai Gala Production
+49	luxury villa buyouts Dubai corporate retreats	Transactional	Luxury Villa Buyouts in Dubai for Retreats	Venue Hub	Phrase	Dubai Villa Retreats
+50	corporate golf events Dubai	Transactional	Corporate Golf Events & Tournaments Dubai	Service Page	Exact	Dubai Corporate Golf
+51	inbound tour operators in India	Commercial	Inbound Tour Operators in India: B2B DMC	Service Page	Exact	India Inbound Operators
+52	B2B DMC for Golden Triangle India	Transactional	B2B DMC for Golden Triangle India Tours	Service Page	Exact	Golden Triangle DMC
+53	Rajasthan palace wedding and MICE DMC	Transactional	Rajasthan Palace Wedding & MICE DMC	Service Page	Exact	Rajasthan MICE DMC
+54	Goa MICE DMC and beach resorts	Transactional	Goa MICE DMC & Beachfront Conference Resorts	Venue Hub	Exact	Goa MICE Resorts
+55	Kerala luxury DMC for international agents	Transactional	Kerala Luxury DMC for International Agents	Service Page	Exact	Kerala Luxury DMC
+56	Bengaluru corporate event DMC	Transactional	Bengaluru Corporate Event & Tech MICE DMC	Service Page	Exact	Bengaluru MICE DMC
+57	Hyderabad conference and PCO services	Transactional	Hyderabad Conference & PCO Services	Service Page	Exact	Hyderabad PCO DMC
+58	Mumbai B2B DMC for corporate groups	Transactional	Mumbai B2B DMC for Corporate Groups	Service Page	Exact	Mumbai Corporate DMC
+59	outbound MICE tour operators in Delhi	Commercial	Outbound MICE Tour Operators in Delhi NCR	Trade Hub	Exact	Delhi Outbound MICE
+60	outbound MICE tour operators in Mumbai	Commercial	Outbound MICE Tour Operators in Mumbai	Trade Hub	Exact	Mumbai Outbound MICE
+61	outbound MICE tour operators in Ahmedabad	Commercial	Outbound MICE Tour Operators in Ahmedabad	Trade Hub	Exact	Ahmedabad MICE Trade
+62	outbound MICE tour operators in Kolkata	Commercial	Outbound MICE Tour Operators in Kolkata	Trade Hub	Exact	Kolkata Outbound MICE
+63	Thailand DMC for Indian travel agents	Transactional	Thailand DMC for Indian Travel Agents	Service Page	Exact	Thailand DMC India B2B
+64	Vietnam DMC for Indian MICE groups	Transactional	Vietnam DMC for Indian MICE Groups	Service Page	Exact	Vietnam DMC India B2B
+65	Europe DMC for Indian tour operators	Transactional	Europe DMC for Indian Tour Operators	Service Page	Exact	Europe DMC India B2B
+66	Maldives resort representation India	Transactional	Maldives Resort Representation in India	Service Page	Exact	Maldives GSA India
+67	Sri Lanka MICE DMC for Indian corporates	Transactional	Sri Lanka MICE DMC for Indian Corporates	Service Page	Exact	Sri Lanka MICE DMC
+68	Nepal MICE and casino resort DMC	Transactional	Nepal MICE & Casino Resort DMC	Service Page	Exact	Nepal MICE DMC
+69	Baku Azerbaijan DMC for Indian agents	Transactional	Baku Azerbaijan DMC for Indian Agents	Service Page	Exact	Baku DMC India B2B
+70	Almaty Kazakhstan MICE DMC	Transactional	Almaty Kazakhstan MICE DMC for Groups	Service Page	Exact	Almaty MICE DMC
+71	Africa safari DMC representation India	Transactional	Africa Safari DMC Representation in India	Service Page	Exact	Africa Safari GSA
+72	UK and Ireland DMC for Indian agencies	Transactional	UK & Ireland DMC for Indian Travel Agencies	Service Page	Exact	UK DMC India B2B
+73	Singapore MICE DMC for corporate groups	Transactional	Singapore MICE DMC for Corporate Groups	Service Page	Exact	Singapore MICE DMC
+74	Bali DMC for Indian weddings and MICE	Transactional	Bali DMC for Indian Weddings & MICE	Service Page	Exact	Bali Wedding MICE DMC
+75	Mauritius MICE and wedding DMC	Transactional	Mauritius MICE & Destination Wedding DMC	Service Page	Exact	Mauritius MICE DMC
+76	hotel sales representation company India	Transactional	Hotel Sales Representation Company India	Service Page	Exact	Hotel Sales GSA India
+77	luxury hotel PR agency in India	Commercial	Luxury Hotel PR Agency in India	Service Page	Exact	Luxury Hotel PR India
+78	hospitality digital marketing agency Dubai	Commercial	Hospitality Digital Marketing Agency Dubai	Service Page	Exact	Dubai Hotel Marketing
+79	hotel SEO and performance marketing	Commercial	Hotel SEO & Performance Marketing Agency	Service Page	Exact	Hotel SEO Agency
+80	B2B travel trade roadshow organizer India	Transactional	B2B Travel Trade Roadshow Organizer India	Service Page	Exact	India Travel Roadshows
+81	FAM trip management for tourism boards	Transactional	FAM Trip Management for Tourism Boards	Service Page	Phrase	Tourism FAM Trips
+82	airline GSA and aviation representation India	Transactional	Airline GSA & Aviation Representation India	Service Page	Exact	Airline GSA India
+83	cruise line representation company India	Transactional	Cruise Line Representation Company India	Service Page	Exact	Cruise GSA India
+84	ski resort marketing representation India	Transactional	Ski Resort Marketing Representation India	Service Page	Phrase	Ski Resort GSA
+85	beach villa representation agency	Transactional	Luxury Beach Villa Representation Agency	Service Page	Phrase	Villa Representation
+86	hotel pre-opening marketing strategy	Commercial	Hotel Pre-Opening Marketing & Sales Strategy	Service Page	Exact	Hotel Pre-Opening GSA
+87	hospitality brand identity and creative	Commercial	Hospitality Brand Identity & Creative Studio	Service Page	Phrase	Hospitality Branding
+88	F&B and restaurant launch marketing Dubai	Commercial	F&B & Restaurant Launch Marketing Dubai	Service Page	Exact	Dubai F&B Marketing
+89	B2B travel trade database and CRM outreach	Commercial	B2B Travel Trade Outreach & Account Growth	Service Page	Phrase	Travel Trade Sales
+90	market entry strategy for global DMCs	Commercial	India & GCC Market Entry for Global DMCs	Service Page	Phrase	DMC Market Entry
+91	PCO vs DMC difference in event management	Informational	PCO vs. DMC: Key Differences for Event Planners	Educational Guide	Exact	PCO vs DMC Guide
+92	how to choose a DMC in India	Commercial	How to Choose a DMC in India: B2B Checklist	Guide / Checklist	Exact	Choose India DMC
+93	Dubai MICE market intelligence report	Informational	Dubai MICE & Hospitality Market Intelligence	Market Report	Phrase	Dubai MICE Report
+94	how to calculate MICE group hotel attrition	Informational	Hotel Attrition & Group Contracting Guide	Educational Guide	Phrase	Hotel Attrition Guide
+95	corporate incentive travel trends India	Informational	Corporate Incentive Travel Trends in India	Market Report	Phrase	India MICE Trends
+96	RFP template for corporate events and MICE	Commercial	Free MICE & Corporate Event RFP Template	Tool / Template	Exact	MICE RFP Template
+97	cost of hosting a corporate event in Dubai	Commercial	Cost of Hosting a Corporate Event in Dubai	Pricing Guide	Exact	Dubai Event Cost Guide
+98	destination wedding budget guide Dubai	Commercial	Dubai Destination Wedding Cost & Venue Guide	Pricing Guide	Exact	Dubai Wedding Cost
+99	GSA vs in-house sales team for hotels	Commercial	GSA vs. In-House Sales Team for Hotels	Comparison	Exact	Hotel GSA vs In-House
+100	hospitality marketing agency evaluation guide	Commercial	Evaluating Hospitality Marketing Agencies	Guide / Checklist	Phrase	Hospitality Agency Guide

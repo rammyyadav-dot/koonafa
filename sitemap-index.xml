@@ -18,4 +18,7 @@
 <!-- DMC MICE SITEMAP START -->
   <sitemap><loc>https://www.koonafa.com/sitemap-dmc-mice.xml</loc></sitemap>
 <!-- DMC MICE SITEMAP END -->
+<!-- MICE BUYER SITEMAP START -->
+  <sitemap><loc>https://www.koonafa.com/sitemap-mice-buyer.xml</loc></sitemap>
+<!-- MICE BUYER SITEMAP END -->
 </sitemapindex>
