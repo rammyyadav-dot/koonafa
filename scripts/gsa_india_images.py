@@ -21,7 +21,7 @@ HERO = re.compile(r'<section\b[^>]*\bclass="(?:hero|kb-hero|dmc-convert-hero)(?:
 
 def applies_to(path):
     parts = PurePosixPath(path).parts
-    return parts[0] == "gsa" and (
+    return path != "gsa/index.html" and parts[0] == "gsa" and (
         len(parts) == 2 or (len(parts) >= 3 and parts[1] == "representation")
     )
 
@@ -48,11 +48,9 @@ def select_photo(path, hero):
     return TAJ
 
 
-def image_markup(photo, *, hero=False):
+def image_markup(photo):
     filename, alt, caption, focus = photo
     src = "/" + quote(filename)
-    if hero:
-        return f'<img class="kg-gsa-lead-photo" src="{src}" alt="" fetchpriority="high" decoding="async">'
     return (
         '<figure class="kg-gsa-market-photo">'
         f'<img src="{src}" alt="{escape(alt, quote=True)}" loading="lazy" decoding="async" style="object-position:{focus}">'
@@ -66,11 +64,6 @@ def enrich(html, path):
     hero = HERO.search(html)
     if not hero:
         raise ValueError(f"Could not locate India GSA hero: {path}")
-    if path == "gsa/index.html":
-        opener = hero.group().index(">") + hero.start() + 1
-        start = html[hero.start():opener].replace('class="hero"', 'class="hero kg-gsa-photo-lead"', 1)
-        html = html[:hero.start()] + start + image_markup(TAJ, hero=True) + html[opener:]
-    else:
-        photo = select_photo(path, hero.group())
-        html = html[:hero.end()] + "\n" + image_markup(photo) + "\n" + html[hero.end():]
+    photo = select_photo(path, hero.group())
+    html = html[:hero.end()] + "\n" + image_markup(photo) + "\n" + html[hero.end():]
     return html.replace("</head>", '<link rel="stylesheet" href="/gsa-india-photos.css">\n</head>', 1)
