@@ -107,3 +107,217 @@
   .gsa-network-header { align-items: stretch; flex-direction: column; }
   .gsa-network-flyout { position: static; width: 100%; }
 }
+
+/* One spacing and type system for the network hubs and inherited service layouts. */
+:is(body.gsa-refresh, body:has(main .gsa-network-crumbs)) {
+  --gsa-shell: 76rem;
+  --gsa-gutter: clamp(1rem, 4vw, 3.5rem);
+  --gsa-gap: clamp(1.25rem, 3vw, 3rem);
+  --gsa-section: clamp(3.25rem, 7vw, 7rem);
+  --gsa-ink: #171719;
+  --gsa-paper: #faf8f5;
+  --gsa-sand: #f3eee5;
+  --gsa-line: #ded4c3;
+  --gsa-accent: #856637;
+  --gsa-gold: #c5a059;
+  --gsa-display: "Cormorant Garamond", Georgia, serif;
+}
+
+:is(body.gsa-refresh, body:has(main .gsa-network-crumbs)) main :is(.wrap, .shell, .gsa-network-content) {
+  width: min(var(--gsa-shell), calc(100% - 2 * var(--gsa-gutter)));
+  margin-inline: auto;
+  box-sizing: border-box;
+}
+
+:is(body.gsa-refresh, body:has(main .gsa-network-crumbs)) main .gsa-network-crumbs {
+  justify-content: flex-start;
+  gap: .4rem .65rem;
+  min-height: 2.75rem;
+  padding: .65rem max(var(--gsa-gutter), calc((100% - var(--gsa-shell)) / 2));
+  border-bottom: 1px solid var(--gsa-line);
+  font-weight: 600;
+  font-size: .7rem;
+  letter-spacing: .1em;
+}
+
+:is(body.gsa-refresh, body:has(main .gsa-network-crumbs)) main :is(.gsa-network-hero, .hero, .rp-hero) h1 {
+  max-width: 19ch;
+  font-family: var(--gsa-display);
+  font-size: clamp(2.9rem, 6.7vw, 6.6rem);
+  font-weight: 500;
+  line-height: .99;
+  letter-spacing: -.035em;
+  text-wrap: balance;
+}
+
+:is(body.gsa-refresh, body:has(main .gsa-network-crumbs)) .gsa-network-hero {
+  padding-inline: var(--gsa-gutter);
+}
+
+:is(body.gsa-refresh, body:has(main .gsa-network-crumbs)) .gsa-network-hero > div {
+  max-width: var(--gsa-shell);
+}
+
+:is(body.gsa-refresh, body:has(main .gsa-network-crumbs)) main > :is(.section, .cta, .inquiry, .callout, .contact, .seofoot),
+:is(body.gsa-refresh, body:has(main .gsa-network-crumbs)) .gsa-network-content > section {
+  padding-block: var(--gsa-section);
+}
+
+:is(body.gsa-refresh, body:has(main .gsa-network-crumbs)) main .gsa-network-content > section + section {
+  border-top: 1px solid var(--gsa-line);
+}
+
+:is(body.gsa-refresh, body:has(main .gsa-network-crumbs)) main .gsa-network-content > section {
+  border-bottom: 0;
+}
+
+:is(body.gsa-refresh, body:has(main .gsa-network-crumbs)) main :is(.section, .gsa-network-content) h2 {
+  max-width: 24ch;
+  margin-block: 0 clamp(1rem, 2vw, 1.75rem);
+  font-family: var(--gsa-display);
+  font-weight: 500;
+  font-size: clamp(2.2rem, 4.2vw, 4.25rem);
+  line-height: 1.04;
+  letter-spacing: -.025em;
+  text-wrap: balance;
+}
+
+:is(body.gsa-refresh, body:has(main .gsa-network-crumbs)) main :is(.section, .gsa-network-content) h3 {
+  margin-block: 1.7rem .55rem;
+  font-size: clamp(1.12rem, 1.6vw, 1.45rem);
+  font-weight: 650;
+  line-height: 1.25;
+}
+
+:is(body.gsa-refresh, body:has(main .gsa-network-crumbs)) main :is(.copy, .service-copy, .section-intro, .gsa-network-content) p {
+  max-width: 66ch;
+  line-height: 1.7;
+}
+
+:is(body.gsa-refresh, body:has(main .gsa-network-crumbs)) main :is(.section-intro, .hero-body) {
+  margin-bottom: clamp(1.5rem, 3vw, 2.75rem);
+}
+
+:is(body.gsa-refresh, body:has(main .gsa-network-crumbs)) main :is(.twocol, .two-col, .intro-layout, .hero-layout) {
+  gap: var(--gsa-gap);
+  align-items: start;
+}
+
+:is(body.gsa-refresh, body:has(main .gsa-network-crumbs)) main :is(.cards, .crosslinks, .relgrid, .gsa-network-links) {
+  gap: clamp(.65rem, 1.35vw, 1.1rem);
+}
+
+:is(body.gsa-refresh, body:has(main .gsa-network-crumbs)) main .cards {
+  background: transparent;
+  border: 0;
+  align-items: stretch;
+}
+
+:is(body.gsa-refresh, body:has(main .gsa-network-crumbs)) main :is(.card, .gsa-network-compare > div, .gsa-local li) {
+  margin: 0;
+  padding: clamp(1.15rem, 2.5vw, 1.8rem);
+  border: 1px solid var(--gsa-line);
+  border-top: 2px solid var(--gsa-gold);
+  background: var(--gsa-paper);
+  color: var(--gsa-ink);
+}
+
+:is(body.gsa-refresh, body:has(main .gsa-network-crumbs)) main .card h3 { margin-top: .8rem; }
+
+:is(body.gsa-refresh, body:has(main .gsa-network-crumbs)) main .gsa-network-links {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+}
+
+:is(body.gsa-refresh, body:has(main .gsa-network-crumbs)) main .gsa-network-links a {
+  height: 100%;
+  padding: .8rem 1rem;
+  box-sizing: border-box;
+  border: 1px solid var(--gsa-line);
+  background: var(--gsa-paper);
+  color: var(--gsa-ink);
+  line-height: 1.4;
+}
+
+:is(body.gsa-refresh, body:has(main .gsa-network-crumbs)) main .gsa-local {
+  background: var(--gsa-sand);
+}
+
+:is(body.gsa-refresh, body:has(main .gsa-network-crumbs)) main .gsa-local ol {
+  counter-reset: checkpoint;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 1.75rem 0;
+  padding: 0;
+  list-style: none;
+}
+
+:is(body.gsa-refresh, body:has(main .gsa-network-crumbs)) main .gsa-local ol li {
+  counter-increment: checkpoint;
+}
+
+:is(body.gsa-refresh, body:has(main .gsa-network-crumbs)) main .gsa-local ol li::before {
+  display: block;
+  margin-bottom: .5rem;
+  content: counter(checkpoint, decimal-leading-zero);
+  color: var(--gsa-accent);
+  font-size: .8rem;
+  font-weight: 700;
+  letter-spacing: .09em;
+}
+
+:is(body.gsa-refresh, body:has(main .gsa-network-crumbs)) main .gsa-local ol li strong { display: block; margin-bottom: .35rem; }
+
+:is(body.gsa-refresh, body:has(main .gsa-network-crumbs)) main :is(.gsa-faq, .gsa-network-content) details {
+  border-block-start: 1px solid var(--gsa-line);
+}
+
+:is(body.gsa-refresh, body:has(main .gsa-network-crumbs)) main :is(.gsa-faq, .gsa-network-content) details:last-of-type {
+  border-block-end: 1px solid var(--gsa-line);
+}
+
+:is(body.gsa-refresh, body:has(main .gsa-network-crumbs)) main :is(.gsa-faq, .gsa-network-content) summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-height: 3.5rem;
+  padding-block: .85rem;
+  box-sizing: border-box;
+  cursor: pointer;
+  list-style: none;
+  font-weight: 650;
+}
+
+:is(body.gsa-refresh, body:has(main .gsa-network-crumbs)) main :is(.gsa-faq, .gsa-network-content) summary::-webkit-details-marker { display: none; }
+:is(body.gsa-refresh, body:has(main .gsa-network-crumbs)) main :is(.gsa-faq, .gsa-network-content) summary::after {
+  content: "+";
+  color: var(--gsa-accent);
+  font-size: 1.2rem;
+}
+
+:is(body.gsa-refresh, body:has(main .gsa-network-crumbs)) main :is(.gsa-faq, .gsa-network-content) details[open] summary::after { content: "−"; }
+:is(body.gsa-refresh, body:has(main .gsa-network-crumbs)) main :is(.gsa-faq, .gsa-network-content) details p { margin: 0 0 1.25rem; }
+:is(body.gsa-refresh, body:has(main .gsa-network-crumbs)) main :is(a, summary):focus-visible { outline: 2px solid #976b27; outline-offset: 4px; }
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  :is(body.gsa-refresh, body:has(main .gsa-network-crumbs)) main :is(.card, .gsa-network-links a) {
+    transition: background-color .18s ease, border-color .18s ease;
+  }
+  :is(body.gsa-refresh, body:has(main .gsa-network-crumbs)) main :is(.card, .gsa-network-links a):hover {
+    background: var(--gsa-sand);
+    border-color: var(--gsa-gold);
+  }
+}
+
+@media (min-width: 901px) {
+  :is(body.gsa-refresh, body:has(main .gsa-network-crumbs)) main :is(.twocol, .two-col, .intro-layout) {
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  }
+}
+
+@media (max-width: 660px) {
+  :is(body.gsa-refresh, body:has(main .gsa-network-crumbs)) main :is(.cards, .gsa-local ol, .gsa-network-links) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
