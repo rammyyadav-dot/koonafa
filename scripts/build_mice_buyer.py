@@ -8,6 +8,7 @@ from urllib.parse import quote
 from xml.etree import ElementTree as ET
 
 from build_uae_gsa import BASE, FOOTER, ROOT, link, update_block, write
+from dubai_mice_editorial import HUB_TITLE, WHY_DUBAI, add_editorial
 
 GLOBAL = ("/global", "Global", "/global/mice-dmc/")
 DUBAI = ("/global/UAE/dubai/services/mice-events/", "Dubai MICE & Events",
@@ -213,6 +214,8 @@ def build_pages(rows):
         group = next(group for group in RELATED if row["number"] in group)
         content = body(row, [indexed[number] for number in group])
         if row["existing"]:
+            if row["path"] == DUBAI[0]:
+                row["title"] = HUB_TITLE
             update_owner(row, content)
             continue
         path = file_for(row["path"])
@@ -247,9 +250,11 @@ def build_sitemap(rows):
     namespace = "{http://www.sitemaps.org/schemas/sitemap/0.9}"
     known = {element.text for file in ROOT.glob("sitemap*.xml") if file.name != SITEMAP
              for element in ET.parse(file).getroot().iter(namespace + "loc")}
-    routes = [*[hub[2] for hub in HUB_NAMES], *[r["path"] for r in rows]]
+    redirects = {parts[0] for line in (ROOT / "_redirects").read_text().splitlines()
+                 if len(parts := line.split()) == 3 and parts[2] == "301"}
+    routes = [WHY_DUBAI, *[hub[2] for hub in HUB_NAMES], *[r["path"] for r in rows]]
     urls = "\n".join(f"  <url><loc>{BASE}{route}</loc></url>" for route in routes
-                     if BASE + route not in known)
+                     if BASE + route not in known and route not in redirects)
     write(ROOT / SITEMAP, '<?xml version="1.0" encoding="UTF-8"?>\n'
           f'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{urls}\n</urlset>\n')
     index = ROOT / "sitemap-index.xml"
@@ -311,5 +316,6 @@ def build_maps(rows):
 if __name__ == "__main__":
     rows = load_rows()
     build_pages(rows)
+    add_editorial(document, DUBAI, file_for)
     build_sitemap(rows)
     build_maps(rows)
