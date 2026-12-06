@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap');
+.ad-event-page{margin:0;color:#26221e;background:#faf8f4;font:400 16px/1.7 'Plus Jakarta Sans',Arial,sans-serif}
+.ad-event-shell{box-sizing:border-box;width:min(100% - 2rem,70rem);margin-inline:auto}
+.ad-event-hero,.ad-event-footer{background:#1b1917;color:#fbf8f2}
+.ad-event-hero{padding:clamp(2.5rem,7vw,5.5rem) 0}
+.ad-event-hero h1{font:600 clamp(2.6rem,6vw,5rem)/1.02 'Cormorant Garamond',Georgia,serif;margin:.65rem 0;text-wrap:balance}
+.ad-event-hero p{margin:0;font-size:clamp(1rem,2vw,1.25rem)}
+.ad-event-hero a,.ad-event-footer a{color:#e7c993}
+.ad-event-brief,.ad-event-related{box-sizing:border-box;padding:clamp(1rem,4vw,2rem);margin-block:1.75rem;background:#f7f3eb;color:#29231d;border:1px solid #e6dbcc}
+.ad-event-brief h2,.ad-event-related h2{font:600 clamp(1.6rem,4vw,2.45rem)/1.08 'Cormorant Garamond',Georgia,serif;margin:.75rem 0 .45rem;color:#29231d}
+.ad-event-brief p{margin:.2rem 0 1rem;max-width:73ch;color:#29231d;font:400 1rem/1.7 'Plus Jakarta Sans',Arial,sans-serif}
+.ad-event-brief a,.ad-event-related a{color:#624616;text-underline-offset:3px}
+.ad-event-related ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:0 1.2rem;padding:0;margin:0;list-style:none}
+.ad-event-related a,.ad-event-actions a,.ad-event-footer a{display:inline-flex;align-items:center;min-height:44px}
+.ad-event-actions,.ad-event-footer .ad-event-shell{display:flex;flex-wrap:wrap;align-items:center;gap:.7rem 1.15rem}
+.ad-event-actions a.ad-event-button{background:#e0c28b;color:#231b10;padding:.45rem .85rem;text-decoration:none;font-weight:700}
+.ad-event-group{border-top:1px solid #d8ccb9;margin-top:.6rem}
+.ad-event-group summary{cursor:pointer;min-height:44px;align-content:center;font-weight:700}
+.ad-event-skip{position:absolute;left:1rem;top:-10rem}
+.ad-event-skip:focus{top:1rem;z-index:3000;background:#fff;color:#222;padding:.6rem}
+.ad-event-footer{padding:1rem 0}
