@@ -2,11 +2,14 @@ from pathlib import Path
 import json
 import xml.etree.ElementTree as ET
 from html.parser import HTMLParser
+from urllib.parse import urlsplit
 
 R=Path(__file__).resolve().parents[1]
 base=R/"global"/"UAE"/"dubai"/"services"
 data=json.loads((R/"config"/"dubai-seo-topics.json").read_text())
-sitemap={x.text for x in ET.parse(R/"sitemap.xml").findall(".//{*}loc")}
+sitemap={x.text for f in ("sitemap.xml", "sitemap-gsa.xml") for x in ET.parse(R/f).findall(".//{*}loc")}
+redirects={parts[0]: parts[1] for line in (R/"_redirects").read_text().splitlines()
+           if len(parts := line.split()) == 3 and parts[2] == "301"}
 class Page(HTMLParser):
     def __init__(self):super().__init__();self.h1=0;self.title=0;self.canonical=[];self.desc=[];self.links=[];self.schema=[]
     def handle_starttag(self,tag,attrs):
@@ -18,6 +21,9 @@ class Page(HTMLParser):
         if tag=="a":self.links.append(a.get("href"))
         if tag=="script" and a.get("type")=="application/ld+json":self.schema.append(1)
 def check(path,url):
+    if urlsplit(url).path in redirects:
+        target = redirects[urlsplit(url).path]
+        path, url = R/target.strip("/")/"index.html", "https://www.koonafa.com" + target
     assert path.is_file(),path
     p=Page();p.feed(path.read_text(encoding="utf-8"))
     assert p.h1==p.title==1,(path,p.h1,p.title)

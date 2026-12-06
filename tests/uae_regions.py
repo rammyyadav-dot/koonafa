@@ -67,7 +67,9 @@ def parse(path):
     return doc
 
 parent = parse(UAE / "index.html")
-sitemap = {x.text for x in ET.parse(ROOT / "sitemap.xml").findall(".//{*}loc")}
+sitemap = {x.text for file in ("sitemap.xml", "sitemap-gsa.xml") for x in ET.parse(ROOT / file).findall(".//{*}loc")}
+redirects = {parts[0]: parts[1] for line in (ROOT / "_redirects").read_text().splitlines()
+             if len(parts := line.split()) == 3 and parts[2] == "301"}
 config = json.loads((ROOT / "config" / "ecosystem.json").read_text())
 paths = {x["path"]: x["entry"] for x in config["sites"]}
 titles = set()
@@ -82,7 +84,7 @@ for slug, name in NAMES.items():
     assert d.h1_count == 1, (slug, d.h1_count)
     assert len(d.titles) == len(d.canonicals) == len(d.descriptions) == 1, slug
     assert d.canonicals == [canonical], slug
-    assert canonical in sitemap, slug
+    assert "https://www.koonafa.com" + redirects.get(uri, uri) in sitemap, slug
     assert paths.get(uri) == f"global/UAE/{slug}/index.html", slug
     assert d.titles[0] not in titles, ("duplicate title", slug)
     assert d.descriptions[0] not in descs, ("duplicate description", slug)
@@ -92,11 +94,11 @@ for slug, name in NAMES.items():
     assert len(d.jsonld) == 1, slug
     nodes = d.jsonld[0].get("@graph", [])
     assert {"WebPage", "Service", "BreadcrumbList"} <= {n.get("@type") for n in nodes}, slug
-    assert uri in parent.links, ("missing overview navigation", slug)
+    assert redirects.get(uri, uri) in parent.links, ("missing overview navigation", slug)
     assert "/global/UAE/" in d.links, ("missing back-link", slug)
     assert d.images and all(im.get("alt") for im in d.images), slug
     assert len([im for im in d.images if im.get("fetchpriority") == "high"]) == 1, slug
     assert (UAE / "emirates.css").is_file()
 
-assert all(parent.links.count(f"/global/UAE/{slug}/") == 1 for slug in NAMES)
+assert all(parent.links.count(redirects.get(f"/global/UAE/{slug}/", f"/global/UAE/{slug}/")) == 1 for slug in NAMES)
 print("PASS seven unique UAE pages, structured data, canonical URLs, sitemap, imagery and overview links")
