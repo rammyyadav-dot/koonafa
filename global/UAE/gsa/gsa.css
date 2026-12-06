@@ -5,3 +5,20 @@
   .mast .wrap { align-items: flex-start; flex-direction: column; }
   .mast nav { gap: .25rem .8rem; }
 }
+
+.gsa-dual-hub {
+  --ink: #111315;
+  --paper: #faf8f5;
+  --line: #ded7cb;
+  --accent: #c5a059;
+}
+.gsa-dual-hub .hero .button {
+  background: var(--accent);
+  border-color: var(--accent);
+}
+.gsa-dual-hub .section {
+  padding-block: clamp(1.5rem, 4vw, 3rem);
+}
+.gsa-dual-hub .section p {
+  max-width: 70ch;
+}
