@@ -5,6 +5,8 @@ import re
 from html import escape, unescape
 from urllib.parse import quote
 
+from apply_dubai_gsa_images import apply_dubai_images
+from dubai_gsa_editorial import FAQ as DUBAI_FAQ, apply_editorial, buyer_brief
 from build_uae_gsa import BASE, DIRECTORY, ROOT, link, links, page, slug, update_block, write
 
 HUB = "/uae-gsa/"
@@ -27,22 +29,6 @@ SOURCES = {
     "93": [DUBAI_AIRPORTS, ABU_DHABI_AIRPORTS],
     "96": [IATA_BSP], "99": [DUBAI_AIRPORTS, ABU_DHABI_AIRPORTS],
 }
-DUBAI_FAQ = [
-    ("Can a GSA support UAE distribution without a local subsidiary?",
-     "A representation agreement can delegate specified commercial activity. The appropriate entity, approvals and authority depend on the activity and carrier arrangements. Confirm them with the relevant parties before agreeing to a launch date."),
-    ("Does a GSA appointment include IATA BSP access?",
-     "BSP participation and ticketing authority depend on the carrier and authorised entities. Ask the proposed representative to document exactly who issues, refunds and settles tickets."),
-]
-DUBAI_MANDATE = """
-<h3>Sales coverage and commercial authority</h3>
-<p>Passenger sales may include agency account development, route education and corporate introductions. Cargo sales requires its own lane, capacity and forwarder brief. Ask the carrier to approve which rates, booking functions and settlement activities the representative may handle.</p>
-<h3>Hotels, resorts and destination management</h3>
-<p>Hotel and DMC principals can define an initial set of trade accounts, net terms, key booking windows and escalation contacts. Put a quote-ready package in front of buyers before committing to roadshows or a wider campaign.</p>
-<h3>Market entry, onboarding and reporting</h3>
-<p>Begin with a market and pricing review. Test the first offer and servicing flow with a small group of agents. Set the reporting cadence around qualified enquiries, confirmed bookings and realised revenue.</p>
-"""
-
-
 def load_rows():
     with (ROOT / "config/uae-gsa-dual-hub.tsv").open() as source:
         rows = list(csv.DictReader(source, delimiter="\t"))
@@ -76,21 +62,19 @@ def with_dubai_faq(document):
 
 
 def section(row, lookup):
+    if row["id"] == "1":
+        return buyer_brief()
     related = [(MARKETS[row["market"]], f'{HUB}{row["market"]}/')]
     if row["parent"]:
         parent = lookup[row["parent"]]
         related.insert(0, (parent["title"], parent["path"]))
     related.extend(SOURCES.get(row["id"], []))
-    detail = ""
-    if row["id"] == "1":
-        detail = DUBAI_MANDATE + "".join(f"<h3>{escape(question)}</h3><p>{escape(answer)}</p>"
-                                       for question, answer in DUBAI_FAQ)
     return f'''<section class="section" aria-labelledby="uae-gsa-brief"><div class="wrap shell">
 <h2 id="uae-gsa-brief">{escape(row["title"].split(" | ")[0])}</h2>
 <p>{escape(row["answer"])}</p>
 <h3>What to prepare</h3><p>{escape(row["preparation"])}</p>
 <h3>How to assess delivery</h3><p>{escape(row["evaluation"])}</p>
-{detail}{links(related)}</div></section>'''
+{links(related)}</div></section>'''
 
 
 def enrich(row, document, content):
@@ -111,7 +95,7 @@ def enrich(row, document, content):
                                    document, count=1, flags=re.S)
     assert count == 1, row["path"]
     if row["id"] == "1":
-        document = with_dubai_faq(document)
+        document = with_dubai_faq(apply_editorial(document))
     return update_block(document, "UAE DUAL-HUB BUYER BRIEF", content, "</main>")
 
 
@@ -224,4 +208,5 @@ def write_planning_files(rows):
 if __name__ == "__main__":
     rows = load_rows()
     build_pages(rows)
+    apply_dubai_images(rows)
     write_planning_files(rows)
