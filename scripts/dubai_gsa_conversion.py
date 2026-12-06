@@ -53,7 +53,9 @@ def service_directory(children):
 def render(html, services, corridors, city_org):
     hero = re.search(r'<section class="hero">.*?</section>', html, re.S)
     assert hero, "Dubai GSA hero"
-    image = re.search(r'<img\b[^>]+>', hero[0])[0]
+    image = ('<img src="/GSA%20Rep%20in%20Dubai.avif" width="1600" height="1067" '
+             'alt="Burj Al Arab and Madinat Jumeirah on the Dubai waterfront" '
+             'fetchpriority="high" decoding="async" data-gsa-hero-override>')
     opening = f'''<section class="hero">{image}<div class="shell herocopy">
 <p class="eyebrow">Koonafa Global / Dubai Commercial Desk</p>
 <h1>GSA Representation in Dubai</h1>
