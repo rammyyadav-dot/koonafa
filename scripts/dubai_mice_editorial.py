@@ -20,33 +20,49 @@ VISIT_WHY = VISIT_DUBAI + "/why-dubai"
 HUB_INTRO = """<p>Koonafa Global helps corporate planners, incentive houses and association teams turn a Dubai event brief into a shortlist. Start with dates, delegate numbers and agenda. Then compare function space, room blocks, ground logistics and responsibility for delivery on the same basis.</p>
 <p>For a convention or exhibition, test hall access, breakout flow and organiser handoffs. For an incentive or leadership meeting, put transfer time, group activity capacity and weather alternatives into the programme before you request firm rates.</p>"""
 
-WHY_BODY = f"""<section class="kb-section" id="trade-planning" aria-labelledby="fit">
-<h2 id="fit">When Dubai makes sense for business events</h2>
-<p>Dubai is worth shortlisting when a programme needs international arrivals, several venue formats and access to regional buyers or speakers within the same trip. Test those advantages against your actual delegate origins and agenda before placing a hotel or hall option.</p>
-<h2>Choose a district around the programme</h2>
-<ul>
-<li><strong>Trade Centre and One Central.</strong> Start here for conferences with an exhibition component. Check hall access, loading windows and whether meetings can sit alongside the show without disrupting group movement.</li>
-<li><strong>DIFC and Downtown.</strong> Consider these areas for executive meetings, investor roundtables and finance-focused events. Check meeting-room privacy, delegate arrival windows and the evening transfer plan.</li>
-<li><strong>Expo City and Dubai South.</strong> Evaluate this corridor for programmes using the exhibition district. Model journeys from confirmed room blocks and check supplier access for setup and strike.</li>
-<li><strong>Waterfront and resort districts.</strong> Use these for an incentive or residential meeting when the property can support breakouts, dining and activities close together. Ask for an indoor alternative and a wet-weather transfer plan.</li>
-</ul>
-<h2>Validate the business case before you bid</h2>
-<ol>
-<li><strong>Map delegate arrivals.</strong> Compare flight arrival windows by origin and verify the actual airport, baggage assumptions and last coach departure.</li>
-<li><strong>Price the full programme.</strong> Compare meeting hire, AV, catering minimums, room-block terms, transfers and evening events. Record payment milestones and who carries cancellation exposure.</li>
-<li><strong>Test sector fit.</strong> For finance, technology, healthcare or trade events, identify the speakers, sponsors or hosted buyers the programme needs. Confirm calendars and availability before basing a bid on their participation.</li>
-<li><strong>Set operational and sustainability requirements.</strong> Specify accessibility, dietary coverage, AV redundancy, group transfer planning and the waste or energy information you want suppliers to report.</li>
-</ol>
-<h2>Who can help with a Dubai event bid?</h2>
-<p>Dubai Business Events is the official destination convention bureau. Its public resources can help planners understand destination and bid support. Koonafa Global’s commercial brief focuses on comparing venue and accommodation proposals, defining the ground scope and identifying handoffs between the principal, venue and event partners.</p>
-<p>For a shortlist, send your date window, origin markets, delegate range, room nights and headline budget. Include the agenda, any site inspection deadline and the date the decision committee needs a recommendation.</p>
-<p class="kb-actions">{link("Discuss your Dubai event brief", "mailto:Hello@koonafa.com?subject=Dubai%20business%20event%20shortlist")}</p>
-<nav class="kb-links" aria-label="Related Dubai event planning pages"><h2>Continue planning</h2>
-<ul><li>{link("Dubai business events and MICE planning", MICE)}</li>
-<li>{link("Compare Dubai corporate venues", MICE + "corporate-event-venues-dubai/")}</li>
-<li>{link("Read about Dubai event budgets", "/reports-and-resources/mice-buyer-guides/dubai-corporate-event-cost/")}</li>
-<li>{link("Visit Dubai destination research", VISIT_WHY)}</li></ul></nav></section>"""
+WHY_BODY = f"""
+<figure class="wd-panorama"><img src="/Dubai%20GSA%20Image%202.jpg" width="1400" height="867" alt="The Burj Khalifa and Downtown Dubai skyline" fetchpriority="high" decoding="async">
+<figcaption>Downtown Dubai and the Burj Khalifa</figcaption></figure>
+<section class="kb-section wd-section" id="trade-planning" aria-labelledby="fit">
+<p class="wd-lead" id="fit">Dubai works well for meetings that bring international delegates together, connect them with regional buyers, or combine a business agenda with incentive travel.</p>
+<p>Start with the route each delegate will actually take. Then shortlist venue districts based on room blocks, journey times, breakout space and where your speakers, sponsors and buyers need to be. A conference near the exhibition hall and a residential incentive at a resort solve different planning problems.</p></section>
 
+<section class="kb-section wd-section" aria-labelledby="reasons"><h2 id="reasons">Why choose Dubai?</h2>
+<div class="wd-grid">
+<article class="wd-panel"><span>01</span><h3>International access</h3><p>Compare arrival windows by origin and check whether delegates will use DXB or DWC before pricing group transfers.</p></article>
+<article class="wd-panel"><span>02</span><h3>Venue choice</h3><p>Shortlist a convention hall for exhibition space, an executive meeting room for privacy, or a resort for a residential programme.</p></article>
+<article class="wd-panel"><span>03</span><h3>Relevant business audiences</h3><p>Start with the investors, speakers, association members or hosted buyers you want in the room. Build the district shortlist around them.</p></article>
+<article class="wd-panel"><span>04</span><h3>Programmes beyond the meeting</h3><p>Check whether an evening reception, team activity or offsite dinner fits the group’s schedule and transport plan.</p></article>
+</div></section>
+
+<section class="kb-section wd-section" aria-labelledby="districts"><h2 id="districts">Find the right setting for your event</h2>
+<div class="wd-grid">
+<article class="wd-card"><img src="/Dubai%20GSA%20Image%202.jpg" width="1400" height="867" loading="lazy" decoding="async" alt="Downtown Dubai skyline"><div><h3>Trade Centre &amp; One Central</h3><p>For congresses and exhibitions, confirm hall access, loading slots, registration capacity and how delegates move between sessions.</p>{link("Compare event venues", MICE + "corporate-event-venues-dubai/")}</div></article>
+<article class="wd-card"><img src="/Dubai%20GSA%20Image.jpg" width="408" height="612" loading="lazy" decoding="async" alt="Dubai Metro by the Museum of the Future"><div><h3>DIFC &amp; Downtown</h3><p>For executive meetings or finance events, check room privacy, nearby accommodation and journey times for speakers and guests.</p>{link("Explore DIFC meeting rooms", GUIDES + "difc-corporate-meeting-rooms/")}</div></article>
+<article class="wd-card"><img src="/networking-featured.webp" width="1000" height="600" loading="lazy" decoding="async" alt="Business event delegates networking in an exhibition space"><div><h3>Expo City &amp; Dubai South</h3><p>For exhibition-led programmes, test hotel-to-hall travel and agree access for freight, production and supplier teams.</p>{link("Review Expo City venue options", MICE + "expo-city-dubai-conference-venues/")}</div></article>
+<article class="wd-card"><img src="/dubai-palm-island-atlantis-hotel-aerial-view-.avif" width="740" height="415" loading="lazy" decoding="async" alt="Atlantis resort on Palm Jumeirah"><div><h3>Waterfront &amp; resort districts</h3><p>For incentives and residential meetings, check room blocks, activity capacity, dining and an indoor weather fallback.</p>{link("Explore Dubai incentive travel", MICE + "incentive-travel-dmc-dubai/")}</div></article>
+</div></section>
+
+<section class="kb-section wd-section" aria-labelledby="support"><h2 id="support">Get the right help for your Dubai event</h2>
+<p>Dubai Business Events is the city’s official convention bureau and a destination resource for international business event planners. Use its public guidance when assessing destination support or preparing a conference bid.</p>
+<div class="wd-callout"><h3>How Koonafa Global can help scope the programme</h3>
+<p>We can discuss venue and accommodation shortlisting, ground logistics and the split of responsibilities between your organiser, venue and local service partners. Send dates, departure markets, delegate count, room nights and any bid deadline so the discussion starts with a workable brief.</p>
+<p>{link("Dubai Business Events destination resource", VISIT_WHY)}</p></div></section>
+
+<section class="kb-section wd-section" aria-labelledby="bid"><h2 id="bid">Build a credible bid and delivery plan</h2>
+<div class="wd-grid wd-grid-3">
+<article class="wd-panel"><h3>Cost the whole programme</h3><p>Compare the same agenda, production, catering, accommodation and transport scope. Record deposits, option expiry dates and cancellation exposure.</p></article>
+<article class="wd-panel"><h3>Confirm supplier responsibilities</h3><p>Name the lead for venue operations, hotel rooming, registration, AV and ground transport. Include the approval and escalation contact for each.</p></article>
+<article class="wd-panel"><h3>Ask for measurable sustainability</h3><p>Ask venues what they can report on meals, waste and energy. Record accessible transport options and plan shared transfers around actual demand.</p></article>
+</div></section>
+
+<section class="kb-section wd-section" id="event-enquiry" aria-labelledby="enquiry-title"><div class="wd-contact"><h2 id="enquiry-title">Shortlist Dubai for your next business event</h2>
+<p>Share your date window, delegate range, room needs and planning budget.</p>
+<p class="kb-actions">{link("Discuss your Dubai event brief", "mailto:Hello@koonafa.com?subject=Dubai%20business%20event%20shortlist")}</p></div></section>
+<nav class="kb-section kb-links" aria-label="More Dubai event planning"><h2>Continue planning</h2>
+<ul><li>{link("Dubai business events and MICE planning", MICE)}</li>
+<li>{link("Dubai & Gulf event planning guides", GUIDES)}</li>
+<li>{link("Dubai corporate event costs", "/reports-and-resources/mice-buyer-guides/dubai-corporate-event-cost/")}</li></ul></nav>"""
 
 def apply_hub(html):
     html = re.sub(r"<title>.*?</title>", f"<title>{HUB_TITLE.replace('&', '&amp;')}</title>", html, count=1)
@@ -94,8 +110,12 @@ def update_navigation(file, html, label, target):
 def add_editorial(document, dubai, file_for):
     owner = file_for(MICE)
     write(owner, apply_hub(owner.read_text(encoding="utf-8")))
-    content = document(WHY_TITLE, WHY_LABEL, "Test the destination against your delegate and event brief",
-                       WHY_DESCRIPTION, WHY_DUBAI, dubai, WHY_BODY, action=("Read the decision guide", "#trade-planning"))
+    content = document(WHY_TITLE, WHY_LABEL, "", WHY_DESCRIPTION, WHY_DUBAI, dubai, WHY_BODY)
+    content = content.replace('class="kb-page"', 'class="kb-page why-dubai"', 1)
+    content = content.replace('class="kb-hero"', 'class="kb-hero wd-head"', 1)
+    content = content.replace("</h1><p></p>", "</h1>", 1)
+    content = content.replace(f"{BASE}/og-image.jpg", f"{BASE}/Dubai%20GSA%20Image%202.jpg")
+    content = content.replace("</head>", '<link rel="stylesheet" href="/global/mice-dmc/why-dubai.css">\n</head>', 1)
     write(file_for(WHY_DUBAI), content)
     directory = file_for(GUIDES)
     html = directory.read_text(encoding="utf-8")
