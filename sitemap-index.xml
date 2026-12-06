@@ -15,4 +15,7 @@
 <!-- DMC DESTINATIONS SITEMAP START -->
   <sitemap><loc>https://www.koonafa.com/sitemap-dmc-destinations.xml</loc></sitemap>
 <!-- DMC DESTINATIONS SITEMAP END -->
+<!-- DMC MICE SITEMAP START -->
+  <sitemap><loc>https://www.koonafa.com/sitemap-dmc-mice.xml</loc></sitemap>
+<!-- DMC MICE SITEMAP END -->
 </sitemapindex>
