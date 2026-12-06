@@ -62,6 +62,8 @@ def apply_photo(document, route, photos):
     if hero:
         existing = IMAGE.search(hero[0])
         if existing:
+            if "data-gsa-hero-override" in existing[0]:
+                return document
             start, end = hero.start() + existing.start(), hero.start() + existing.end()
             replacement = image_markup(key, info, priority=True, current=existing[0])
             document = document[:start] + replacement + document[end:]
