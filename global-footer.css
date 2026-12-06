@@ -32,3 +32,43 @@
 @media(max-width:600px){.kg-footer-system .kg-associations{padding:24px 20px}.kg-footer-system .kg-associations h2{font-size:10px!important;letter-spacing:.18em;margin-bottom:16px}.kg-footer-system .kg-association-list{gap:10px 20px}.kg-footer-system .kg-association-list li{font-size:10px}#koonafa-global-footer{padding:36px 24px 24px}#koonafa-global-footer .kg-footer-grid{grid-template-columns:minmax(0,1fr);gap:32px}#koonafa-global-footer h2{margin-bottom:14px!important}#koonafa-global-footer .kg-tagline{max-width:320px}#koonafa-global-footer .kg-footer-bottom{margin-top:28px;padding-top:24px;letter-spacing:.04em}#koonafa-global-footer .kg-quick-links ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 16px}}
 @media(prefers-reduced-motion:reduce){#koonafa-global-footer a{transition:none}}
 @media print{.kg-footer-system{display:none!important}}
+
+/* Compact planning directory within the Global footer. */
+#koonafa-global-footer .kg-planning-links {
+  margin-top: 28px;
+  padding-top: 18px;
+  border-top: 1px solid #333;
+}
+#koonafa-global-footer .kg-planning-links h2 {
+  margin: 0 0 6px!important;
+  font-family: 'Montserrat', Arial, sans-serif!important;
+  font-size: 12px!important;
+  font-weight: 600!important;
+  letter-spacing: .09em!important;
+  text-transform: uppercase!important;
+}
+#koonafa-global-footer .kg-planning-links ul {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 20px;
+}
+#koonafa-global-footer .kg-planning-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 34px;
+  padding-block: 4px;
+  font-size: 13px!important;
+  line-height: 1.5!important;
+}
+#koonafa-global-footer .kg-planning-links + .kg-footer-bottom {
+  margin-top: 20px;
+}
+@media (max-width: 600px) {
+  #koonafa-global-footer .kg-planning-links ul {
+    display: block;
+  }
+  #koonafa-global-footer .kg-planning-links a {
+    width: 100%;
+    min-height: 44px;
+  }
+}
