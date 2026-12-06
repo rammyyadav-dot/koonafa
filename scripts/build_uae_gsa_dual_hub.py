@@ -5,6 +5,7 @@ import re
 from html import escape, unescape
 from urllib.parse import quote
 
+from apply_dubai_gsa_images import apply_dubai_images
 from build_uae_gsa import BASE, DIRECTORY, ROOT, link, links, page, slug, update_block, write
 
 HUB = "/uae-gsa/"
@@ -224,4 +225,5 @@ def write_planning_files(rows):
 if __name__ == "__main__":
     rows = load_rows()
     build_pages(rows)
+    apply_dubai_images(rows)
     write_planning_files(rows)
