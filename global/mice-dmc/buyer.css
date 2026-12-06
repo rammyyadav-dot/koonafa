@@ -1,0 +1,13 @@
+.kb-section { box-sizing: border-box; width: min(70rem, calc(100% - 2rem)); margin-inline: auto; padding-block: clamp(2rem, 5vw, 4rem); }
+.kb-section p { max-width: 70ch; }
+.kb-hero { background: #0d0f12; color: #f8f7f4; }
+.kb-hero h1 { margin-block: 1rem; color: inherit; font: 500 clamp(2.5rem, 6vw, 4.75rem)/1.05 "Cormorant Garamond", Georgia, serif; }
+.kb-hero p { font-size: 1.15rem; }
+.kb-hero-note { font-weight: 600; }
+.kb-crumb { font-size: .9rem; }
+.kb-page .mast a, .kb-crumb a, .kb-links a, .kb-actions a { display: inline-flex; align-items: center; min-height: 44px; }
+.kb-links ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: .4rem 1rem; padding: 0; list-style: none; }
+.kb-links ul a { padding: .35rem .65rem; border: 1px solid #d8d6d3; text-underline-offset: .2em; }
+.kb-actions a { background: #1a1a1a; color: #fff; padding: .5rem .9rem; margin: .18rem .3rem .18rem 0; text-decoration: none; }
+.kb-hero .kb-actions a { background: #c5a46d; color: #0d0f12; }
+.kb-section a:focus-visible { outline: 2px solid #a17b40; outline-offset: 3px; }
