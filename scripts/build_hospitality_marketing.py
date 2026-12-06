@@ -120,6 +120,8 @@ def existing_content(path, block, title=None, tagline=None):
     if title:
         html=re.sub(r"<title>[^<]*</title>",lambda _:f"<title>{escape(title)}</title>",html,count=1)
         html=re.sub(r'(<meta\s+property="og:title"\s+content=")[^"]*(")', lambda m:m[1]+escape(title,quote=True)+m[2],html,count=1)
+        if title == "Restaurant Marketing Agency Dubai":
+            html=re.sub(r"(<h1[^>]*>).*?(</h1>)",lambda m:m[1]+escape(title)+m[2],html,count=1,flags=re.S)
         html=html.replace("</h1>",f"</h1><p>{escape(tagline)}</p>",1)
     anchor="</main>" if "</main>" in html else "</body>"
     path.write_text(html.replace(anchor,block+"\n"+anchor,1))
