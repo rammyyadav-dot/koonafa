@@ -101,6 +101,7 @@ def render(html, services, corridors, city_org):
 </div></section>'''
     end = html.index("</main>", hero.end())
     html = html[:hero.start()] + opening + body + html[end:]
+    html = html.replace('<main id="main">', '<main id="main" class="dubai-journey">', 1)
     html = re.sub(r"<title>.*?</title>", f"<title>{TITLE}</title>", html, count=1)
     for field, value in (("title", TITLE), ("description", DESCRIPTION)):
         names = "(?:og:|twitter:)?" if field == "description" else "(?:og:|twitter:)"
