@@ -27,20 +27,56 @@ SOURCES = {
     "93": [DUBAI_AIRPORTS, ABU_DHABI_AIRPORTS],
     "96": [IATA_BSP], "99": [DUBAI_AIRPORTS, ABU_DHABI_AIRPORTS],
 }
-DUBAI_FAQ = [
-    ("Can a GSA support UAE distribution without a local subsidiary?",
-     "A representation agreement can delegate specified commercial activity. The appropriate entity, approvals and authority depend on the activity and carrier arrangements. Confirm them with the relevant parties before agreeing to a launch date."),
-    ("Does a GSA appointment include IATA BSP access?",
-     "BSP participation and ticketing authority depend on the carrier and authorised entities. Ask the proposed representative to document exactly who issues, refunds and settles tickets."),
-]
-DUBAI_MANDATE = """
-<h3>Sales coverage and commercial authority</h3>
-<p>Passenger sales may include agency account development, route education and corporate introductions. Cargo sales requires its own lane, capacity and forwarder brief. Ask the carrier to approve which rates, booking functions and settlement activities the representative may handle.</p>
-<h3>Hotels, resorts and destination management</h3>
-<p>Hotel and DMC principals can define an initial set of trade accounts, net terms, key booking windows and escalation contacts. Put a quote-ready package in front of buyers before committing to roadshows or a wider campaign.</p>
-<h3>Market entry, onboarding and reporting</h3>
-<p>Begin with a market and pricing review. Test the first offer and servicing flow with a small group of agents. Set the reporting cadence around qualified enquiries, confirmed bookings and realised revenue.</p>
-"""
+CITY_FAQ = {
+    "1": [
+        ("How do passenger GSA and cargo GSSA mandates differ?",
+         "Passenger mandates focus on agency and corporate sales and may include carrier-approved ticketing support. Cargo mandates focus on freight accounts, capacity and shipment support. Define the appointed parties and handling authority in writing."),
+        ("Can an airline build Dubai sales before launching flights?",
+         "An offline sales brief can cover trade education and agency account development. Any ticket sales through interline or special prorate arrangements depend on the carrier’s approved fare, distribution and servicing setup."),
+        ("How do I request a Dubai GSA proposal?",
+         "Email Hello@koonafa.com with your product, target accounts and launch timeline. Include any existing UAE agreements and the decisions the representative would be authorised to make."),
+    ],
+    "2": [
+        ("Can a GSA support Abu Dhabi institutional procurement?",
+         "A representative can support buyer research and proposal preparation. Eligibility, supplier registration and submission authority depend on the buyer and principal’s arrangements."),
+        ("Does an Abu Dhabi GSA replace existing tour operator contracts?",
+         "The mandate can reserve existing accounts and add coverage for agreed segments. Set out account ownership, booking support and commercial credit before launch."),
+        ("Who handles AUH ticketing and cargo settlement?",
+         "Identify the authorised entities for ticket issuance, refunds and freight billing in the mandate. Any IATA BSP or CASS participation should be confirmed with the carrier and participating entities."),
+    ],
+}
+CITY_MANDATE = {
+    "1": """
+<h3>Passenger airline and air cargo sales at DXB and DWC</h3>
+<p>Define which routes and fare products the Dubai trade can sell, including offline itineraries where approved. A cargo brief should identify gateways, lanes, forwarder accounts, cargo types and the process for releasing unsold allotments.</p>
+<h3>Luxury hotels, resorts and overseas DMCs</h3>
+<p>Prepare quote-ready room and ground programmes for retail agencies, corporate travel managers and wholesale partners. Share net terms, blackout dates, family rooming rules and escalation contacts before launching trade outreach.</p>
+<h3>Destination promotion through the Dubai trade</h3>
+<p>Use product workshops, roadshows and familiarisation trips to put a sellable itinerary in front of shortlisted buyers. Agree how each invited buyer will follow up and how subsequent enquiries will be attributed.</p>
+<h3>Compare a Dubai GSA mandate with a branch</h3>
+<p>Compare the models using the same scope and assumptions for staffing, systems, sales activity and service coverage. Define which accounts the principal retains and confirm the licensing and contracting arrangements before signing.</p>
+<h3>From rate positioning to account production</h3>
+<ol><li>Audit rates and inventory against comparable offers for the intended Dubai buyer.</li><li>Test a fare bulletin, net rate or sample package with a small set of agencies before expanding distribution.</li><li>Review qualified opportunities, confirmed bookings and realised revenue in a single reporting cadence.</li></ol>
+<p>Ask prospective partners for relevant references, a portfolio-conflict policy and a sample report. Koonafa Global is an independent commercial representation agency. Carrier approvals and any regulated activity remain subject to the applicable arrangements.</p>
+""",
+    "2": """
+<h3>Institutional, corporate and outbound leisure buyers</h3>
+<p>Map Abu Dhabi institutional buyers by supplier eligibility and approval cycle. Give leisure agencies a separate set of offers covering family room configurations, private transfers and the details needed to quote a multi-generational itinerary.</p>
+<h3>Passenger airline and cargo representation at AUH</h3>
+<p>Identify the fares, group requests and servicing tasks an agency can handle for Zayed International Airport routes. For freight, match available bellyhold or freighter capacity to a forwarder’s lane, cut-off and commodity requirements.</p>
+<h3>Island resorts, luxury hotels and overseas DMCs</h3>
+<p>Prepare rates and inclusions for both travel trade buyers and corporate procurement. Test resort transfers, family occupancy and availability on one sample itinerary before expanding distribution.</p>
+<h3>Institutional MICE and destination promotion</h3>
+<p>Qualify congress and delegation briefs using venue capacity, room blocks, ground moves and buyer approval dates. Use trade showcases to engage agencies that can realistically quote and deliver the programme.</p>
+<h3>Build an Abu Dhabi onboarding plan</h3>
+<ol><li>Review demand by account type and set the launch scope for the principal’s product.</li><li>Document commercial authority and test an agency quote, institutional submission or cargo handoff.</li><li>Review buyer activity, RFPs and confirmed production by channel alongside unresolved exceptions.</li></ol>
+<p>Koonafa Global is an independent commercial representation agency. Confirm procurement eligibility, local authority and carrier or provider approvals for the scope under consideration.</p>
+""",
+}
+CITY_DESCRIPTIONS = {
+    "1": "Scope GSA representation in Dubai for airlines, cargo carriers, hotels and DMCs. Plan travel trade sales, agency onboarding and reporting.",
+    "2": "Scope GSA representation in Abu Dhabi for aviation, cargo and hospitality. Plan AUH trade coverage, institutional outreach and account development.",
+}
 
 
 def load_rows():
@@ -60,13 +96,13 @@ def load_rows():
     return sorted(rows, key=lambda row: (INTENTS[row["intent"]], -int(row["brief_volume"] or 0), int(row["id"])))
 
 
-def with_dubai_faq(document):
+def with_city_faq(document, faq):
     def add_faq(match):
         graph = json.loads(match[1])
         entities = [entry for entry in graph["@graph"] if entry["@type"] != "FAQPage"]
         entities.append({"@type": "FAQPage", "mainEntity": [
             {"@type": "Question", "name": question, "acceptedAnswer": {"@type": "Answer", "text": answer}}
-            for question, answer in DUBAI_FAQ
+            for question, answer in faq
         ]})
         graph["@graph"] = entities
         schema = json.dumps(graph, ensure_ascii=False, separators=(",", ":")).replace("<", chr(92) + "u003c")
@@ -81,10 +117,13 @@ def section(row, lookup):
         parent = lookup[row["parent"]]
         related.insert(0, (parent["title"], parent["path"]))
     related.extend(SOURCES.get(row["id"], []))
-    detail = ""
-    if row["id"] == "1":
-        detail = DUBAI_MANDATE + "".join(f"<h3>{escape(question)}</h3><p>{escape(answer)}</p>"
-                                       for question, answer in DUBAI_FAQ)
+    detail = CITY_MANDATE.get(row["id"], "")
+    if faq := CITY_FAQ.get(row["id"]):
+        detail += "<h3>Frequently asked questions</h3><dl>" + "".join(
+            f"<dt>{escape(question)}</dt><dd>{escape(answer)}</dd>" for question, answer in faq
+        ) + "</dl>"
+        related.extend((lookup[key]["title"], lookup[key]["path"])
+                       for key in (("3", "4", "13", "52") if row["id"] == "1" else ("5", "6", "19", "27", "51")))
     return f'''<section class="section" aria-labelledby="uae-gsa-brief"><div class="wrap shell">
 <h2 id="uae-gsa-brief">{escape(row["title"].split(" | ")[0])}</h2>
 <p>{escape(row["answer"])}</p>
@@ -110,8 +149,11 @@ def enrich(row, document, content):
                                              f'<p>{escape(row["tagline"])}</p><!-- UAE DUAL-HUB TAGLINE END -->',
                                    document, count=1, flags=re.S)
     assert count == 1, row["path"]
-    if row["id"] == "1":
-        document = with_dubai_faq(document)
+    if faq := CITY_FAQ.get(row["id"]):
+        document = with_city_faq(document, faq)
+        document = re.sub(r'(<meta (?:property|name)="(?:description|og:description|twitter:description)" content=")[^"]*(")',
+                          lambda match: match[1] + escape(CITY_DESCRIPTIONS[row["id"]], quote=True) + match[2],
+                          document)
     return update_block(document, "UAE DUAL-HUB BUYER BRIEF", content, "</main>")
 
 
@@ -139,7 +181,11 @@ def build_pages(rows):
 <p>Share your product, sales market and the decision you are working on.</p>
 <div class="actions"><a class="button dark" href="https://wa.me/919172712982?text={subject}">Ask on WhatsApp</a>
 <a class="button" href="mailto:Hello@koonafa.com?subject={subject}">Email Koonafa</a></div></div></section>'''
-        write(target, render(row["title"], row["tagline"], row["path"], row["answer"], content, ("#contact", contact_label)))
+        description = CITY_DESCRIPTIONS.get(row["id"], row["answer"])
+        document = render(row["title"], row["tagline"], row["path"], description, content, ("#contact", contact_label))
+        if faq := CITY_FAQ.get(row["id"]):
+            document = with_city_faq(document, faq)
+        write(target, document)
 
     market_links = links([(label, f"{HUB}{key}/") for key, label in MARKETS.items()])
     for key, label in MARKETS.items():
