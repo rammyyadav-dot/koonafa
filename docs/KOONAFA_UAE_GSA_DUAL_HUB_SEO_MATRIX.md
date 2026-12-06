@@ -6,7 +6,7 @@ Volumes marked *Brief* are unverified figures from the supplied matrix. A dash i
 
 | Page # | Primary Target Keyword | Monthly Search Volume | Search Intent | SEO Title Tag (<60 chars) | Conversion Tagline (Hero Subtitle) | Page Format |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | GSA representation in Dubai | 2,400 (Brief) | Transactional | [GSA Representation in Dubai \| Koonafa Global](https://www.koonafa.com/global/UAE/dubai/services/tourism-gsa/gsa-representation-dubai/) | Define your Dubai mandate before launch | Service Page |
+| 1 | GSA representation in Dubai | 2,400 (Brief) | Transactional | [GSA Representation Dubai \| Koonafa Global](https://www.koonafa.com/global/UAE/dubai/services/tourism-gsa/gsa-representation-dubai/) | Refine your Dubai mandate before launch | Service Page |
 | 3 | airline GSA representation Dubai | 1,900 (Brief) | Transactional | [Airline GSA Representation Dubai](https://www.koonafa.com/uae-gsa/dubai/airline-gsa-representation-dubai/) | Give Dubai agencies a clear carrier proposition | Service Page |
 | 4 | cargo GSA Dubai | 1,800 (Brief) | Transactional | [Cargo GSA Dubai](https://www.koonafa.com/uae-gsa/dubai/cargo-gsa-dubai/) | Build a repeatable Dubai freight sales pipeline | Service Page |
 | 2 | GSA representation in Abu Dhabi | 1,650 (Brief) | Transactional | [GSA Representation in Abu Dhabi \| Koonafa Global](https://www.koonafa.com/uae-gsa/abu-dhabi/gsa-representation-in-abu-dhabi/) | Build accountable coverage in Abu Dhabi | Service Page |
