@@ -551,24 +551,8 @@ nav a,nav button{pointer-events:auto!important;cursor:pointer!important;position
 .as-l{font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--muted);margin-top:8px}
 
 /* ═══ CTA FULL ═══ */
-.cta-full{background:var(--black);padding:100px var(--pad);text-align:center;position:relative;overflow:hidden}
-.cta-full::before{content:'KOONAFA';position:absolute;font-family:'Bebas Neue',sans-serif;font-size:clamp(100px,20vw,300px);color:rgba(255,255,255,.025);top:50%;left:50%;transform:translate(-50%,-50%);letter-spacing:8px;white-space:nowrap;pointer-events:none}
-.cta-full-inner{position:relative;z-index:2}
 .cta-overline{font-size:11px;font-weight:700;letter-spacing:4px;text-transform:uppercase;color:rgba(255,255,255,.4);margin-bottom:20px;display:flex;align-items:center;justify-content:center;gap:16px}
 .cta-overline::before,.cta-overline::after{content:'';width:28px;height:1px;background:var(--red)}
-.cta-headline{font-family:'Bebas Neue',sans-serif;font-size:clamp(60px,10vw,160px);color:var(--white);line-height:.88;letter-spacing:2px;margin-bottom:32px}
-.cta-headline em{font-style:normal;color:var(--red)}
-.cta-sub{font-size:17px;font-weight:300;color:rgba(255,255,255,.48);max-width:500px;margin:0 auto 56px;line-height:1.85}
-.cta-btns{display:flex;justify-content:center;gap:16px;flex-wrap:wrap}
-.btn-big-white{background:var(--white);color:var(--black);font-size:12px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;padding:18px 48px;transition:all .2s}
-.btn-big-white:hover{background:var(--red);color:var(--white)}
-.btn-big-red{background:var(--red);color:var(--white);font-size:12px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;padding:18px 48px;transition:all .2s}
-.btn-big-red:hover{background:#b01f1f}
-.btn-big-wa{display:inline-flex;align-items:center;gap:10px;background:#25D366;color:var(--white);font-size:12px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;padding:18px 36px;transition:background .2s}
-.btn-big-wa:hover{background:#1ebd5a}
-.btn-big-wa svg{width:18px;height:18px;fill:var(--white)}
-.btn-big-outline{background:transparent;color:var(--white);font-size:12px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;padding:18px 36px;border:1.5px solid rgba(255,255,255,.28);transition:border-color .2s}
-.btn-big-outline:hover{border-color:var(--white)}
 
 /* ═══ FOOTER ═══ */
 footer{background:var(--white);padding:84px var(--pad) 32px;border-top:1px solid var(--gray)}
@@ -755,17 +739,16 @@ main#main-content>.hero .hero-headline{font-size:clamp(72px,10vw,160px);line-hei
 #homeFooter .hf-positioning{font-size:22px;line-height:1.2;font-weight:500;letter-spacing:-.2px;margin:18px 0 12px}
 #homeFooter .hf-brand-note{font-size:14px;line-height:1.6;color:#c7c7c7;margin:0 0 20px}
 #homeFooter .hf-brand-actions{display:flex;flex-wrap:wrap;align-items:center;gap:4px 16px;margin-top:auto;width:100%}
-#homeFooter .hf-package,#homeFooter .hf-work{display:inline-flex;align-items:center;justify-content:space-between;gap:14px;min-height:48px;font-size:13px;font-weight:600}
-#homeFooter .hf-package{background:var(--red);color:#fff;padding:12px 16px}
-#homeFooter .hf-package:hover{background:#b01f1f}
+#homeFooter .hf-solutions,#homeFooter .hf-work{display:inline-flex;align-items:center;justify-content:space-between;gap:14px;min-height:48px;font-size:13px;font-weight:600}
+#homeFooter .hf-solutions{background:var(--red);color:#fff;padding:12px 16px}
+#homeFooter .hf-solutions:hover{background:#b01f1f}
 #homeFooter .hf-work{color:#fff}
 #homeFooter .hf-block{padding:28px 24px;border:1px solid #e5e5e2;min-width:0}
 #homeFooter nav.hf-block{position:static;inset:auto;height:auto;display:block;transition:none;background:#fff}
 #homeFooter h2{font-family:'Barlow',sans-serif;font-size:12px;font-weight:700;line-height:1.5;letter-spacing:2px;text-transform:uppercase;color:#424242;margin:0 0 16px}
 #homeFooter ul{list-style:none;padding:0;margin:0}
-#homeFooter .hf-link-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 12px}
-#homeFooter .hf-link-grid a{display:flex;align-items:center;min-height:48px;font-size:15px;font-weight:500;line-height:1.4;color:#424242}
-#homeFooter .hf-link-grid a:hover,#homeFooter .hf-email:hover,#homeFooter .hf-press:hover{color:var(--red)}
+#homeFooter .hf-agency-links a{display:flex;align-items:center;min-height:48px;font-size:15px;font-weight:500;line-height:1.4;color:#424242}
+#homeFooter .hf-agency-links a:hover,#homeFooter .hf-email:hover,#homeFooter .hf-press:hover{color:var(--red)}
 #homeFooter .hf-route-list li+li{border-top:1px solid #e8e8e6}
 #homeFooter .hf-route-list a{display:flex;flex-direction:column;justify-content:center;min-height:65px;padding:10px 0;color:#111}
 #homeFooter .hf-route-name{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:16px;font-weight:600;line-height:1.4}
@@ -778,14 +761,16 @@ main#main-content>.hero .hero-headline{font-size:clamp(72px,10vw,160px);line-hei
 #homeFooter .hf-whatsapp:hover{background:#111;color:#fff}
 #homeFooter .hf-press{font-size:13px;color:#666;margin-top:4px}
 #homeFooter .hf-bottom{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:4px 24px;margin-top:20px;padding-top:12px;border-top:1px solid #e8e8e6}
-#homeFooter .hf-bottom p,#homeFooter .hf-signoff,#homeFooter .hf-back-top{font-size:12px;line-height:1.6;color:#666;margin:0}
-#homeFooter .hf-signoff{letter-spacing:.06em}
-#homeFooter .hf-back-top{display:inline-flex;align-items:center;min-height:48px;gap:12px;font-weight:600;color:#424242}
-#homeFooter .hf-back-top:hover{color:var(--red)}
+#homeFooter .hf-bottom p{font-size:12px;line-height:1.6;color:#666;margin:0}
 #homeFooter a:focus-visible{outline:3px solid #b02a22;outline-offset:4px;box-shadow:0 0 0 6px #fff}
 @media(max-width:1200px){#homeFooter .hf-grid{grid-template-columns:repeat(2,minmax(0,1fr))}#homeFooter .hf-brand-actions{gap:8px 20px}#homeFooter .hf-block{padding:24px}}
-@media(max-width:600px){#homeFooter{padding:28px 20px 12px}#homeFooter .hf-grid{grid-template-columns:minmax(0,1fr);gap:12px}#homeFooter .hf-brand-block{padding:24px}#homeFooter .hf-positioning{font-size:20px}#homeFooter .hf-positioning br{display:none}#homeFooter .hf-brand-actions{margin-top:0}#homeFooter .hf-wordmark{font-size:36px}#homeFooter .hf-block{padding:20px}#homeFooter .hf-route-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}#homeFooter .hf-route-list li+li{border-top:0;border-left:1px solid #e8e8e6;padding-left:12px}#homeFooter .hf-route-list a{min-height:48px;padding:0}#homeFooter .hf-route-detail{display:none}#homeFooter .hf-contact-intro{display:none}#homeFooter .hf-connect{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 16px}#homeFooter .hf-connect h2,#homeFooter .hf-email{grid-column:1/-1}#homeFooter .hf-whatsapp{padding:10px;margin:0}#homeFooter .hf-press{margin:0}#homeFooter .hf-bottom{gap:0 16px}#homeFooter .hf-bottom p{flex-basis:100%}#homeFooter .hf-signoff{font-size:11px}#homeFooter .hf-back-top{margin-left:auto}}
-#homeFooter svg{display:block;width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
+@media(max-width:600px){#homeFooter{padding:28px 20px 12px}#homeFooter .hf-grid{grid-template-columns:minmax(0,1fr);gap:12px}#homeFooter .hf-brand-block,#homeFooter .hf-block{padding:20px}#homeFooter .hf-brand-actions{margin-top:0}#homeFooter .hf-wordmark{font-size:36px}}
+#homeFooter .hf-group-title{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#595959;margin:0}
+#homeFooter .hf-route-list+.hf-group-title{border-top:1px solid #e8e8e6;padding-top:14px;margin-top:10px}
+#homeFooter #contact{scroll-margin-top:96px}
+#homeFooter .hf-utilities{display:flex;flex-wrap:wrap;gap:0 16px}
+#homeFooter .hf-utilities a{display:inline-flex;align-items:center;min-height:44px;color:#424242;font-size:13px}
+#homeFooter .hf-utilities a:hover{color:var(--red)}
 /* END HOMEPAGE FOOTER */
 
 </style>
@@ -1117,72 +1102,58 @@ main#main-content>.hero .hero-headline{font-size:clamp(72px,10vw,160px);line-hei
   </div>
 </section>
 
-<!-- ═══ CTA ═══ -->
-<section class="cta-full" id="contact">
-  <div class="cta-full-inner">
-    <div class="cta-headline gs-fade">Plan your next campaign</div>
-    <p class="cta-sub gs-fade">Book a free 30-minute strategy call. We'll audit your marketing, identify your biggest growth opportunities, and show you exactly how Koonafa can help.</p>
-    <div class="cta-btns gs-fade">
-      <a href="mailto:hello@koonafa.com" class="btn-big-white">Contact Us</a>
-      <a href="https://wa.me/919172712982?text=Hi%20Koonafa%2C%20I%27d%20like%20a%20free%20strategy%20session" class="btn-big-wa" target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-        WhatsApp Us
-      </a>
-      <a href="https://www.koonafa.com/packages" class="btn-big-red">View Packages &#8599;</a>
-
-    </div>
-  </div>
-</section>
-
-<!-- ═══ FOOTER ═══ -->
 </main>
 <footer id="homeFooter" aria-label="Koonafa footer">
   <div class="hf-inner">
     <div class="hf-grid">
       <div class="hf-brand-block">
-        <a class="hf-wordmark" href="https://www.koonafa.com/" aria-label="Koonafa home">KOONAFA<span aria-hidden="true">.</span></a>
+        <a class="hf-wordmark" href="/" aria-label="Koonafa home">KOONAFA<span aria-hidden="true">.</span></a>
         <p class="hf-positioning">Big ideas.<br> Real commercial impact.</p>
-        <p class="hf-brand-note">An Award-winning Marketing &amp; Advertising Company.<br>Running since 2017.</p>
+        <p class="hf-brand-note">Award-winning Marketing, Aviation &amp; Tourism Representation Agency. Est. 2017.</p>
         <div class="hf-brand-actions">
-          <a class="hf-package" href="https://www.koonafa.com/packages">Explore packages <span aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M6 18 18 6M6 6h12v12"/></svg></span></a>
-          <a class="hf-work" href="https://www.koonafa.com/case-studies">See our work <span aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M6 18 18 6M6 6h12v12"/></svg></span></a>
+          <a class="hf-solutions" href="#services-state">Explore Solutions <span aria-hidden="true">↗</span></a>
+          <a class="hf-work" href="/case-studies">View Case Studies <span aria-hidden="true">↗</span></a>
         </div>
       </div>
-      <nav class="hf-block hf-explore" aria-labelledby="hf-explore-title">
-        <h2 id="hf-explore-title">Explore</h2>
-        <ul class="hf-link-grid">
-          <li><a href="https://www.koonafa.com/">Home</a></li>
-          <li><a href="https://www.koonafa.com/About">About</a></li>
-          <li><a href="https://www.koonafa.com/global#sectors">Sectors</a></li>
-          <li></li>
-          <li><a href="https://www.koonafa.com/global">Global</a></li>
-          <li><a href="https://www.koonafa.com/gsa/">Global GSA Network</a></li>
-          <li><a href="https://www.koonafa.com/DMC">India DMC Rep</a></li>
-    <li><a href="https://www.koonafa.com/global#contact">Contact</a></li>
+      <nav class="hf-block" aria-labelledby="hf-agency-title">
+        <h2 id="hf-agency-title">Agency</h2>
+        <ul class="hf-agency-links">
+          <li><a href="/About">About Us</a></li>
+          <li><a href="/global#sectors">Sectors &amp; Verticals</a></li>
+          <li><a href="#news">Awards &amp; Recognition</a></li>
+          <li><a href="/reports-and-resources/">News &amp; Insights</a></li>
+          <li><a href="mailto:hello@koonafa.com?subject=Careers%20enquiry">Careers <span aria-hidden="true">↗</span></a></li>
         </ul>
       </nav>
-      <nav class="hf-block hf-represent" aria-labelledby="hf-represent-title">
-        <h2 id="hf-represent-title">International Network</h2>
+      <nav class="hf-block" aria-labelledby="hf-represent-title">
+        <h2 id="hf-represent-title">Representation &amp; Markets</h2>
+        <h3 class="hf-group-title">Core Mandates</h3>
         <ul class="hf-route-list">
-          <li><a href="https://www.koonafa.com/global"><span class="hf-route-name">Global <span aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M6 18 18 6M6 6h12v12"/></svg></span></span><span class="hf-route-detail">Hospitality &amp; tourism</span></a></li>
-          <li><a href="https://www.koonafa.com/gsa/"><span class="hf-route-name">GSA <span aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M6 18 18 6M6 6h12v12"/></svg></span></span><span class="hf-route-detail">Airline &amp; market representation</span></a></li>
-          <li><a href="https://www.koonafa.com/DMC"><span class="hf-route-name">DMC <span aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M6 18 18 6M6 6h12v12"/></svg></span></span><span class="hf-route-detail">Overseas DMC sales</span></a></li>
-          <li><a href="/global/UAE/dubai/services/"><span class="hf-route-name">Middle East &amp; GCC Desk <span aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M6 18 18 6M6 6h12v12"/></svg></span></span><span class="hf-route-detail">Dubai Operations Hub</span></a></li>
-          <li><a href="/india"><span class="hf-route-name">South Asia &amp; Asia-Pacific <span aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M6 18 18 6M6 6h12v12"/></svg></span></span><span class="hf-route-detail">Regional Operations &amp; Tech Center</span></a></li>
+          <li><a href="/global"><span class="hf-route-name">Hospitality &amp; Tourism <span aria-hidden="true">↗</span></span><span class="hf-route-detail">Destination marketing &amp; luxury hotel growth</span></a></li>
+          <li><a href="/gsa/"><span class="hf-route-name">GSA Representation <span aria-hidden="true">↗</span></span><span class="hf-route-detail">General Sales Agent services for airline sales, cargo &amp; market entry</span></a></li>
+          <li><a href="/DMC"><span class="hf-route-name">DMC Representation <span aria-hidden="true">↗</span></span><span class="hf-route-detail">B2B trade &amp; outbound sales for destination management companies</span></a></li>
+        </ul>
+        <h3 class="hf-group-title">Regional Hubs</h3>
+        <ul class="hf-route-list">
+          <li><a href="/global/UAE/dubai/services/"><span class="hf-route-name">Middle East &amp; GCC <span aria-hidden="true">↗</span></span><span class="hf-route-detail">Dubai Operations Hub</span></a></li>
+          <li><a href="/india"><span class="hf-route-name">South Asia &amp; APAC <span aria-hidden="true">↗</span></span><span class="hf-route-detail">India Commercial &amp; Tech Center</span></a></li>
         </ul>
       </nav>
-      <div class="hf-block hf-connect" aria-labelledby="hf-connect-title">
-        <h2 id="hf-connect-title">Let’s talk</h2>
-        <p class="hf-contact-intro">Your next move<br>starts here.</p>
-        <a class="hf-email" href="mailto:hello@koonafa.com">hello@koonafa.com <span aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M6 18 18 6M6 6h12v12"/></svg></span></a>
-        <a class="hf-whatsapp" href="https://wa.me/919172712982?text=Hi%20Koonafa%2C%20I%27d%20like%20to%20discuss%20a%20project" target="_blank" rel="noopener noreferrer">WhatsApp us <span aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M6 18 18 6M6 6h12v12"/></svg></span><span class="sr-only"> (opens in a new tab)</span></a>
-        <a class="hf-press" href="mailto:hello@koonafa.com?subject=Press%20Enquiry">Press enquiries <span aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M6 18 18 6M6 6h12v12"/></svg></span></a>
-      </div>
+      <section class="hf-block" id="contact" aria-labelledby="hf-connect-title">
+        <h2 id="hf-connect-title">New Business</h2>
+        <p class="hf-contact-intro">Ready to scale in new markets?</p>
+        <a class="hf-email" href="mailto:hello@koonafa.com">hello@koonafa.com <span aria-hidden="true">↗</span></a>
+        <a class="hf-whatsapp" href="https://wa.me/919172712982?text=Hi%20Koonafa%2C%20I%27d%20like%20to%20speak%20to%20the%20Trade%20Desk%20about%20representation.">WhatsApp Trade Desk <span aria-hidden="true">↗</span></a>
+        <a class="hf-press" href="mailto:hello@koonafa.com?subject=Request%20for%20Koonafa%20agency%20credentials%20%28PDF%29">Request Agency Credentials (PDF) <span aria-hidden="true">↗</span></a>
+        <a class="hf-press" href="mailto:hello@koonafa.com?subject=Press%20and%20media%20enquiry">Press &amp; Media Enquiries <span aria-hidden="true">↗</span></a>
+      </section>
     </div>
     <div class="hf-bottom">
-      <p>&copy; 2026 Koonafa Company. All rights reserved.</p>
-      <span class="hf-signoff">Humanize. Boost. Convert.</span>
-      <a href="#main-content" class="hf-back-top">Back to top <span aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 20V4M5 11l7-7 7 7"/></svg></span></a>
+      <p>&copy; 2026 Koonafa. All rights reserved.</p>
+      <ul class="hf-utilities" aria-label="Social links">
+        <li><a href="https://www.linkedin.com/company/koonafa">LinkedIn</a></li>
+        <li><a href="https://www.instagram.com/koonafa">Instagram</a></li>
+      </ul>
     </div>
   </div>
 </footer>
@@ -1382,7 +1353,7 @@ window.addEventListener('load', function(){
   });
 
   /* Magnetic Buttons */
-  document.querySelectorAll('.btn-cta-white, .btn-cta-red, .btn-big-white, .btn-big-red, .btn-big-wa').forEach(function(btn){
+  document.querySelectorAll('.btn-cta-white, .btn-cta-red').forEach(function(btn){
     btn.addEventListener('mousemove', function(e){
       var r = btn.getBoundingClientRect();
       var dx = (e.clientX - r.left - r.width/2) * 0.22;
