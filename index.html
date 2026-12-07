@@ -728,6 +728,39 @@ main#main-content>.hero .hero-headline{font-size:clamp(72px,10vw,160px);line-hei
  main#main-content>.hero .hero-sub-row{opacity:1;transform:none}
 }
 
+
+/* Homepage navigation and mandate enquiry */
+#mainNav{gap:clamp(12px,2vw,30px)}
+#mainNav .home-nav-links{gap:clamp(14px,2vw,30px)}
+#mainNav .home-nav-tab,#menuOverlay .home-nav-tab{display:flex;align-items:center;gap:7px;min-height:48px;padding:0;color:#fff;font:700 12px/1.2 'Barlow',sans-serif;letter-spacing:.13em;text-transform:uppercase;white-space:nowrap;cursor:pointer;border:0}
+#mainNav summary,#menuOverlay summary{list-style:none}
+#mainNav summary::-webkit-details-marker,#menuOverlay summary::-webkit-details-marker{display:none}
+#mainNav .home-nav-tab:hover,#mainNav details[open]>.home-nav-tab{color:#ff7474}
+.home-nav-tab span{font-size:12px}
+.home-nav-group{position:relative}
+#mainNav .home-nav-panel{position:absolute;top:100%;left:0;min-width:245px;padding:8px;background:#171717;border:1px solid #393939;box-shadow:0 12px 25px #0005}
+#mainNav .home-nav-solutions .home-nav-panel{width:min(660px,52vw);grid-template-columns:repeat(3,minmax(0,1fr))}
+#mainNav .home-nav-solutions[open] .home-nav-panel{display:grid}
+#mainNav .home-nav-links>li:last-child .home-nav-panel{left:auto;right:0}
+.home-nav-panel,.home-mobile-links{list-style:none;margin:0;padding:0}
+#mainNav .home-nav-panel a,#menuOverlay .home-nav-panel a{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:5px;min-height:44px;padding:10px 12px;border:0;color:#fff;font:600 15px/1.35 'Barlow',sans-serif;letter-spacing:0;text-transform:none}
+#mainNav .home-nav-panel a:hover,#menuOverlay .home-nav-panel a:hover{background:#282828}
+.home-nav-panel small{color:#d0d0d0;font-size:13px;font-weight:400}
+#mainNav .home-mandate-cta,.mandate-dialog .home-mandate-cta{display:inline-flex;justify-content:center;align-items:center;min-height:44px;padding:0 16px;background:#c52532;color:#fff;font:700 12px/1.2 'Barlow',sans-serif;letter-spacing:.11em;text-transform:uppercase;white-space:nowrap}
+#mainNav .home-mandate-cta:hover,.mandate-dialog .home-mandate-cta:hover{background:#a31c28}
+#menuOverlay .home-mobile-links>li{border-bottom:1px solid #3a3a3a}
+#menuOverlay .home-nav-panel{padding-bottom:8px}
+#mainNav summary:focus-visible,#menuOverlay summary:focus-visible,.mandate-dialog :is(a,button):focus-visible{outline:2px solid #e84d54;outline-offset:3px}
+.mandate-dialog{position:fixed;inset:0;width:min(480px,calc(100% - 32px));max-height:calc(100dvh - 32px);margin:auto;padding:clamp(20px,5vw,36px);border:1px solid #383838;background:#171717;color:#fff;font-family:'Barlow',sans-serif}
+.mandate-dialog::backdrop{background:#000b}
+.mandate-dialog h2{font-size:30px;line-height:1.1;margin:0 46px 12px 0}
+.mandate-dialog p{font-size:16px;line-height:1.5;color:#eee}
+.mandate-dialog .mandate-close{position:absolute;top:14px;right:14px;width:44px;height:44px;background:transparent;color:#fff;border:1px solid #777;cursor:pointer;font-size:22px}
+.mandate-actions{display:grid;gap:10px;margin-top:20px}
+.mandate-actions a:not(.home-mandate-cta){display:flex;align-items:center;justify-content:center;min-height:44px;border:1px solid #888;color:#fff}
+@media(max-width:1000px){#mainNav .home-mandate-cta{margin-left:auto}}
+@media(max-width:480px){#mainNav{gap:8px;padding-inline:12px}#mainNav .nav-logo{font-size:22px}#mainNav .home-mandate-cta{font-size:10px;letter-spacing:.07em;padding-inline:10px}}
+
 /* BEGIN HOMEPAGE FOOTER — rules are scoped to the footer only. */
 #homeFooter{padding:48px var(--pad) 20px;background:#fff;border-top:1px solid #e8e8e6;color:#111;font-family:'Barlow',sans-serif}
 #homeFooter *{box-sizing:border-box}
@@ -793,18 +826,13 @@ main#main-content>.hero .hero-headline{font-size:clamp(72px,10vw,160px);line-hei
     <div class="mo-logo">KOONAFA</div>
     <button class="mo-close" aria-label="Close navigation" onclick="closeMenu()">&#10005;</button>
   </div>
-  <div class="mo-nav">
-    <a class="mo-link" href="https://www.koonafa.com/">Home</a>
-    <a class="mo-link" href="https://www.koonafa.com/About">About</a>
-    <a class="mo-link" href="https://www.koonafa.com/global#sectors">Sectors</a>
-    <a class="mo-link" href="/global/destination-marketing/">Destination Marketing</a>
-    <a class="mo-link" href="/global/hotel-distribution/#service-menu">Revenue &amp; Distribution</a>
-    
-    <a class="mo-link" href="https://www.koonafa.com/global">Global</a>
-    <a class="mo-link" href="https://www.koonafa.com/gsa/">Global GSA Network</a>
-    <a class="mo-link" href="https://www.koonafa.com/DMC">India DMC Rep</a>
-    <a class="mo-link" href="https://www.koonafa.com/reports-and-resources/">Reports &amp; Resources</a>
-  </div>
+  <ul class="home-mobile-links">
+<li><details class="home-nav-group home-nav-solutions" name="mobile-primary-nav"><summary class="home-nav-tab">Solutions<span aria-hidden="true">▾</span></summary><ul class="home-nav-panel"><li><a href="/global/destination-marketing/">Destination Marketing<small>Build destination demand and reach travel buyers</small></a></li><li><a href="/global/hotel-distribution/#service-menu">Revenue &amp; Distribution<small>Grow hotel sales across B2B channels</small></a></li><li><a href="#services-state">Performance &amp; Brand Media<small>Brand strategy, paid media and creative</small></a></li></ul></details></li>
+<li><details class="home-nav-group" name="mobile-primary-nav"><summary class="home-nav-tab">Representation<span aria-hidden="true">▾</span></summary><ul class="home-nav-panel"><li><a href="/gsa/">Global GSA Network<small>Airlines &amp; aviation</small></a></li><li><a href="/DMC">India &amp; APAC DMC Rep<small>Inbound &amp; outbound trade</small></a></li><li><a href="/global/UAE/dubai/services/">Middle East &amp; GCC Desk<small>Dubai operations hub</small></a></li></ul></details></li>
+<li><details class="home-nav-group" name="mobile-primary-nav"><summary class="home-nav-tab">Sectors<span aria-hidden="true">▾</span></summary><ul class="home-nav-panel"><li><a href="/gsa/uae/dubai/tourism-board-marketing/">National Tourism Boards</a></li><li><a href="/gsa/uae/dubai/airline-gsa/">Airlines &amp; Aviation</a></li><li><a href="/gsa/uae/dubai/hotel-representation/">Luxury Hospitality &amp; Resorts</a></li><li><a href="/global#sectors">DMCs &amp; Travel Tech</a></li></ul></details></li>
+<li><a class="home-nav-tab" href="/case-studies">Case Studies</a></li>
+<li><details class="home-nav-group" name="mobile-primary-nav"><summary class="home-nav-tab">Insights<span aria-hidden="true">▾</span></summary><ul class="home-nav-panel"><li><a href="/reports-and-resources/">Reports &amp; Whitepapers</a></li><li><a href="/About">About Koonafa</a></li><li><a href="#news">Awards &amp; Press</a></li></ul></details></li>
+  </ul>
   <div class="mo-footer">
     <div class="mo-contact">
       <div style="font-size:9px;font-weight:700;letter-spacing:2.5px;color:rgba(255,255,255,.28);margin-bottom:5px;text-transform:uppercase">Get In Touch</div>
@@ -822,20 +850,25 @@ main#main-content>.hero .hero-headline{font-size:clamp(72px,10vw,160px);line-hei
 <nav id="mainNav" aria-label="Main navigation">
   <a href="https://www.koonafa.com/" class="nav-logo" id="navLogo" aria-label="Koonafa home">KOONAFA</a>
   <ul class="home-nav-links">
-    <li><a href="https://www.koonafa.com/" aria-current="page">Home</a></li>
-    <li><a href="https://www.koonafa.com/About">About</a></li>
-    <li><a href="https://www.koonafa.com/global#sectors">Sectors</a></li>
-    <li><a href="/global/destination-marketing/">Destination Marketing</a></li>
-    <li><a href="/global/hotel-distribution/#service-menu">Revenue &amp; Distribution</a></li>
-    <li><a href="https://www.koonafa.com/global">Global</a></li>
-    <li><!-- GSA NETWORK MENU START --><details class="gsa-network-menu"><summary>Global GSA Network</summary>
-<div class="gsa-network-flyout"><div><strong>Markets</strong><ul class="gsa-network-links"><li><a href="/gsa/uae/">United Arab Emirates</a></li><li><a href="/gsa/india/">India</a></li><li><a href="/gsa/saudi-arabia/">Saudi Arabia</a></li><li><a href="/gsa/qatar/">Qatar</a></li><li><a href="/gsa/oman/">Oman</a></li><li><a href="/gsa/uae/dubai/">Dubai</a></li><li><a href="/gsa/uae/abu-dhabi/">Abu Dhabi</a></li><li><a href="/gsa/uae/ras-al-khaimah/">Ras Al Khaimah</a></li><li><a href="/gsa/india/mumbai/">Mumbai</a></li><li><a href="/gsa/india/delhi-ncr/">Delhi NCR</a></li><li><a href="/gsa/india/bengaluru/">Bengaluru</a></li><li><a href="/gsa/india/hyderabad/">Hyderabad</a></li><li><a href="/gsa/saudi-arabia/riyadh/">Riyadh</a></li><li><a href="/gsa/saudi-arabia/jeddah/">Jeddah</a></li><li><a href="/gsa/qatar/doha/">Doha</a></li><li><a href="/gsa/oman/muscat/">Muscat</a></li></ul></div>
-<div><strong>Core mandates</strong><ul class="gsa-network-links"><li><a href="/gsa/uae/dubai/airline-gsa/">Passenger Airline GSA</a></li><li><a href="/gsa/uae/dubai/cargo-gssa/">Cargo GSSA</a></li><li><a href="/gsa/uae/dubai/hotel-representation/">Hotel &amp; Resort Representation</a></li><li><a href="/gsa/uae/dubai/dmc-representation/">Overseas DMC Representation</a></li><li><a href="/gsa/uae/dubai/tourism-board-marketing/">Tourism Board Marketing</a></li><li><a href="/gsa/">Global GSA overview</a></li><li><a href="/gsa/guides/">GSA guides</a></li></ul></div></div></details><!-- GSA NETWORK MENU END --></li>
-    <li><a href="https://www.koonafa.com/DMC">India DMC Rep</a></li>
-    <li><a href="https://www.koonafa.com/reports-and-resources/">Reports &amp; Resources</a></li>
+<li><details class="home-nav-group home-nav-solutions" name="desktop-primary-nav"><summary class="home-nav-tab">Solutions<span aria-hidden="true">▾</span></summary><ul class="home-nav-panel"><li><a href="/global/destination-marketing/">Destination Marketing<small>Build destination demand and reach travel buyers</small></a></li><li><a href="/global/hotel-distribution/#service-menu">Revenue &amp; Distribution<small>Grow hotel sales across B2B channels</small></a></li><li><a href="#services-state">Performance &amp; Brand Media<small>Brand strategy, paid media and creative</small></a></li></ul></details></li>
+<li><details class="home-nav-group" name="desktop-primary-nav"><summary class="home-nav-tab">Representation<span aria-hidden="true">▾</span></summary><ul class="home-nav-panel"><li><a href="/gsa/">Global GSA Network<small>Airlines &amp; aviation</small></a></li><li><a href="/DMC">India &amp; APAC DMC Rep<small>Inbound &amp; outbound trade</small></a></li><li><a href="/global/UAE/dubai/services/">Middle East &amp; GCC Desk<small>Dubai operations hub</small></a></li></ul></details></li>
+<li><details class="home-nav-group" name="desktop-primary-nav"><summary class="home-nav-tab">Sectors<span aria-hidden="true">▾</span></summary><ul class="home-nav-panel"><li><a href="/gsa/uae/dubai/tourism-board-marketing/">National Tourism Boards</a></li><li><a href="/gsa/uae/dubai/airline-gsa/">Airlines &amp; Aviation</a></li><li><a href="/gsa/uae/dubai/hotel-representation/">Luxury Hospitality &amp; Resorts</a></li><li><a href="/global#sectors">DMCs &amp; Travel Tech</a></li></ul></details></li>
+<li><a class="home-nav-tab" href="/case-studies">Case Studies</a></li>
+<li><details class="home-nav-group" name="desktop-primary-nav"><summary class="home-nav-tab">Insights<span aria-hidden="true">▾</span></summary><ul class="home-nav-panel"><li><a href="/reports-and-resources/">Reports &amp; Whitepapers</a></li><li><a href="/About">About Koonafa</a></li><li><a href="#news">Awards &amp; Press</a></li></ul></details></li>
   </ul>
+  <a href="#contact" class="home-mandate-cta" id="mandateTrigger" aria-haspopup="dialog">Start a Mandate</a>
   <button class="hamburger" id="hamburger" type="button" aria-label="Open navigation" aria-controls="menuOverlay" aria-expanded="false" onclick="openMenu()"><span class="hb-line"></span><span class="hb-line"></span><span class="hb-line"></span></button>
 </nav>
+
+<dialog id="mandateDialog" class="mandate-dialog" aria-labelledby="mandateTitle">
+  <form method="dialog"><button class="mandate-close" aria-label="Close enquiry" autofocus>×</button></form>
+  <h2 id="mandateTitle">Start a Mandate</h2>
+  <p>Share your target markets, scope and timing, or request a discovery call with our team.</p>
+  <div class="mandate-actions">
+    <a class="home-mandate-cta" href="mailto:hello@koonafa.com?subject=New%20mandate%20or%20RFP&amp;body=Company%3A%0ATarget%20markets%3A%0AScope%20and%20timing%3A%0A">Send an RFP enquiry</a>
+    <a href="mailto:hello@koonafa.com?subject=Discovery%20call%20request">Request a discovery call</a>
+  </div>
+</dialog>
 
 <!-- ═══ HERO ═══ -->
 <main id="main-content" tabindex="-1">
@@ -1199,7 +1232,7 @@ document.addEventListener('keydown',function(e){
   if(!overlay.classList.contains('open')) return;
   if(e.key==='Escape'){e.preventDefault();closeMenu();}
   if(e.key==='Tab'){
-    var items=Array.from(overlay.querySelectorAll('a[href],button')).filter(function(el){return el.getClientRects().length>0;});
+    var items=Array.from(overlay.querySelectorAll('a[href],button,summary')).filter(function(el){return el.getClientRects().length>0;});
     var first=items[0],last=items[items.length-1];
     if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus();}
     else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus();}
@@ -1207,7 +1240,7 @@ document.addEventListener('keydown',function(e){
 });
 window.matchMedia('(min-width:1001px)').addEventListener('change',function(e){if(e.matches)closeMenu();});
 document.addEventListener('DOMContentLoaded', function(){
-  document.querySelectorAll('.mo-link').forEach(function(link){
+  overlay.querySelectorAll('a[href]').forEach(function(link){
     link.addEventListener('click', function(e){
       var href = this.getAttribute('href');
       if(href && href.startsWith('#')){
@@ -1219,6 +1252,26 @@ document.addEventListener('DOMContentLoaded', function(){
       } else { closeMenu(); }
     });
   });
+});
+
+const mandateDialog = document.getElementById('mandateDialog');
+document.getElementById('mandateTrigger').addEventListener('click', event => {
+  if (typeof mandateDialog.showModal !== 'function') return;
+  event.preventDefault();
+  mandateDialog.showModal();
+});
+const desktopNavigation = document.querySelector('.home-nav-links');
+document.addEventListener('click', event => {
+  desktopNavigation.querySelectorAll('details[open]').forEach(group => {
+    if (!group.contains(event.target)) group.open = false;
+  });
+});
+desktopNavigation.addEventListener('keydown', event => {
+  if (event.key !== 'Escape') return;
+  const group = desktopNavigation.querySelector('details[open]');
+  if (!group) return;
+  group.open = false;
+  group.querySelector('summary').focus();
 });
 
 /* ═══ NAV SCROLL ═══ */
