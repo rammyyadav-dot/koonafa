@@ -17,7 +17,7 @@ from gsa_network_imagery import apply_photo, load_photos, photo_pages
 
 ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / ".site-build"
-REFERENCE_PAGES = {"index.html", "global.html", "global/index.html"}
+REFERENCE_PAGES = {"index.html", "global.html", "global/index.html", "DMC.html"}
 HEADER_CLASSES = {"mast", "headbar", "site-header", "about-header", "kw-header"}
 NAV_LINKS = (
     ("/", "Home"),
