@@ -131,6 +131,7 @@ def render(page, pages):
     tabs = ""
     directory = ""
     if page.number == 1:
+        directory = '<div class="wrap"><p><a href="/global/UAE/cruise/dubai-cruise-tourism/">Dubai Cruise Tourism · Travel Trade Guide ↗</a></p></div>\n'
         for group, anchor, label in zip(GROUPS, ("sales", "operations", "excursions"),
                                         ("Trade sales", "Port operations", "Shore excursions"), strict=True):
             tabs += f' <a class="btn btn-light" href="#{anchor}">{label}</a>'
@@ -262,6 +263,7 @@ def main():
     sitemap = "sitemap-uae-cruise.xml"
     lines = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     lines.extend(f"  <url><loc>{HOST + p.path}</loc></url>" for p in pages)
+    lines.append(f"  <url><loc>{HOST}/global/UAE/cruise/dubai-cruise-tourism/</loc></url>")
     (ROOT / sitemap).write_text("\n".join([*lines, "</urlset>", ""]))
     index = ROOT / "sitemap-index.xml"
     current = index.read_text()
