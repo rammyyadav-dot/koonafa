@@ -224,13 +224,16 @@ def build():
                  HUB, body, directory=True))
     landing = ROOT / "DMC.html"
     document = landing.read_text(encoding="utf-8")
-    nav = link("Destinations & Trade Guides", HUB)
-    if nav not in document:
-        anchor = '<a href="#process">Approach</a>'
-        assert document.count(anchor) == 1
-        document = document.replace(anchor, anchor + nav)
-    document = update_block(document, "DMC DESTINATION DIRECTORY",
-        f'<section class="section dmc-existing-brief"><div class="wrap"><h2>India DMC Rep destinations and trade guides</h2><p>{link("Browse India DMC Rep destinations and trade guides", HUB)}</p></div></section>', '</main>')
+    if 'id="faq-heading"' in document and 'class="dmc-faq"' in document:
+        assert f'href="{HUB}"' in document
+    else:
+        nav = link("Destinations & Trade Guides", HUB)
+        if nav not in document:
+            anchor = '<a href="#process">Approach</a>'
+            assert document.count(anchor) == 1
+            document = document.replace(anchor, anchor + nav)
+        document = update_block(document, "DMC DESTINATION DIRECTORY",
+            f'<section class="section dmc-existing-brief"><div class="wrap"><h2>India DMC Rep destinations and trade guides</h2><p>{link("Browse India DMC Rep destinations and trade guides", HUB)}</p></div></section>', '</main>')
     document = update_block(document, "DMC DESTINATION STYLES", navigation(), "</head>")
     write(landing, update_block(document, "DMC WHATSAPP WIDGET", widget("DMC representation"), "</body>"))
     sitemap = ROOT / "sitemap-dmc-destinations.xml"
