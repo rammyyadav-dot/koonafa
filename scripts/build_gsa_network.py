@@ -429,4 +429,7 @@ def build():
 
 
 if __name__ == "__main__":
+    from build_france_dmc import publish as publish_france
+
     build()
+    publish_france()

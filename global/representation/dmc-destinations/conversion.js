@@ -57,6 +57,7 @@ if (form) {
       `I am a: ${data.get('intent')}`,
       `Destination: ${data.get('destination')}`,
       `Group size: ${data.get('group_size')}`,
+      ...(data.get('brief')?.trim() ? [`Brief: ${data.get('brief').trim()}`] : []),
       `Name: ${data.get('name')}`,
       `Company: ${data.get('company')}`,
       `Work email: ${data.get('email')}`,
