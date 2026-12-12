@@ -248,7 +248,9 @@ def build():
 if __name__ == "__main__":
     from build_almaty_dmc import publish as publish_almaty
     from build_turkey_dmc import publish as publish_turkey
+    from build_nepal_dmc import publish as publish_nepal
 
     build()
     publish_almaty()
     publish_turkey()
+    publish_nepal()
