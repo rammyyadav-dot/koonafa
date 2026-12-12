@@ -43,6 +43,7 @@ class DestinationTopicPages:
     sources: dict[int, tuple[tuple[str, str], ...]]
     existing_topics: frozenset[str] = frozenset()
     new_hub: bool = False
+    core_schema_last: int = 15
 
     @property
     def hub(self):
@@ -79,7 +80,7 @@ class DestinationTopicPages:
             for position, crumb in enumerate(crumbs, 1):
                 crumb["position"] = position
             crumbs[-1]["name"] = row["h1"]
-            if number <= 15:
+            if number <= self.core_schema_last:
                 graph[:] = [node for node in graph if node.get("@id") != HOST + "/#organization"]
                 graph.append({"@type": ["Organization", "TravelAgency"], "@id": HOST + "/#organization",
                               "name": "Koonafa Global", "url": HOST + "/", "email": "Hello@koonafa.com"})
@@ -107,13 +108,15 @@ class DestinationTopicPages:
     def topic_content(self, row, group):
         number = int(row["id"])
         source = "".join(f"<p>{link(*resource)}</p>" for resource in self.sources.get(number, ()))
+        peers = self.section_links(group, skip=row["path"])
+        related = f"""<aside class="related" aria-labelledby="{self.slug}-related"><h2 id="{self.slug}-related">Related {self.market} resources</h2>
+{links(peers)}</aside>""" if peers else ""
         return f"""<div class="wrap content"><article>
 <h2>{"Sample day-by-day itinerary" if number >= 98 else "What to plan"}</h2>
 <p>{escape(row["brief"])}</p>{source}
 <details><summary>What should I verify before confirming?</summary><p>{escape(row["checkpoint"])}</p></details>
 <p>Explore the {link(self.label, self.hub)} trade desk.</p></article>
-<aside class="related" aria-labelledby="{self.slug}-related"><h2 id="{self.slug}-related">Related {self.market} resources</h2>
-{links(self.section_links(group, skip=row["path"]))}</aside></div>"""
+{related}</div>"""
     def topic_page(self, row, group):
         document = render(row["h1"], row["tagline"], row["tagline"], row["path"],
                           self.topic_content(row, group))
