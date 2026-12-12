@@ -42,6 +42,7 @@ class DestinationTopicPages:
     representation: frozenset[int]
     sources: dict[int, tuple[tuple[str, str], ...]]
     existing_topics: frozenset[str] = frozenset()
+    new_hub: bool = False
 
     @property
     def hub(self):
@@ -144,7 +145,13 @@ class DestinationTopicPages:
                 write(path, self.topic_page(row, group))
 
         pillar = ROOT / self.hub.strip("/") / "index.html"
-        document = update_metadata(pillar.read_text(encoding="utf-8"), rows[0])
+        if self.new_hub:
+            hub_row = rows[0]
+            document = render(hub_row["h1"], hub_row["tagline"], hub_row["tagline"], self.hub, "")
+            document = replace_hero(document, self.quote_form(hub_row))
+        else:
+            document = pillar.read_text(encoding="utf-8")
+        document = update_metadata(document, rows[0])
         document = re.sub(r'(<p class="dmc-convert-subtitle">)[^<]*', lambda m: m[1] + escape(rows[0]["tagline"]), document, count=1)
         document = document.replace('placeholder="e.g. Thailand"', f'placeholder="e.g. {self.example}"')
         document = add_brief_field(document)
@@ -155,5 +162,7 @@ class DestinationTopicPages:
         write(pillar, self.add_schema(document, rows[0]))
 
         sitemap = ROOT / "sitemap-dmc-destinations.xml"
-        entries = "\n".join(f'  <url><loc>{HOST}{row["path"]}</loc></url>' for row in rows[1:] if row["path"] not in self.existing_topics)
+        indexed = rows if self.new_hub else rows[1:]
+        entries = "\n".join(f'  <url><loc>{HOST}{row["path"]}</loc></url>'
+                            for row in indexed if row["path"] not in self.existing_topics)
         write(sitemap, update_block(sitemap.read_text(encoding="utf-8"), f"{self.slug.upper()} TOPIC PAGES", entries, "</urlset>"))
