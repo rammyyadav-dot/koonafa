@@ -1,0 +1,18 @@
+.france-dmc .gsa-network-content { max-width: 76rem; }
+.france-dmc .dmc-convert-card { scroll-margin-top: 1rem; }
+.france-dmc .dmc-convert-card .dmc-convert-button { color: #13100c; }
+.france-topics {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  gap: .85rem;
+  padding: 0;
+  list-style: none;
+}
+.france-topics li {
+  background: #fff;
+  border: 1px solid #ded5c7;
+  border-radius: .35rem;
+  padding: 1rem;
+}
+.france-topics a { font-weight: 700; text-underline-offset: .2em; }
+.france-topics p { margin: .4rem 0 0; font-size: .92em; }
