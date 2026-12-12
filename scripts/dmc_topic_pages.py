@@ -41,6 +41,7 @@ class DestinationTopicPages:
     section_labels: tuple[str, ...]
     representation: frozenset[int]
     sources: dict[int, tuple[tuple[str, str], ...]]
+    existing_topics: frozenset[str] = frozenset()
 
     @property
     def hub(self):
@@ -102,17 +103,19 @@ class DestinationTopicPages:
                 .replace("Overseas DMC seeking India representation</label>",
                          f"{self.supplier} supplier seeking India representation</label>"))
 
-    def topic_page(self, row, group):
+    def topic_content(self, row, group):
         number = int(row["id"])
         source = "".join(f"<p>{link(*resource)}</p>" for resource in self.sources.get(number, ()))
-        body = f"""<div class="wrap content"><article>
+        return f"""<div class="wrap content"><article>
 <h2>{"Sample day-by-day itinerary" if number >= 98 else "What to plan"}</h2>
 <p>{escape(row["brief"])}</p>{source}
 <details><summary>What should I verify before confirming?</summary><p>{escape(row["checkpoint"])}</p></details>
 <p>Explore the {link(self.label, self.hub)} trade desk.</p></article>
 <aside class="related" aria-labelledby="{self.slug}-related"><h2 id="{self.slug}-related">Related {self.market} resources</h2>
 {links(self.section_links(group, skip=row["path"]))}</aside></div>"""
-        document = render(row["h1"], row["tagline"], row["tagline"], row["path"], body)
+    def topic_page(self, row, group):
+        document = render(row["h1"], row["tagline"], row["tagline"], row["path"],
+                          self.topic_content(row, group))
         document = document.replace('<li aria-current="page">', f'<li>{link(self.label, self.hub)}</li><li aria-current="page">', 1)
         return self.add_schema(update_metadata(replace_hero(document, self.quote_form(row)), row), row)
 
@@ -122,13 +125,23 @@ class DestinationTopicPages:
         assert [int(row["id"]) for row in rows] == list(range(1, 101))
         for field in ("primary_keyword", "path", "seo_title", "h1", "tagline"):
             assert len({row[field].casefold() for row in rows}) == len(rows), field
-        assert all(row["path"].startswith(self.hub) and len(row["seo_title"]) < 60 and len(row["h1"].split()) < 12 for row in rows)
+        assert rows[0]["path"] == self.hub
+        assert all((row["path"].startswith(self.hub) or row["path"] in self.existing_topics)
+                   and len(row["seo_title"]) < 60 and len(row["h1"].split()) < 12 for row in rows)
 
         groups = defaultdict(list)
         for row in rows:
             groups[row["cluster"]].append(row)
         for row in rows[1:]:
-            write(ROOT / row["path"].strip("/") / "index.html", self.topic_page(row, groups[row["cluster"]]))
+            route = row["path"]
+            path = ROOT / route.strip("/") / "index.html"
+            group = groups[row["cluster"]]
+            if route in self.existing_topics:
+                document = add_brief_field(update_metadata(path.read_text(encoding="utf-8"), row))
+                write(path, update_block(document, f"{self.slug.upper()} EXISTING TOPIC",
+                                         self.topic_content(row, group), "</main>"))
+            else:
+                write(path, self.topic_page(row, group))
 
         pillar = ROOT / self.hub.strip("/") / "index.html"
         document = update_metadata(pillar.read_text(encoding="utf-8"), rows[0])
@@ -142,5 +155,5 @@ class DestinationTopicPages:
         write(pillar, self.add_schema(document, rows[0]))
 
         sitemap = ROOT / "sitemap-dmc-destinations.xml"
-        entries = "\n".join(f'  <url><loc>{HOST}{row["path"]}</loc></url>' for row in rows[1:])
+        entries = "\n".join(f'  <url><loc>{HOST}{row["path"]}</loc></url>' for row in rows[1:] if row["path"] not in self.existing_topics)
         write(sitemap, update_block(sitemap.read_text(encoding="utf-8"), f"{self.slug.upper()} TOPIC PAGES", entries, "</urlset>"))
