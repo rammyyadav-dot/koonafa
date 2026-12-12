@@ -246,4 +246,7 @@ def build():
           f"  <sitemap><loc>{HOST}/{sitemap.name}</loc></sitemap>", "</sitemapindex>"))
 
 if __name__ == "__main__":
+    from build_almaty_dmc import publish as publish_almaty
+
     build()
+    publish_almaty()
