@@ -256,6 +256,7 @@ if __name__ == "__main__":
     from build_uae_dmc import publish as publish_uae
     from build_oman_dmc import publish as publish_oman
     from build_northeast_india_dmc import publish as publish_northeast
+    from build_arunachal_dmc import publish as publish_arunachal
 
     build()
     publish_almaty()
@@ -268,3 +269,4 @@ if __name__ == "__main__":
     publish_uae()
     publish_oman()
     publish_northeast()
+    publish_arunachal()
