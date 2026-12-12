@@ -254,6 +254,7 @@ if __name__ == "__main__":
     from build_bali_dmc import publish as publish_bali
     from build_china_dmc import publish as publish_china
     from build_uae_dmc import publish as publish_uae
+    from build_oman_dmc import publish as publish_oman
 
     build()
     publish_almaty()
@@ -264,3 +265,4 @@ if __name__ == "__main__":
     publish_bali()
     publish_china()
     publish_uae()
+    publish_oman()
