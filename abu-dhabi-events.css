@@ -19,3 +19,17 @@
 .ad-event-skip{position:absolute;left:1rem;top:-10rem}
 .ad-event-skip:focus{top:1rem;z-index:3000;background:#fff;color:#222;padding:.6rem}
 .ad-event-footer{padding:1rem 0}
+
+/* Koonafa footer locations */
+.ad-event-footer .ad-event-shell > a:first-child { flex-direction: column; align-items: flex-start; }
+
+.ad-event-footer .ad-event-shell > a:first-child::after {
+  content: "HQ ALIGNMENT\A DUBAI • DELHI • LONDON";
+  display: block;
+  margin-top: 18px;
+  white-space: pre-line;
+  font: 600 10px/1.5 "Plus Jakarta Sans", Arial, sans-serif;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: #faf8f4;
+}
