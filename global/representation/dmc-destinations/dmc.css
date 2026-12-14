@@ -54,3 +54,15 @@
 .dmc-convert-hero [hidden], [data-dmc-tabs] [hidden] { display: none !important; }
 @media (max-width: 740px) { .dmc-convert-layout { grid-template-columns: 1fr; } }
 @media (max-width: 380px) { .dmc-convert-fields { grid-template-columns: 1fr; } }
+
+/* Koonafa footer locations */
+#homeFooter .hf-brand-note::after {
+  content: "HQ ALIGNMENT\A DUBAI • DELHI • LONDON";
+  display: block;
+  margin-top: 18px;
+  white-space: pre-line;
+  font: 600 10px/1.5 "Plus Jakarta Sans", Arial, sans-serif;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: #dcc4a4;
+}
