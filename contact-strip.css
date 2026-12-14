@@ -130,3 +130,53 @@ section.rp-cta-band > .wrap { padding-block: 0; }
     grid-row: auto;
   }
 }
+
+/* Koonafa footer locations */
+#koonafa-global-footer .kg-brand > p:last-child::after {
+  content: "HQ ALIGNMENT";
+  display: block;
+  margin-top: 18px;
+  white-space: pre-line;
+  font: 600 10px/1.5 "Plus Jakarta Sans", Arial, sans-serif;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: #d4b895;
+  letter-spacing: .22em;
+}
+
+#koonafa-global-footer .kg-brand::after {
+  content: "DUBAI • DELHI • LONDON";
+  display: block;
+  margin-top: 18px;
+  white-space: pre-line;
+  font: 600 10px/1.5 "Plus Jakarta Sans", Arial, sans-serif;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: #faf8f4;
+  margin-top: 0;
+}
+#koonafa-global-footer .kg-brand > p:last-child { margin-bottom: 0; }
+
+#homeFooter .hf-brand-note::after {
+  content: "HQ ALIGNMENT\A DUBAI • DELHI • LONDON";
+  display: block;
+  margin-top: 18px;
+  white-space: pre-line;
+  font: 600 10px/1.5 "Plus Jakarta Sans", Arial, sans-serif;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: #dcc4a4;
+}
+
+footer.service-footer .brand + p::after,
+footer.shell > span:first-child::after,
+footer.air-footer .brand::after {
+  content: "HQ ALIGNMENT\A DUBAI • DELHI • LONDON";
+  display: block;
+  margin-top: 18px;
+  white-space: pre-line;
+  font: 600 10px/1.5 "Plus Jakarta Sans", Arial, sans-serif;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: inherit;
+}
