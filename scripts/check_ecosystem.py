@@ -137,6 +137,7 @@ def check():
         errors.append("Duplicate URLs in sitemap")
     sitemap_set = set(sitemap)
     check_sitemap_pages(sitemap_set, errors, warnings)
+    redirects = check_redirects(sitemap_set, [])
     if len(config["sites"]) != len({site["path"] for site in config["sites"]}):
         errors.append("Duplicate site routes in ecosystem manifest")
     seen_cluster_pages = {}
@@ -170,7 +171,7 @@ def check():
             warnings.append(f"{path}: missing meta description")
         if "noindex" in parser.robots.lower():
             warnings.append(f"{path}: page is noindex")
-        elif canonical not in sitemap_set:
+        elif canonical not in sitemap_set and redirects.get(canonical) not in sitemap_set:
             errors.append(f"{path}: canonical missing from sitemap: {canonical}")
     for url in sitemap:
         parsed = urlparse(url)
