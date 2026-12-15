@@ -110,7 +110,7 @@
     {
       "id": "india-gsa",
       "path": "/GSA",
-      "entry": "GSA.html",
+      "entry": "gsa/index.html",
       "audience": "International travel principals entering India",
       "design_theme": "gsa-existing",
       "status": "existing"
@@ -241,55 +241,55 @@
       "id": "hotels-resorts",
       "label": "Hotels & Resorts",
       "existing_pages": [
-        "gsa/hotel-representation-india.html",
-        "gsa/luxury-hotel-gsa-india.html",
-        "gsa/boutique-hotel-representation-india.html",
-        "gsa/resort-sales-office-india.html",
-        "gsa/bedbank-representation-india.html"
+        "gsa/india/hotel-representation/index.html",
+        "gsa/india/luxury-hotel-gsa/index.html",
+        "gsa/india/boutique-hotel-representation/index.html",
+        "gsa/india/resort-sales-office/index.html",
+        "gsa/india/bedbank-representation/index.html"
       ]
     },
     {
       "id": "dmc-tourism-boards",
       "label": "DMCs & Tourism Boards",
       "existing_pages": [
-        "gsa/dmc-representation-india.html",
-        "gsa/dmc-representation-delhi.html",
-        "gsa/dmc-representation-mumbai.html",
-        "gsa/tourism-board-representation-india.html",
-        "gsa/destination-marketing-agency-india.html"
+        "gsa/india/dmc-representation/index.html",
+        "gsa/india/delhi-ncr/dmc-representation/index.html",
+        "gsa/india/mumbai/dmc-representation/index.html",
+        "gsa/india/tourism-board-representation/index.html",
+        "gsa/india/destination-marketing-agency/index.html"
       ]
     },
     {
       "id": "mice-corporate",
       "label": "MICE & Corporate",
       "existing_pages": [
-        "gsa/mice-representation-india.html",
-        "gsa/mice-corporate-travel-india.html",
-        "gsa/corporate-travel-gsa-india.html",
-        "gsa/conference-venue-promotion-india.html",
-        "gsa/destination-wedding-gsa-india.html"
+        "gsa/india/mice-representation/index.html",
+        "gsa/india/mice-corporate-travel/index.html",
+        "gsa/india/corporate-travel-gsa/index.html",
+        "gsa/india/conference-venue-promotion/index.html",
+        "gsa/india/destination-wedding-gsa/index.html"
       ]
     },
     {
       "id": "aviation-mobility",
       "label": "Aviation & Mobility",
       "existing_pages": [
-        "gsa/airline-gsa-india.html",
-        "gsa/airline-gsa-delhi.html",
-        "gsa/airport-transfer-distribution-india.html",
-        "gsa/chauffeur-service-gsa-india.html",
-        "gsa/private-aviation-representation-india.html"
+        "gsa/india/airline-gsa/index.html",
+        "gsa/india/delhi-ncr/airline-gsa/index.html",
+        "gsa/india/airport-transfer-distribution/index.html",
+        "gsa/india/chauffeur-service-gsa/index.html",
+        "gsa/india/private-aviation-representation/index.html"
       ]
     },
     {
       "id": "market-intelligence",
       "label": "Market Intelligence & Trade",
       "existing_pages": [
-        "gsa/destination-fam-trips-india.html",
-        "gsa/tourism-trade-pr-india.html",
-        "gsa/mice-roadshows-india.html",
-        "gsa/b2b-travel-trade-partner-india.html",
-        "gsa/dmc-trade-marketing-india.html"
+        "gsa/india/destination-fam-trips/index.html",
+        "gsa/india/tourism-trade-pr/index.html",
+        "gsa/india/mice-roadshows/index.html",
+        "gsa/india/b2b-travel-trade-partner/index.html",
+        "gsa/india/dmc-trade-marketing/index.html"
       ]
     }
   ]
