@@ -5,6 +5,7 @@ on:
       - "**/*.html"
       - "config/ecosystem.json"
       - "scripts/check_ecosystem.py"
+      - "scripts/normalize_internal_links.py"
       - "tests/uae_regions.py"
       - "global/UAE/emirates.css"
       - "sitemap*.xml"
@@ -17,6 +18,7 @@ on:
       - "**/*.html"
       - "config/ecosystem.json"
       - "scripts/check_ecosystem.py"
+      - "scripts/normalize_internal_links.py"
       - "sitemap*.xml"
       - "robots.txt"
       - "_redirects"
@@ -32,5 +34,7 @@ jobs:
           persist-credentials: false
       - name: Validate non-visual SEO and ecosystem architecture
         run: python3 scripts/check_ecosystem.py
+      - name: Internal links must point at final URLs (no redirect hops)
+        run: python3 scripts/normalize_internal_links.py --check
       - name: Validate seven UAE regional landing pages
         run: python3 tests/uae_regions.py
