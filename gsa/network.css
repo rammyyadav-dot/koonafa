@@ -473,3 +473,5 @@
 .gsa-scope-grid li { margin: .3rem 0; }
 .gsa-scope-coverage, .gsa-scope-related { max-width: 78ch; margin: .5rem 0; }
 .gsa-scope-related a { display: inline-flex; min-height: 44px; align-items: center; margin-right: 1rem; }
+
+.gsa-hub-all h3 { font-size: 1.4rem; margin: 1rem 0 .25rem; }
