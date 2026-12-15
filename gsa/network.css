@@ -460,3 +460,5 @@
 @media (max-width: 720px) { .gsa-hub-split { grid-template-columns: 1fr; } }
 .gsa-hub-markets { grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); }
 .gsa-hub > .gsa-network-content { padding: 1rem 0 2rem; }
+.gsa-hub-all { margin-top: 1.5rem; border: 1px solid var(--hub-line); background: #fff; padding: 0 1.25rem 1rem; }
+.gsa-hub-all summary { font-weight: 600; min-height: 44px; display: flex; align-items: center; cursor: pointer; }
