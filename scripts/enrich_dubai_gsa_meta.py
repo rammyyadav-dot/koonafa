@@ -236,10 +236,6 @@ OTHERS = {
         "UAE GSA Representation: Dubai & Abu Dhabi",
         "Compare Dubai trade distribution, Abu Dhabi institutional buyers and Ras Al Khaimah resort programmes, and decide which workflows need separate authority.",
         ["UAE GSA", "Dubai GSA", "Abu Dhabi GSA", "Ras Al Khaimah", "airline cargo hotel representation UAE"], "dubai2"),
-    "gsa/index.html": (
-        "Global GSA Network: Airline, Hotel & Cargo",
-        "Commercial representation for airlines, cargo operators, hotels, DMCs and tourism boards across the UAE, India, Saudi Arabia, Qatar and Oman.",
-        ["global GSA network", "airline GSA", "hotel representation", "cargo GSSA", "GCC and India representation"], "og"),
     "gsa/guides/best-gsa-companies-in-dubai/index.html": (
         "How to Compare GSA Companies in Dubai",
         "Compare Dubai GSA companies on a consistent scope: mandate, authority, buyer access, reporting and the evidence to request from every candidate.",
