@@ -462,3 +462,14 @@
 .gsa-hub > .gsa-network-content { padding: 1rem 0 2rem; }
 .gsa-hub-all { margin-top: 1.5rem; border: 1px solid var(--hub-line); background: #fff; padding: 0 1.25rem 1rem; }
 .gsa-hub-all summary { font-weight: 600; min-height: 44px; display: flex; align-items: center; cursor: pointer; }
+
+/* ---- India service pages: commercial scope block ---- */
+.gsa-scope { background: #faf8f5; }
+.gsa-scope .lead { max-width: 62ch; }
+.gsa-scope-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: 1rem; margin: 1.75rem 0 1.25rem; }
+.gsa-scope-grid > div { background: #fff; border: 1px solid #ded2bc; padding: 1.25rem; }
+.gsa-scope-grid h3 { font-size: 1.5rem; margin: 0 0 .6rem; }
+.gsa-scope-grid ul { margin: 0; padding-left: 1.1rem; }
+.gsa-scope-grid li { margin: .3rem 0; }
+.gsa-scope-coverage, .gsa-scope-related { max-width: 78ch; margin: .5rem 0; }
+.gsa-scope-related a { display: inline-flex; min-height: 44px; align-items: center; margin-right: 1rem; }
