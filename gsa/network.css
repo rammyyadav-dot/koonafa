@@ -409,3 +409,54 @@
 @media (prefers-reduced-motion: reduce) {
   .dubai-route-progress { display: none; }
 }
+
+/* ---- Global GSA hub (/gsa/) ---- */
+.gsa-hub { --hub-ink:#111315; --hub-gold:#c5a059; --hub-cream:#f4eee5; --hub-line:#ded2bc; }
+.gsa-hub-wrap { width: min(90%, 72rem); margin: 0 auto; }
+.gsa-hub h2, .gsa-hub h3 { font-family: "Cormorant Garamond", Georgia, serif; font-weight: 500; line-height: 1.1; margin: 0 0 .75rem; }
+.gsa-hub h2 { font-size: clamp(1.9rem, 4vw, 3rem); }
+.gsa-hub-hero { background: var(--hub-ink); color: #faf8f5; border-bottom: 1px solid var(--hub-gold); padding: clamp(3rem, 8vw, 6.5rem) 0 0; }
+.gsa-hub-eyebrow { margin: 0 0 1rem; color: var(--hub-gold); font-size: .75rem; letter-spacing: .14em; text-transform: uppercase; }
+.gsa-hub-hero h1 { margin: 0 0 .5rem; font-size: clamp(2.75rem, 7vw, 5.5rem); }
+.gsa-hub-punch { margin: 0 0 1rem; font-size: clamp(1.15rem, 2.4vw, 1.6rem); color: var(--hub-gold); font-family: "Cormorant Garamond", Georgia, serif; }
+.gsa-hub-lead { max-width: 60ch; margin: 0 0 1.75rem; color: #e8e2d8; }
+.gsa-hub-cta { display: flex; flex-wrap: wrap; gap: .75rem; }
+.gsa-hub-btn { min-height: 44px; display: inline-flex; align-items: center; padding: 0 1.3rem; background: var(--hub-gold); color: var(--hub-ink); font-weight: 700; text-decoration: none; border: 1px solid var(--hub-gold); }
+.gsa-hub-btn:hover, .gsa-hub-btn:focus-visible { background: #d8b673; }
+.gsa-hub-ghost { background: transparent; color: #faf8f5; }
+.gsa-hub-ghost:hover, .gsa-hub-ghost:focus-visible { background: rgba(197,160,89,.18); }
+.gsa-hub-stats { list-style: none; margin: clamp(2rem, 5vw, 3.5rem) 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(8rem, 1fr)); border-top: 1px solid rgba(197,160,89,.4); }
+.gsa-hub-stats li { padding: 1.1rem 1rem 1.25rem 0; }
+.gsa-hub-stats strong { display: block; font: 500 2.4rem/1 "Cormorant Garamond", Georgia, serif; color: var(--hub-gold); }
+.gsa-hub-stats span { font-size: .8rem; letter-spacing: .08em; text-transform: uppercase; color: #cfc7b8; }
+.gsa-hub-section { padding: clamp(2.5rem, 6vw, 4.5rem) 0; }
+.gsa-hub-alt { background: var(--hub-cream); }
+.gsa-hub-split { display: grid; grid-template-columns: 1.1fr 1fr; gap: clamp(1.5rem, 4vw, 3.5rem); align-items: start; }
+.gsa-hub-answer { max-width: 56ch; margin: 0; font-size: 1.1rem; }
+.gsa-hub-points { list-style: none; margin: 0; padding: 0; display: grid; gap: .75rem; }
+.gsa-hub-points li { border-left: 3px solid var(--hub-gold); padding: .25rem 0 .25rem 1rem; }
+.gsa-hub-points strong { display: block; }
+.gsa-hub-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: 1rem; margin-top: 1.5rem; }
+.gsa-hub-card { background: #fff; border: 1px solid var(--hub-line); padding: 1.25rem; }
+.gsa-hub-card h3 { font-size: 1.55rem; }
+.gsa-hub-card p { margin: 0 0 .75rem; }
+.gsa-hub-card ul { list-style: none; margin: 0; padding: 0; }
+.gsa-hub-card li a, .gsa-hub-desks a, .gsa-hub-chips a { min-height: 44px; display: inline-flex; align-items: center; }
+.gsa-hub a { text-underline-offset: .22em; }
+.gsa-hub-desks { font-size: .92rem; }
+.gsa-hub-steps { list-style: none; counter-reset: step; margin: 1.5rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr)); gap: 1rem; }
+.gsa-hub-steps li { counter-increment: step; background: #fff; border: 1px solid var(--hub-line); padding: 1.1rem; display: grid; gap: .35rem; }
+.gsa-hub-steps li::before { content: "0" counter(step); font: 500 1.8rem/1 "Cormorant Garamond", Georgia, serif; color: var(--hub-gold); }
+.gsa-hub-chips { list-style: none; margin: 1.25rem 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: .6rem; }
+.gsa-hub-chips a { border: 1px solid var(--hub-line); padding: 0 1rem; background: #fff; text-decoration: none; }
+.gsa-hub-chips a:hover, .gsa-hub-chips a:focus-visible { border-color: var(--hub-gold); background: var(--hub-cream); }
+.gsa-hub-faq details { border-bottom: 1px solid var(--hub-line); }
+.gsa-hub-faq summary { font-weight: 600; padding: .85rem 0; min-height: 44px; box-sizing: border-box; cursor: pointer; }
+.gsa-hub-faq details p { margin: 0 0 1rem; max-width: 70ch; }
+.gsa-hub-cta-band { background: var(--hub-ink); color: #faf8f5; padding: clamp(2.5rem, 6vw, 4rem) 0; border-top: 1px solid var(--hub-gold); }
+.gsa-hub-cta-band .gsa-hub-wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.25rem; }
+.gsa-hub-cta-band h2 { margin: 0 0 .4rem; }
+.gsa-hub-cta-band p { margin: 0; color: #e8e2d8; }
+@media (max-width: 720px) { .gsa-hub-split { grid-template-columns: 1fr; } }
+.gsa-hub-markets { grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); }
+.gsa-hub > .gsa-network-content { padding: 1rem 0 2rem; }
