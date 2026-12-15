@@ -462,3 +462,4 @@
 .gsa-hub > .gsa-network-content { padding: 1rem 0 2rem; }
 .gsa-hub-all { margin-top: 1.5rem; border: 1px solid var(--hub-line); background: #fff; padding: 0 1.25rem 1rem; }
 .gsa-hub-all summary { font-weight: 600; min-height: 44px; display: flex; align-items: center; cursor: pointer; }
+.gsa-hub-all h3 { font-size: 1.4rem; margin: 1rem 0 .25rem; }
