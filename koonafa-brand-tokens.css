@@ -1,0 +1,80 @@
+/* Koonafa brand kit tokens v1.0 — derived from rammyyadav-dot/koonafa /global (Dec 2026). */
+:root{
+  /* Core brand */
+  --kg-brown:#5B3A1E;
+  --kg-gold:#8A6633;
+  --kg-sand:#D4C5B9;
+  /* Surface */
+  --kg-cream:#FAF8F4;
+  --kg-ivory:#F5F1EB;
+  --kg-white:#FFFFFF;
+  --kg-line:#E7DFD5;
+  /* Text */
+  --kg-ink:#1A1A1A;
+  --kg-muted:#666666;
+  /* Dark surface */
+  --kg-obsidian:#141210;
+  --kg-espresso:#241A12;
+  --kg-tan:#D4A373;
+  --kg-tan-light:#F0C595;
+  --kg-footer-text:#E8E8E8;
+  /* Vertical accent */
+  --kg-accent-burgundy:#6B2A22;
+  --kg-accent-olive:#33402F;
+  --kg-accent-slate:#2F3B4A;
+  /* Functional */
+  --kg-focus:#B02A22;
+  --kg-whatsapp:#146846;
+  /* Legacy (home page) */
+  --kg-legacy-red:#D42B2B;
+  --kg-legacy-off:#F5F5F3;
+  --kg-legacy-gray:#E8E8E6;
+  /* Semantic aliases */
+  --kg-color-accent:var(--kg-brown);
+  --kg-color-accent-2:var(--kg-gold);
+  --kg-color-bg:var(--kg-white);
+  --kg-color-bg-tint:var(--kg-cream);
+  --kg-color-bg-tint-2:var(--kg-ivory);
+  --kg-color-text:var(--kg-ink);
+  --kg-color-text-muted:var(--kg-muted);
+  --kg-color-border:var(--kg-line);
+  /* Typography */
+  --kg-font-serif:'Cormorant Garamond',Georgia,serif;
+  --kg-font-sans:'Plus Jakarta Sans',Arial,sans-serif;
+  --kg-fs-h1:clamp(38px,5.4vw,76px);
+  --kg-fs-h2:clamp(28px,3.2vw,44px);
+  --kg-fs-h3:24px;
+  --kg-fs-quote:clamp(24px,2.6vw,36px);
+  --kg-fs-hook:clamp(16px,1.5vw,20px);
+  --kg-fs-lead:17px;
+  --kg-fs-body:16px;
+  --kg-fs-small:14.5px;
+  --kg-fs-kicker:10px;
+  --kg-fs-button:11px;
+  --kg-ls-kicker:.23em;
+  --kg-ls-button:.14em;
+  --kg-ls-nav:.09em;
+  --kg-ls-wordmark:.16em;
+  --kg-lh-tight:1.02;
+  --kg-lh-body:1.85;
+  /* Spacing (recommended 4/8 scale; observed values map to nearest step) */
+  --kg-space-1:4px;--kg-space-2:8px;--kg-space-3:12px;--kg-space-4:16px;--kg-space-5:24px;--kg-space-6:32px;--kg-space-7:48px;--kg-space-8:64px;--kg-space-9:88px;--kg-space-10:104px;
+  --kg-section-pad:clamp(56px,8vw,104px);
+  --kg-gap-two-col:clamp(32px,6vw,88px);
+  /* Layout */
+  --kg-measure-text:740px;
+  --kg-measure-narrow:820px;
+  --kg-measure-footer:1440px;
+  --kg-header-h:90px;
+  --kg-tap-min:48px;
+  /* Shape and depth */
+  --kg-radius:0;
+  --kg-radius-round:50%;
+  --kg-border:1px solid var(--kg-line);
+  --kg-rule-gold:2px solid var(--kg-gold);
+  --kg-shadow-card:0 8px 28px rgba(91,58,30,.07);
+  --kg-shadow-overlay:0 18px 55px rgba(0,0,0,.12);
+  --kg-veil:linear-gradient(180deg,rgba(15,12,9,.25),rgba(15,12,9,.82));
+  /* Breakpoints (recommended; use in @media, not var) */
+  /* 480px  small phone | 760px  tablet | 1000px  desktop */
+}
