@@ -31,6 +31,10 @@
     });
     status.textContent = n + ' matching ' + (n === 1 ? 'option' : 'options');
   }
+  const requested = new URLSearchParams(location.search).get('service');
+  if (requested && Array.from(type.options).some(option => option.value === requested)) {
+    type.value = requested;
+  }
   search.addEventListener('input', update);
   type.addEventListener('change', update);
   update();

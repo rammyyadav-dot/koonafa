@@ -130,5 +130,64 @@ body.about-page:has(.kg-inner-masthead) { padding-top: 0; }
   .kg-inner-masthead .kg-inner-tagline { font-size: 8px; }
 }
 
-/* The India route carries one additional navigation destination. */
-@media(max-width:1500px){.kg-inner-masthead.kg-inner-masthead-india .kg-inner-desktop{display:none}.kg-inner-masthead.kg-inner-masthead-india .kg-inner-mobile{display:block}}
+/* India market navigation: always visible, including the narrow-screen masthead. */
+.kg-inner-masthead .kg-india-nav {
+  border-top: 1px solid #e8e2d8;
+  background: #f8f5ef;
+  color: #50361f;
+}
+.kg-inner-masthead .kg-india-nav-inner {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 clamp(10px, 2vw, 28px);
+  max-width: 1440px;
+  margin: auto;
+  padding: 0 clamp(16px, 3vw, 36px);
+}
+.kg-inner-masthead .kg-india-nav-inner > a,
+.kg-inner-masthead .kg-india-drop > summary {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #50361f;
+  text-decoration: none;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.kg-inner-masthead .kg-india-nav-inner > a:is([aria-current="page"],[data-active-section]) {
+  color: #5b3a1e;
+  box-shadow: inset 0 -3px #b58b55;
+}
+.kg-inner-masthead .kg-india-drop > summary { gap: 7px; list-style: none; }
+.kg-inner-masthead .kg-india-drop > summary::after { content: "▾"; font-size: 12px; }
+.kg-inner-masthead .kg-india-drop[open] > summary::after { content: "▴"; }
+.kg-inner-masthead .kg-india-panel {
+  position: absolute;
+  z-index: 2;
+  top: 100%;
+  right: 0;
+  left: 0;
+  max-height: min(55dvh, 420px);
+  overflow: auto;
+  overscroll-behavior: contain;
+  padding: 12px 20px;
+  border: 1px solid #dedbd6;
+  background: #faf9f7;
+  box-shadow: 0 12px 26px rgba(44, 30, 17, .12);
+}
+.kg-inner-masthead .kg-india-panel ul { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 0 16px; }
+.kg-inner-masthead .kg-india-panel a { display: flex; align-items: center; min-height: 44px; border-bottom: 1px solid #e8e4dd; }
+.kg-inner-masthead .kg-inner-menu-panel { z-index: 3; }
+@media(max-width: 760px) {
+  .kg-inner-masthead .kg-india-nav-inner { gap: 0 14px; }
+  .kg-inner-masthead .kg-india-panel ul { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .kg-inner-masthead .kg-india-panel { padding: 8px 16px; }
+}
+@media(max-width:480px) {
+  .kg-inner-masthead .kg-india-nav-inner { justify-content: space-between; gap: 0 8px; }
+  .kg-inner-masthead .kg-india-nav-inner > a,.kg-inner-masthead .kg-india-drop > summary { font-size: 11px; }
+}

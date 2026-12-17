@@ -1,6 +1,8 @@
 """Build the published assets with a consistent masthead on inner HTML pages."""
 
 from collections import Counter
+from functools import lru_cache
+from urllib.parse import urlencode
 from html import escape
 from html.parser import HTMLParser
 from pathlib import Path
@@ -11,7 +13,7 @@ from urllib.parse import urlsplit
 
 from build_hospitality_marketing import build_hospitality
 from build_koonafa_growth import build_growth
-from build_india_city_events import build_india_events
+from build_india_city_events import build_india_events, load as load_india_events, city_url
 from build_whatsapp_widget import build_whatsapp
 from build_abu_dhabi_events import build_events
 from gsa_india_images import applies_to as is_india_gsa, enrich as enrich_india_gsa
@@ -159,10 +161,42 @@ def link_list(links, current):
     return "".join(items)
 
 
+@lru_cache(maxsize=1)
+def india_event_navigation_data():
+    rows, cities, _ = load_india_events(ROOT)
+    labels = {r["city"]: r["display"] for r in rows}
+    return [(city_url(city), labels[city]) for city in cities], sorted({r["offer"]["group"] for r in rows})
+
+
+def india_navigation(current):
+    city_links, groups = india_event_navigation_data()
+    links = [("/india", "India overview"), ("/india/events/", "Events & MICE"), ("/india/dmc/", "India DMC")]
+    items = []
+    for href, label in links:
+        active = ' aria-current="page"' if url_key(href,current) == url_key(current,current) else ""
+        if href == "/india/events/" and current.startswith(href) and not active:
+            active = ' data-active-section="true"'
+        items.append(f'<a href="{href}"{active}>{escape(label)}</a>')
+    categories = [
+        ("/india/events/?" + urlencode({"service": group}) + "#destinations", group)
+        for group in groups
+    ]
+    return (
+        '<nav class="kg-india-nav" aria-label="India navigation">'
+        '<div class="kg-india-nav-inner">' + "".join(items) +
+        '<details class="kg-india-drop" name="kg-india-navigation"><summary>Destinations</summary>'
+        '<div class="kg-india-panel"><ul>' + link_list(city_links,current) + '</ul></div></details>'
+        '<details class="kg-india-drop" name="kg-india-navigation"><summary>Event services</summary>'
+        '<div class="kg-india-panel"><ul>' + link_list(categories,current) + '</ul></div></details>'
+        '</div></nav>'
+    )
+
+
 def masthead(current):
-    navigation = NAV_LINKS + (("/india/events/", "India Events"),) if current.startswith("/india") else NAV_LINKS
-    links = link_list(navigation, current)
-    regional = " kg-inner-masthead-india" if current.startswith("/india") else ""
+    links = link_list(NAV_LINKS, current)
+    india = current == "/india" or current.startswith("/india/")
+    regional = " kg-inner-masthead-india" if india else ""
+    india_nav = india_navigation(current) if india else ""
     return f'''<div class="kg-inner-masthead{regional}" role="banner">
   <div class="kg-inner-masthead-bar">
     <a class="kg-inner-brand" href="/global" aria-label="Koonafa Global">
@@ -170,11 +204,12 @@ def masthead(current):
       <span class="kg-inner-tagline">Global Hospitality &amp; Tourism<br>Marketing &amp; Representation</span>
     </a>
     <div class="kg-inner-desktop" role="navigation" aria-label="Main navigation"><ul>{links}</ul></div>
-    <details class="kg-inner-mobile">
+    <details class="kg-inner-mobile"{' name="kg-india-navigation"' if india else ''}>
       <summary><span class="kg-inner-menu-icon" aria-hidden="true"></span>Menu</summary>
       <div class="kg-inner-menu-panel" role="navigation" aria-label="Main navigation"><ul>{links}</ul></div>
     </details>
   </div>
+  {india_nav}
 </div>
 '''
 
