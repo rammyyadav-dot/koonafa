@@ -191,3 +191,9 @@ body.about-page:has(.kg-inner-masthead) { padding-top: 0; }
   .kg-inner-masthead .kg-india-nav-inner { justify-content: space-between; gap: 0 8px; }
   .kg-inner-masthead .kg-india-nav-inner > a,.kg-inner-masthead .kg-india-drop > summary { font-size: 11px; }
 }
+
+/* Keep the lengthy global menu from overflowing above the India navigation. */
+@media(max-width:1500px) {
+  .kg-inner-masthead.kg-inner-masthead-india .kg-inner-desktop { display:none; }
+  .kg-inner-masthead.kg-inner-masthead-india .kg-inner-mobile { display:block; }
+}
