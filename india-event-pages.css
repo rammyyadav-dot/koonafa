@@ -52,3 +52,11 @@
 @media(max-width:760px){.kg-event-hero{grid-template-columns:1fr;padding:20px 0 32px}.kg-events h1{max-width:none}.kg-event-hero img{height:260px}.kg-event-grid,.kg-event-filter{grid-template-columns:1fr}.kg-event-sec{padding:30px 0}.kg-event-panel{padding:24px 20px}.kg-event-brief{padding:20px}.kg-event-steps{grid-template-columns:1fr}.kg-event-mobile{display:flex;position:sticky;bottom:0;background:white;border-top:var(--kg-border);padding:8px;gap:8px;z-index:10}.kg-event-mobile a{flex:1}.kg-event-card img{height:200px}}
 @media(prefers-reduced-motion:reduce){.kg-events *{scroll-behavior:auto!important;transition:none!important}}
 .kg-event-panel figure img{display:block;width:100%;height:300px;object-fit:cover}
+
+/* Keep navigation anchors clear of the sticky India market header. */
+.kg-events :is(#destinations,#services,#event-services,#event-enquiry) {
+  scroll-margin-top: 150px;
+}
+@media(max-width:760px) {
+  .kg-events :is(#destinations,#services,#event-services,#event-enquiry) { scroll-margin-top: 190px; }
+}

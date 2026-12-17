@@ -27,6 +27,7 @@ for r in rows:
     html=p.read_text();parsed=Inspect(html);assert parsed.canon==["https://www.koonafa.com"+r["url"]],(r["id"],parsed.canon)
     assert "data-event-enquiry" in html and 'id="event-enquiry"' in html,r["id"]
     assert "/india/events/" in html
+    assert 'aria-label="India navigation"' in html,r["id"]
     if r["reuse"]=="no":
         assert parsed.num_h1==1
         assert 'name="twitter:card"' in html and 'property="og:description"' in html
@@ -42,11 +43,18 @@ for loc in locs:
     p=page(urlsplit(loc).path);assert p.exists(),loc
     assert Inspect(p.read_text()).canon==[loc],loc
 assert "sitemap-india-events.xml" in (OUT/"sitemap-index.xml").read_text()
-assert 'India Events' in (OUT/"india.html").read_text()
+india=(OUT/"india.html").read_text()
+assert 'India Events' in india
+assert 'aria-label="India navigation"' in india
+assert 'Events &amp; MICE' in india and 'Destinations</summary>' in india and 'Event services</summary>' in india
+assert india.count('name="kg-india-navigation"') == 3
+for group in {"Conferences","Corporate Events","Destination Management","Event Management","Exhibitions","MICE & Incentives","Private Celebrations","Production & Launches","Weddings"}:
+    from urllib.parse import urlencode
+    assert "/india/events/?"+urlencode({"service":group})+"#destinations" in india, group
 hub=page("/india/events/").read_text()
 for city in cities:
     route="/india/events/"+city.replace(" ","-")+"/"
-    assert route in hub,city
+    assert route in hub and route in india,city
     h=page(route).read_text()
     for r in rows:
         if r["city"]==city:assert r["url"] in h,r["id"]
