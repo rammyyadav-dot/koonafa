@@ -11,6 +11,7 @@ from urllib.parse import urlsplit
 
 from build_hospitality_marketing import build_hospitality
 from build_koonafa_growth import build_growth
+from build_india_city_events import build_india_events
 from build_whatsapp_widget import build_whatsapp
 from build_abu_dhabi_events import build_events
 from gsa_india_images import applies_to as is_india_gsa, enrich as enrich_india_gsa
@@ -159,8 +160,10 @@ def link_list(links, current):
 
 
 def masthead(current):
-    links = link_list(NAV_LINKS, current)
-    return f'''<div class="kg-inner-masthead" role="banner">
+    navigation = NAV_LINKS + (("/india/events/", "India Events"),) if current.startswith("/india") else NAV_LINKS
+    links = link_list(navigation, current)
+    regional = " kg-inner-masthead-india" if current.startswith("/india") else ""
+    return f'''<div class="kg-inner-masthead{regional}" role="banner">
   <div class="kg-inner-masthead-bar">
     <a class="kg-inner-brand" href="/global" aria-label="Koonafa Global">
       <span class="kg-inner-wordmark">KOONAFA</span>
@@ -246,6 +249,7 @@ def build():
     build_events(ROOT, OUTPUT, transform)
     build_hospitality(ROOT, OUTPUT, transform)
     build_growth(ROOT, OUTPUT, transform)
+    build_india_events(ROOT, OUTPUT, transform)
     build_whatsapp(OUTPUT)
 
 
