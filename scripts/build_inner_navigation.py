@@ -14,6 +14,7 @@ from urllib.parse import urlsplit
 from build_hospitality_marketing import build_hospitality
 from build_koonafa_growth import build_growth
 from build_india_city_events import build_india_events, load as load_india_events, city_url
+from build_uae_market_events import build_uae_market_events, load as load_uae_events, city_url as uae_city_url
 from build_whatsapp_widget import build_whatsapp
 from build_abu_dhabi_events import build_events
 from gsa_india_images import applies_to as is_india_gsa, enrich as enrich_india_gsa
@@ -192,11 +193,37 @@ def india_navigation(current):
     )
 
 
+@lru_cache(maxsize=1)
+def uae_event_navigation_data():
+    rows, cities, _ = load_uae_events(ROOT)
+    labels = {r["city"]: r["display"] for r in rows}
+    return [(uae_city_url(city), labels[city]) for city in cities], sorted({r["offer"]["group"] for r in rows})
+
+
+def uae_navigation(current):
+    city_links, groups = uae_event_navigation_data()
+    hub = "/global/UAE/events/"
+    links = [("/global/UAE/", "UAE overview"), (hub, "Events & MICE"), ("/global/UAE/dubai/services/dmc-tmc/", "UAE DMC"), ("/global/UAE/abu-dhabi/events/", "Abu Dhabi event calendar")]
+    items = []
+    for href, label in links:
+        active = ' aria-current="page"' if url_key(href,current) == url_key(current,current) else ""
+        if href == hub and current.startswith(href) and not active:
+            active = ' data-active-section="true"'
+        items.append(f'<a href="{href}"{active}>{escape(label)}</a>')
+    categories = [(hub + "?" + urlencode({"service": group}) + "#destinations", group) for group in groups]
+    return ('<nav class="kg-india-nav" aria-label="UAE navigation"><div class="kg-india-nav-inner">' + "".join(items) +
+        '<details class="kg-india-drop" name="kg-india-navigation"><summary>Destinations</summary>'
+        '<div class="kg-india-panel"><ul>' + link_list(city_links,current) + '</ul></div></details>'
+        '<details class="kg-india-drop" name="kg-india-navigation"><summary>Event services</summary>'
+        '<div class="kg-india-panel"><ul>' + link_list(categories,current) + '</ul></div></details></div></nav>')
+
+
 def masthead(current):
     links = link_list(NAV_LINKS, current)
     india = current == "/india" or current.startswith("/india/")
-    regional = " kg-inner-masthead-india" if india else ""
-    india_nav = india_navigation(current) if india else ""
+    uae = current.startswith("/global/UAE/")
+    regional = " kg-inner-masthead-india" if india or uae else ""
+    india_nav = india_navigation(current) if india else uae_navigation(current) if uae else ""
     return f'''<div class="kg-inner-masthead{regional}" role="banner">
   <div class="kg-inner-masthead-bar">
     <a class="kg-inner-brand" href="/global" aria-label="Koonafa Global">
@@ -204,7 +231,7 @@ def masthead(current):
       <span class="kg-inner-tagline">Global Hospitality &amp; Tourism<br>Marketing &amp; Representation</span>
     </a>
     <div class="kg-inner-desktop" role="navigation" aria-label="Main navigation"><ul>{links}</ul></div>
-    <details class="kg-inner-mobile"{' name="kg-india-navigation"' if india else ''}>
+    <details class="kg-inner-mobile"{' name="kg-india-navigation"' if india or uae else ''}>
       <summary><span class="kg-inner-menu-icon" aria-hidden="true"></span>Menu</summary>
       <div class="kg-inner-menu-panel" role="navigation" aria-label="Main navigation"><ul>{links}</ul></div>
     </details>
@@ -285,6 +312,7 @@ def build():
     build_hospitality(ROOT, OUTPUT, transform)
     build_growth(ROOT, OUTPUT, transform)
     build_india_events(ROOT, OUTPUT, transform)
+    build_uae_market_events(ROOT, OUTPUT, transform)
     build_whatsapp(OUTPUT)
 
 
