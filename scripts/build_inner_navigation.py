@@ -10,6 +10,7 @@ import subprocess
 from urllib.parse import urlsplit
 
 from build_hospitality_marketing import build_hospitality
+from build_koonafa_growth import build_growth
 from build_whatsapp_widget import build_whatsapp
 from build_abu_dhabi_events import build_events
 from gsa_india_images import applies_to as is_india_gsa, enrich as enrich_india_gsa
@@ -23,6 +24,7 @@ NAV_LINKS = (
     ("/", "Home"),
     ("/About", "About"),
     ("/global#sectors", "Sectors"),
+    ("/hospitality-marketing/", "Marketing Services"),
     ("/global/destination-marketing/", "Destination Marketing"),
     ("/global/hotel-distribution/#service-menu", "Revenue & Distribution"),
     ("/global", "Global"),
@@ -243,6 +245,7 @@ def build():
     print("Navigation build:", dict(counts))
     build_events(ROOT, OUTPUT, transform)
     build_hospitality(ROOT, OUTPUT, transform)
+    build_growth(ROOT, OUTPUT, transform)
     build_whatsapp(OUTPUT)
 
 
