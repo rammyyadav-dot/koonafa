@@ -27,6 +27,21 @@
       const visible = (!term || card.dataset.search.toLowerCase().includes(term)) &&
         (!type.value || card.dataset.group.split('|').includes(type.value));
       card.hidden = !visible;
+      // Carry the chosen event service into the next destination collection.
+      if (location.pathname.replace(/\/$/, '') === '/india/events') {
+        const link = card.querySelector('a');
+        if (link) {
+          const dest = new URL(link.href);
+          if (type.value) {
+            dest.searchParams.set('service', type.value);
+            dest.hash = 'event-services';
+          } else {
+            dest.searchParams.delete('service');
+            dest.hash = '';
+          }
+          link.href = dest.pathname + dest.search + dest.hash;
+        }
+      }
       if (visible) n++;
     });
     status.textContent = n + ' matching ' + (n === 1 ? 'option' : 'options');
