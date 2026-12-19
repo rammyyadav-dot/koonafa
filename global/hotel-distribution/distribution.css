@@ -56,3 +56,16 @@ aside.related { align-self: start; background: var(--soft); padding: 1rem 1.25re
 .distribution-services li a { display: grid; gap: .2rem; align-content: start; min-height: 5.25rem; padding: .8rem 1rem; text-decoration: none; }
 .distribution-services li a:hover strong { text-decoration: underline; }
 .distribution-services span { font-size: .9rem; }
+
+/* Hub page: answer block, process, section intros, FAQ */
+.hub-intro { padding-block: 2rem 0.5rem; }
+.hub-intro p { max-width: 72ch; }
+.hub-intro .updated { font-size: .875rem; color: #575757; }
+.section-intro { margin: -.25rem 0 .9rem; max-width: 72ch; color: #3d3d3d; }
+.approach ol { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); gap: 1rem; padding: 0; list-style: none; counter-reset: step; }
+.approach li { counter-increment: step; padding: 1rem; background: var(--soft); }
+.approach li::before { content: counter(step); display: block; font-weight: 800; font-size: 1.5rem; color: var(--accent); }
+.hub-faq details { border-bottom: 1px solid var(--line); padding-block: .25rem; }
+.hub-faq summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; font-weight: 700; }
+.hub-faq summary:focus-visible { outline: 3px solid #926835; outline-offset: 3px; }
+.hub-faq details p { margin-top: 0; max-width: 72ch; }

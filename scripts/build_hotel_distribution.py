@@ -69,7 +69,7 @@ def link(label, url):
 def items(links):
     return "".join(f"<li>{link(label, url)}</li>" for label, url in links)
 
-def page(title, h1, tagline, description, path, group, body, cta, interactive=False):
+def page(title, h1, tagline, description, path, group, body, cta, interactive=False, seo_title=None, extra_graph=(), inquiry=None):
     image = f"{HUB}media/{GROUPS[group][1]}"
     canonical = BASE + path
     group_name = GROUPS[group][0]
@@ -90,12 +90,14 @@ def page(title, h1, tagline, description, path, group, body, cta, interactive=Fa
              ]},
         ],
     }
+    structured["@graph"].extend(extra_graph)
     trails = items(breadcrumb[:-1]) + f'<li aria-current="page">{escape(breadcrumb[-1][0])}</li>'
     h1 = escape(h1)
     description = escape(description, quote=True)
     submit_text = "Hello Koonafa Global, I would like to discuss " + title + "."
     whatsapp = f"https://wa.me/919172712982?text={quote(submit_text)}"
     mail = f"mailto:Hello@koonafa.com?subject={quote(title)}"
+    inq_title, inq_copy = inquiry or ("Discuss your distribution brief", "Share your property type, target markets and the booking channels you want to review.")
     conversion_script = f'<script defer src="{HUB}conversion.js"></script>\n' if interactive else ""
     # The photographs are editorial illustrations for hotel distribution, so the hero is decorative.
     return f"""<!doctype html>
@@ -104,13 +106,13 @@ def page(title, h1, tagline, description, path, group, body, cta, interactive=Fa
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{escape(title)} | Koonafa</title>
+  <title>{escape(seo_title or title + " | Koonafa")}</title>
   <meta name="description" content="{description}">
   <meta name="robots" content="index,follow,max-image-preview:large">
   <link rel="canonical" href="{canonical}">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Koonafa Global">
-  <meta property="og:title" content="{escape(title, quote=True)} | Koonafa">
+  <meta property="og:title" content="{escape(seo_title or title + " | Koonafa", quote=True)}">
   <meta property="og:description" content="{description}">
   <meta property="og:url" content="{canonical}">
   <meta property="og:image" content="{BASE}{image}-900.webp">
@@ -145,8 +147,8 @@ def page(title, h1, tagline, description, path, group, body, cta, interactive=Fa
     {body}
     <section class="inquiry" id="contact" aria-labelledby="contact-heading">
       <div class="wrap">
-        <h2 id="contact-heading">Discuss your distribution brief</h2>
-        <p>Share your property type, target markets and the booking channels you want to review.</p>
+        <h2 id="contact-heading">{escape(inq_title)}</h2>
+        <p>{escape(inq_copy)}</p>
         <div class="actions"><a class="button dark" href="{whatsapp}">Ask Koonafa on WhatsApp</a><a class="button" href="{mail}">Email Koonafa</a></div>
       </div>
     </section>
@@ -275,40 +277,92 @@ for row in ROWS:
     grouped[row["section"]].append(row)
 for row in ROWS:
     write(ROOT / route(row).strip("/") / "index.html", render_topic(row, grouped))
-directory = "".join(
-    f'<section id="{group}" aria-labelledby="{group}-title"><h2 id="{group}-title">{escape(label)}</h2><ul>' +
-    items([(r["title"], route(r)) for r in grouped[group]]) + "</ul></section>"
-    for group, (label, _) in GROUPS.items()
-)
 SERVICE_MENU = [
-    ("Revenue Management", "Review rate decisions and net revenue by stay date", 260, ""),
-    ("OTA Management", "Review listings, availability and channel economics", 2, ""),
-    ("OTA Ads", "Evaluate sponsored OTA placements and acquisition cost", 2, "#ota-ads"),
-    ("Express Setup", "Prepare and verify new property listings", 2, "#express-setup"),
-    ("Channel Manager", "Compare room inventory and rate connectivity", 1, ""),
-    ("Booking Engine", "Review direct website reservations and checkout", 324, ""),
-    ("Sales Support", "Structure account outreach and enquiry follow-up", 360, "#sales-support"),
-    ("Hotel Audit", "Request a first review of OTA listings and rates", 2, "#audit"),
-    ("Hotel Consultancy", "Scope an opening, turnaround or distribution brief", 360, "#consultancy"),
+    ("Revenue Management", "Set rates by stay date and measure net revenue after commission, not just room rate", 260, ""),
+    ("OTA Management", "Fix listings, content, availability and promotions on Booking.com, Expedia, Agoda and more", 2, ""),
+    ("OTA Ads", "Decide when sponsored placements pay back against their acquisition cost", 2, "#ota-ads"),
+    ("Express Setup", "Launch a new property on the right OTAs with verified rates, photos and policies", 2, "#express-setup"),
+    ("Channel Manager", "Choose and connect the system that keeps inventory and rates in sync across channels", 1, ""),
+    ("Booking Engine", "Convert more direct website visitors and reduce dependence on OTA commission", 324, ""),
+    ("Sales Support", "Build corporate, travel agent and group account outreach with clear enquiry follow-up", 360, "#sales-support"),
+    ("Hotel Audit", "Get a free first review of your OTA listings, rates and channel mix", 2, "#audit"),
+    ("Hotel Consultancy", "Plan a pre-opening, turnaround or distribution reset with a clear channel roadmap", 360, "#consultancy"),
+]
+GROUP_INTROS = {
+    "services": "Managed support for OTA listings, rate strategy and channel economics.",
+    "technology": "Channel manager, PMS and booking engine guidance, from demo checklists to pricing and integrations.",
+    "sales-channels": "How each OTA, GDS, metasearch and wholesale channel connects and where it fits your mix.",
+    "platforms": "Independent evaluation guides for individual channel manager and connectivity platforms.",
+    "guides": "Plain-language explainers on how OTA bookings, distribution channels and channel managers work.",
+}
+HUB_FAQ = [
+    ("What is hotel distribution?",
+     "Hotel distribution is how a hotel makes its rooms available to guests: through online travel agencies (OTAs) such as Booking.com, Expedia and Agoda, global distribution systems (GDS) used by travel agents and corporate buyers, metasearch such as Google Hotel Ads and Trivago, wholesale and B2B partners, and the hotel's own website and booking engine. Good distribution puts the right rate in front of the right guest at the lowest sustainable cost."),
+    ("What does a hotel distribution management service do?",
+     "It audits where your bookings come from, fixes listing content and rate parity issues, sets rate and availability rules by channel and stay date, connects your property system to a channel manager, and reports net revenue after commission, discounts and cancellations. Koonafa covers OTA management, revenue management, channel manager selection, booking engine review and trade sales support."),
+    ("Do I need a channel manager?",
+     "Most hotels selling on more than one OTA do. A channel manager updates rates and availability on every connected channel from one place, which reduces overbookings and manual re-keying. What matters is how it connects to your PMS and booking engine, which channels it supports and how quickly a failed update is flagged. Our channel manager guides and demo checklist help you compare options on those points."),
+    ("How can a hotel reduce its dependence on OTA commission?",
+     "Start by ranking channels by stayed room revenue after commission, hotel-funded discounts and cancellations, not by booking volume. Then strengthen the direct booking engine and rate offer, build corporate, agent and group accounts, and use OTAs for reach rather than as the only source of demand. Koonafa's OTA audit and booking engine reviews are built around this net-revenue view."),
+    ("What does Koonafa's free hotel audit include?",
+     "It is a first review of your OTA listings and rates. Share your property name, market and priority, and Koonafa reviews how the property appears and prices across the channels you sell on, then suggests where to start. Redact guest details; none are needed."),
+    ("Which hotels and markets does Koonafa support?",
+     "Koonafa supports independent hotels, resorts, boutique properties and small groups, with regional pages for India, the UAE and Abu Dhabi, plus global distribution guidance. Its operations are anchored in a Dubai hub for the Middle East and GCC and a regional operations and technology centre for South Asia and Asia-Pacific."),
+    ("How do I get started?",
+     "Tell Koonafa your property type, target source markets and the booking channels you want reviewed, by WhatsApp or email. You will get a recommended starting point, whether that is an OTA audit, a channel manager shortlist or a revenue and rate review."),
 ]
 service_menu = "".join(
     f'<li><a href="{route(by_id[row_id]) + fragment}">'
     f'<strong>{escape(label)}</strong><span>{escape(copy)}</span></a></li>'
     for label, copy, row_id, fragment in SERVICE_MENU
 )
-hub_body = f"""<div class="wrap directory" id="topics">
+directory = "".join(
+    f'<section id="{group}" aria-labelledby="{group}-title"><h2 id="{group}-title">{escape(label)}</h2>'
+    f'<p class="section-intro">{escape(GROUP_INTROS[group])}</p><ul>' +
+    items([(r["title"], route(r)) for r in grouped[group]]) + "</ul></section>"
+    for group, (label, _) in GROUPS.items()
+)
+faq_html = "".join(f"<details><summary>{escape(q)}</summary><p>{escape(a)}</p></details>" for q, a in HUB_FAQ)
+hub_body = f"""<section class="hub-intro wrap" aria-labelledby="what-title">
+      <h2 id="what-title">Hotel distribution management, built around net revenue</h2>
+      <p><strong>Koonafa helps hotels sell more rooms at a lower cost of acquisition.</strong> We review and manage OTA listings, rate and revenue strategy, channel manager and booking engine connectivity, and trade sales, so that every channel earns its place by what it contributes after commission, discounts and cancellations.</p>
+      <p>Hotel distribution covers every route a guest can take to book your room: OTAs, GDS, metasearch, wholesalers and your own website. Koonafa works across all of them for independent hotels, resorts and small groups in India, the UAE and international markets.</p>
+      <p class="updated">Last reviewed December 2026</p>
+    </section>
+    <div class="wrap directory" id="topics">
     <section class="distribution-services" id="service-menu" aria-labelledby="service-menu-title">
       <h2 id="service-menu-title">Revenue &amp; Distribution services</h2>
       <nav aria-label="Revenue and Distribution services"><ul>{service_menu}</ul></nav>
     </section>
+    <section aria-labelledby="approach-title" class="approach"><h2 id="approach-title">How Koonafa works with your property</h2>
+      <ol>
+        <li><strong>Audit.</strong> Review listings, rates, availability, cancellation terms and where bookings currently come from.</li>
+        <li><strong>Fix.</strong> Correct content, parity gaps and rate plans on the channels that matter most to your source markets.</li>
+        <li><strong>Connect.</strong> Select or tune the channel manager, PMS and booking engine so inventory and rates stay in sync.</li>
+        <li><strong>Measure.</strong> Report channel performance by net revenue and agree the next change to test.</li>
+      </ol>
+    </section>
     <nav aria-label="Browse distribution topics"><ul>{items([(label, f"#{group}") for group, (label, _) in GROUPS.items()])}</ul></nav>
     {directory}
-    <section aria-labelledby="regional-title"><h2 id="regional-title">Regional support</h2><ul>{items(REGIONAL)}</ul></section>
+    <section aria-labelledby="regional-title"><h2 id="regional-title">Regional support</h2><p class="section-intro">Local OTA, channel and revenue management for Koonafa's core hotel markets.</p><ul>{items(REGIONAL)}</ul></section>
+    <section class="hub-faq" id="faq" aria-labelledby="faq-title"><h2 id="faq-title">Hotel distribution: frequently asked questions</h2>{faq_html}</section>
 </div>"""
-write(SITE / "index.html", page("Hotel Distribution", "Hotel Distribution",
-     "Manage OTA sales, connectivity and channel costs",
-     "Explore OTA management, hotel channel managers, vendor evaluation, GDS, trade distribution and direct bookings.",
-     HUB, "services", hub_body, '<a class="button" href="#topics">Explore distribution topics</a>'))
+HUB_GRAPH = [
+    {"@type": "FAQPage", "@id": BASE + HUB + "#faq",
+     "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in HUB_FAQ]},
+    {"@type": "Service", "@id": BASE + HUB + "#service", "name": "Hotel distribution management",
+     "serviceType": "Hotel distribution, OTA management and revenue management",
+     "description": "OTA management, revenue management, channel manager selection, booking engine review and trade sales support for hotels.",
+     "provider": {"@type": "Organization", "name": "Koonafa Global", "url": BASE + "/global"},
+     "areaServed": ["India", "United Arab Emirates", "Middle East", "South Asia", "Worldwide"],
+     "audience": {"@type": "Audience", "audienceType": "Independent hotels, resorts and hotel groups"}},
+]
+write(SITE / "index.html", page("Hotel Distribution", "Hotel Distribution Management for OTA, GDS and Direct Bookings",
+     "Grow net revenue by managing OTA listings, rates, channel connectivity and direct booking in one distribution strategy.",
+     "Hotel distribution services: OTA management, revenue strategy, channel manager selection, GDS and direct booking. Request a free OTA and rate audit.",
+     HUB, "services", hub_body, '<a class="button" href="#service-menu">See our services</a><a class="button" href="' + route(by_id[2]) + '#audit">Get a free audit</a>',
+     seo_title="Hotel Distribution & OTA Management Services | Koonafa", extra_graph=HUB_GRAPH,
+     inquiry=("Get your free OTA and rate audit", "Tell us your property type, target markets and the booking channels you want reviewed. Koonafa will recommend where to start.")))
 sitemap = '\n'.join(f'  <url><loc>{xml_escape(BASE + path)}</loc></url>' for path in [HUB, *map(route, ROWS)])
 write(ROOT / "sitemap-hotel-distribution.xml",
       f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{sitemap}\n</urlset>\n')
