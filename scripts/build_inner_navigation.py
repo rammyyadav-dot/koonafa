@@ -171,7 +171,7 @@ def india_event_navigation_data():
 
 def india_navigation(current):
     city_links, groups = india_event_navigation_data()
-    links = [("/india", "India overview"), ("/india/events/", "Events & MICE"), ("/india/dmc/", "India DMC")]
+    links = [("/india", "India overview"), ("/india/events/", "Events & MICE"), ("/india/dmc/", "India DMC"), ("/india/representation-package/", "Representation package · $250/mo")]
     items = []
     for href, label in links:
         active = ' aria-current="page"' if url_key(href,current) == url_key(current,current) else ""
