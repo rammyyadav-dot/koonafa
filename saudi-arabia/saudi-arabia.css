@@ -1,0 +1,7 @@
+/* Saudi Arabia hub additions on top of india/india.css (shared hub design). */
+.saudi-arabia-page .saudi-arabia-credit{position:absolute;right:16px;bottom:8px;margin:0;font-size:.7rem;color:var(--india-muted)}
+.saudi-arabia-page .saudi-arabia-credit a{color:inherit}
+.saudi-arabia-page .hero{position:relative}
+.saudi-arabia-page .saudi-arabia-points{margin:0 0 1.5rem;padding-left:1.2rem;display:grid;gap:.5rem}
+@media(max-width:720px){.saudi-arabia-page .saudi-arabia-credit{position:static;padding:0 36px 8px}}
+.saudi-arabia-page .hero-photo{object-position:50% 4%}
