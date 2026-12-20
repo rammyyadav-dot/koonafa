@@ -1,0 +1,6 @@
+/* Oman hub additions on top of india/india.css (shared hub design). */
+.oman-page .oman-credit{position:absolute;right:16px;bottom:8px;margin:0;font-size:.7rem;color:var(--india-muted)}
+.oman-page .oman-credit a{color:inherit}
+.oman-page .hero{position:relative}
+.oman-page .oman-points{margin:0 0 1.5rem;padding-left:1.2rem;display:grid;gap:.5rem}
+@media(max-width:720px){.oman-page .oman-credit{position:static;padding:0 36px 8px}}

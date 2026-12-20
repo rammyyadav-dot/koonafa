@@ -104,7 +104,7 @@ MARKETS = [
             ("Family-first product", "Spacious family rooms, privacy, halal dining and kid-friendly activities resonate strongly."),
             ("Arabic and English", "Arabic-friendly collateral and prompt, courteous follow-up improve response."),
         ],
-        "links": [("Oman GSA hub", "/gsa/oman/"), ("Muscat GSA", "/gsa/oman/muscat/"), ("GCC tourism board representation", "/global/UAE/tourism-board-representation-gcc/")],
+        "links": [("Oman hotel marketing hub", "/oman"), ("Oman GSA hub", "/gsa/oman/"), ("Muscat GSA", "/gsa/oman/muscat/"), ("GCC tourism board representation", "/global/UAE/tourism-board-representation-gcc/")],
     },
     {
         "slug": "qatar", "name": "Qatar", "iso": "QA", "type": "Country", "img": None,

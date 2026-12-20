@@ -224,7 +224,7 @@ def gulf_navigation(current):
                ("/global/gulf-representation/kuwait/", "Kuwait"), ("/global/gulf-representation/bahrain/", "Bahrain")]
     items = "".join(f'<a href="{href}"{" aria-current=\"page\"" if url_key(href, current) == url_key(current, current) else ""}>{escape(label)}</a>' for href, label in markets)
     return ('<nav class="kg-india-nav" aria-label="Gulf representation navigation"><div class="kg-india-nav-inner">' + items +
-            '<a href="/qatar">Qatar hotel hub</a><a href="/global/UAE/">UAE hospitality hub</a><a href="/india/representation-package/">India package</a></div></nav>')
+            '<a href="/oman">Oman hotel hub</a><a href="/qatar">Qatar hotel hub</a><a href="/global/UAE/">UAE hospitality hub</a><a href="/india/representation-package/">India package</a></div></nav>')
 
 
 def qatar_navigation(current):
@@ -238,14 +238,26 @@ def qatar_navigation(current):
     return '<nav class="kg-india-nav" aria-label="Qatar navigation"><div class="kg-india-nav-inner">' + items + '</div></nav>'
 
 
+def oman_navigation(current):
+    links = [("/oman", "Oman overview"), ("/oman/representation/", "Sales & representation"), ("/oman/digital-marketing/", "Digital marketing"),
+             ("/oman/revenue-distribution/", "Revenue & distribution"), ("/oman/guides/", "Guides"), ("/oman/destinations/", "Destinations"),
+             ("/global/gulf-representation/oman/", "Representation package · $350/mo")]
+    items = "".join(
+        f'<a href="{href}"' + (' aria-current="page"' if url_key(href, current) == url_key(current, current)
+        else ' data-active-section="true"' if href != "/oman" and current.startswith(href) else "") + f'>{escape(label)}</a>'
+        for href, label in links)
+    return '<nav class="kg-india-nav" aria-label="Oman navigation"><div class="kg-india-nav-inner">' + items + '</div></nav>'
+
+
 def masthead(current):
     links = link_list(NAV_LINKS, current)
     india = current == "/india" or current.startswith("/india/")
     uae = current.startswith("/global/UAE/")
     gulf = current.startswith("/global/gulf-representation")
     qatar = current == "/qatar" or current.startswith("/qatar/")
-    regional = " kg-inner-masthead-india" if india or uae or gulf or qatar else ""
-    india_nav = india_navigation(current) if india else uae_navigation(current) if uae else gulf_navigation(current) if gulf else qatar_navigation(current) if qatar else ""
+    oman = current == "/oman" or current.startswith("/oman/")
+    regional = " kg-inner-masthead-india" if india or uae or gulf or qatar or oman else ""
+    india_nav = india_navigation(current) if india else uae_navigation(current) if uae else gulf_navigation(current) if gulf else qatar_navigation(current) if qatar else oman_navigation(current) if oman else ""
     return f'''<div class="kg-inner-masthead{regional}" role="banner">
   <div class="kg-inner-masthead-bar">
     <a class="kg-inner-brand" href="/global" aria-label="Koonafa Global">
@@ -253,7 +265,7 @@ def masthead(current):
       <span class="kg-inner-tagline">Global Hospitality &amp; Tourism<br>Marketing &amp; Representation</span>
     </a>
     <div class="kg-inner-desktop" role="navigation" aria-label="Main navigation"><ul>{links}</ul></div>
-    <details class="kg-inner-mobile"{' name="kg-india-navigation"' if india or uae or gulf or qatar else ''}>
+    <details class="kg-inner-mobile"{' name="kg-india-navigation"' if india or uae or gulf or qatar or oman else ''}>
       <summary><span class="kg-inner-menu-icon" aria-hidden="true"></span>Menu</summary>
       <div class="kg-inner-menu-panel" role="navigation" aria-label="Main navigation"><ul>{links}</ul></div>
     </details>
