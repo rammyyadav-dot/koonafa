@@ -351,7 +351,7 @@ def hub_sections(page, pages):
       <p>{escape(page.body)}</p>
     </div>
     <div class="market-focus india-pillars">{cards(pillars)}</div>
-    <p><a class="btn btn-gold" href="{TRADE_HUB}">Explore tourism &amp; trade support</a></p>
+    <p><a class="btn btn-gold" href="{TRADE_HUB}">Explore tourism &amp; trade support</a> <a class="btn btn-light" href="/india/representation-package/">India representation package from $250/month</a></p>
   </div>
 </section>
 {service_directory()}
