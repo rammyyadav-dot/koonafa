@@ -160,7 +160,7 @@ MARKETS = [
             ("Compliance matters", "Buyers expect clear licensing, contracting and payment terms and responsive, accountable partners."),
             ("Arabic-first communication", "Arabic collateral and Arabic-speaking contacts materially improve engagement."),
         ],
-        "links": [("Saudi Arabia GSA hub", "/gsa/saudi-arabia/"), ("Riyadh GSA", "/gsa/saudi-arabia/riyadh/"), ("Jeddah GSA", "/gsa/saudi-arabia/jeddah/")],
+        "links": [("Saudi Arabia hotel marketing hub", "/saudi-arabia"), ("Saudi Arabia GSA hub", "/gsa/saudi-arabia/"), ("Riyadh GSA", "/gsa/saudi-arabia/riyadh/"), ("Jeddah GSA", "/gsa/saudi-arabia/jeddah/")],
     },
     {
         "slug": "kuwait", "name": "Kuwait", "iso": "KW", "type": "Country", "img": None,
