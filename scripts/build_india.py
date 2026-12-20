@@ -39,9 +39,23 @@ HUB_FAQ = (
      'A representation brief can include identifying trade and corporate buyers, introducing the property, '
      'training partner sellers and following up on proposals. The hotel and Koonafa agree the territory, '
      'decision rights and reporting before work starts.'),
-    ('Can an overseas hotel use the India market hub?',
-     'Yes. International hotels can start with the India launch guide to assess feeder cities, '
-     'air access and travel trade requirements before planning an outbound partner programme.'),
+    ('Who is Koonafa\u2019s India hotel service for?',
+     'Independent hotels, resorts and small groups in India that want more trade, corporate or direct demand, '
+     'and overseas hotels that want to reach Indian travellers. It suits teams without a full in-house sales, '
+     'marketing or revenue function, and teams that want a specialist partner alongside existing staff.'),
+    ('How does an overseas hotel enter the Indian market?',
+     'Start with the India launch guide to assess feeder cities, air access and travel trade requirements. '
+     'Then define a trade-ready offer, shortlist outbound agency and corporate partners, and plan sales visits '
+     'or partner training. City guides cover Delhi NCR, Mumbai, Bengaluru, Goa, Jaipur, Kolkata and Gurugram.'),
+    ('What is the difference between representation, marketing and revenue management?',
+     'Representation puts your hotel in front of trade and corporate buyers. Hospitality marketing builds '
+     'demand and direct bookings through search, content and campaigns. Revenue and distribution management '
+     'sets rates and manages OTA and channel performance so each booking is profitable. Most hotels need a '
+     'mix, and a first review shows which one to start with.'),
+    ('Can Koonafa help reduce dependence on OTAs?',
+     'Yes. The revenue and distribution service reviews OTA listings, rates and commission economics, and '
+     'compares channels by stayed revenue. It is combined with trade, corporate and direct booking work so '
+     'that demand does not rely on one channel.'),
     ('What should I include in a hotel marketing enquiry?',
      'Share your property website, target guests and source markets, priority stay dates, current booking '
      'channels and the commercial objective. Include any constraints on room stock or offer approvals.'),
@@ -344,7 +358,16 @@ def hub_sections(page, pages):
                 for n in FEATURED]
     faq = '\n'.join(f'<details><summary>{escape(question)}</summary><p>{escape(answer)}</p></details>'
                     for question, answer in HUB_FAQ)
-    return f'''<section class="section" id="explore">
+    return f'''<section class="section" id="overview">
+  <div class="wrap">
+    <div class="section-intro">
+      <h2 class="heading">Hotel sales, marketing and distribution for the Indian market</h2>
+      <p><strong>Koonafa helps hotels grow bookings in India.</strong> We combine trade and corporate representation, digital marketing for direct demand, and OTA and revenue management, so that each channel is judged by the revenue it contributes after commission and cancellations.</p>
+      <p>We work with independent hotels, resorts and small groups in India, and with overseas hotels building demand from Indian travellers. Our regional operations and technology centre supports South Asia, with city guides for Delhi NCR, Mumbai, Bengaluru, Goa, Jaipur, Kolkata and Gurugram.</p>
+    </div>
+  </div>
+</section>
+<section class="section" id="explore">
   <div class="wrap">
     <div class="section-intro">
       <h2 class="heading">{escape(page.heading)}</h2>
@@ -359,12 +382,13 @@ def hub_sections(page, pages):
 <section class="section" id="featured">
   <div class="wrap">
     <h2 class="heading">Featured guides and services</h2>
+    <p>The most-read starting points for hotels planning India sales, marketing or distribution.</p>
     <div class="market-focus">{cards(featured)}</div>
   </div>
 </section>
 <section class="section cream" id="questions">
   <div class="wrap">
-    <h2 class="heading">Questions about India representation</h2>
+    <h2 class="heading">Hotel sales, marketing and distribution in India: common questions</h2>
     <div class="india-faq">{faq}</div>
   </div>
 </section>'''
