@@ -188,7 +188,7 @@ MARKETS = [
             ("Short decision chains", "Owner-led agencies decide quickly once trust exists, so prompt, accurate quotes win."),
             ("Arabic and English", "Bilingual materials and attentive follow-up reflect respect for the buyer."),
         ],
-        "links": [("GCC tourism board representation", "/global/UAE/tourism-board-representation-gcc/"), ("DMC representation, Middle East", "/global/UAE/dmc-representation-middle-east/"), ("UAE hub", "/global/UAE/")],
+        "links": [("Kuwait hotel marketing hub", "/kuwait"), ("GCC tourism board representation", "/global/UAE/tourism-board-representation-gcc/"), ("DMC representation, Middle East", "/global/UAE/dmc-representation-middle-east/"), ("UAE hub", "/global/UAE/")],
     },
     {
         "slug": "bahrain", "name": "Bahrain", "iso": "BH", "type": "Country", "img": None,
