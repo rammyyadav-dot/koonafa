@@ -132,7 +132,7 @@ MARKETS = [
             ("A compact, connected trade", "Reputation travels fast. A strong first impression with a few key buyers opens many doors."),
             ("Hub connectivity", "Doha's aviation links make combination itineraries and stopovers a natural selling angle."),
         ],
-        "links": [("Qatar GSA hub", "/gsa/qatar/"), ("Doha GSA", "/gsa/qatar/doha/"), ("GCC tourism board representation", "/global/UAE/tourism-board-representation-gcc/")],
+        "links": [("Qatar hotel marketing hub", "/qatar"), ("Qatar GSA hub", "/gsa/qatar/"), ("Doha GSA", "/gsa/qatar/doha/"), ("GCC tourism board representation", "/global/UAE/tourism-board-representation-gcc/")],
     },
     {
         "slug": "saudi-arabia", "name": "Saudi Arabia", "iso": "SA", "type": "Country", "img": None,
