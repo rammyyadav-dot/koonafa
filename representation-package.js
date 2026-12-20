@@ -15,7 +15,7 @@
     const data = new FormData(form);
     const list = name => data.getAll(name).join(', ') || 'Not specified';
     const message = [
-      'Hi Koonafa Global, I would like to discuss the India representation package ($250 per month).',
+      'Hi Koonafa Global, I would like to discuss ' + (form.dataset.package || 'the representation package') + ' (' + (form.dataset.price || 'pricing to be confirmed') + ').',
       'Name: ' + data.get('name'),
       'Role: ' + (data.get('role') || 'Not specified'),
       'Company: ' + data.get('company'),
