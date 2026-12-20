@@ -364,14 +364,15 @@
   color: var(--india-ink);
 }
 
+/* The shared contact strip (contact-strip.css) makes these sections dark with light text,
+   so the inner box must stay transparent. A white card made the heading invisible. */
 .india-page .callout-inner,
 .india-page .trade-contact-inner {
   gap: 1.25rem;
-  padding: clamp(1.25rem, 4vw, 2.5rem);
-  border: 1px solid var(--india-rule);
-  border-top: 2px solid var(--india-gold);
-  background: white;
-  box-shadow: var(--india-shadow);
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
 }
 
 .india-page .callout p,
