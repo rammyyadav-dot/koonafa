@@ -224,7 +224,7 @@ def gulf_navigation(current):
                ("/global/gulf-representation/kuwait/", "Kuwait"), ("/global/gulf-representation/bahrain/", "Bahrain")]
     items = "".join(f'<a href="{href}"{" aria-current=\"page\"" if url_key(href, current) == url_key(current, current) else ""}>{escape(label)}</a>' for href, label in markets)
     return ('<nav class="kg-india-nav" aria-label="Gulf representation navigation"><div class="kg-india-nav-inner">' + items +
-            '<a href="/oman">Oman hotel hub</a><a href="/saudi-arabia">Saudi Arabia hotel hub</a><a href="/qatar">Qatar hotel hub</a><a href="/global/UAE/">UAE hospitality hub</a><a href="/india/representation-package/">India package</a></div></nav>')
+            '<a href="/oman">Oman hotel hub</a><a href="/saudi-arabia">Saudi Arabia hotel hub</a><a href="/kuwait">Kuwait hotel hub</a><a href="/qatar">Qatar hotel hub</a><a href="/global/UAE/">UAE hospitality hub</a><a href="/india/representation-package/">India package</a></div></nav>')
 
 
 def qatar_navigation(current):
@@ -260,6 +260,17 @@ def saudi_navigation(current):
     return '<nav class="kg-india-nav" aria-label="Saudi Arabia navigation"><div class="kg-india-nav-inner">' + items + '</div></nav>'
 
 
+def kuwait_navigation(current):
+    links = [("/kuwait", "Kuwait overview"), ("/kuwait/representation/", "Sales & representation"), ("/kuwait/digital-marketing/", "Digital marketing"),
+             ("/kuwait/revenue-distribution/", "Revenue & distribution"), ("/kuwait/guides/", "Guides"), ("/kuwait/destinations/", "Destinations"),
+             ("/global/gulf-representation/kuwait/", "Representation package · $350/mo")]
+    items = "".join(
+        f'<a href="{href}"' + (' aria-current="page"' if url_key(href, current) == url_key(current, current)
+        else ' data-active-section="true"' if href != "/kuwait" and current.startswith(href) else "") + f'>{escape(label)}</a>'
+        for href, label in links)
+    return '<nav class="kg-india-nav" aria-label="Kuwait navigation"><div class="kg-india-nav-inner">' + items + '</div></nav>'
+
+
 def masthead(current):
     links = link_list(NAV_LINKS, current)
     india = current == "/india" or current.startswith("/india/")
@@ -268,8 +279,9 @@ def masthead(current):
     qatar = current == "/qatar" or current.startswith("/qatar/")
     oman = current == "/oman" or current.startswith("/oman/")
     saudi = current == "/saudi-arabia" or current.startswith("/saudi-arabia/")
-    regional = " kg-inner-masthead-india" if india or uae or gulf or qatar or oman or saudi else ""
-    india_nav = india_navigation(current) if india else uae_navigation(current) if uae else gulf_navigation(current) if gulf else qatar_navigation(current) if qatar else oman_navigation(current) if oman else saudi_navigation(current) if saudi else ""
+    kuwait = current == "/kuwait" or current.startswith("/kuwait/")
+    regional = " kg-inner-masthead-india" if india or uae or gulf or qatar or oman or saudi or kuwait else ""
+    india_nav = india_navigation(current) if india else uae_navigation(current) if uae else gulf_navigation(current) if gulf else qatar_navigation(current) if qatar else oman_navigation(current) if oman else saudi_navigation(current) if saudi else kuwait_navigation(current) if kuwait else ""
     return f'''<div class="kg-inner-masthead{regional}" role="banner">
   <div class="kg-inner-masthead-bar">
     <a class="kg-inner-brand" href="/global" aria-label="Koonafa Global">
@@ -277,7 +289,7 @@ def masthead(current):
       <span class="kg-inner-tagline">Global Hospitality &amp; Tourism<br>Marketing &amp; Representation</span>
     </a>
     <div class="kg-inner-desktop" role="navigation" aria-label="Main navigation"><ul>{links}</ul></div>
-    <details class="kg-inner-mobile"{' name="kg-india-navigation"' if india or uae or gulf or qatar or oman or saudi else ''}>
+    <details class="kg-inner-mobile"{' name="kg-india-navigation"' if india or uae or gulf or qatar or oman or saudi or kuwait else ''}>
       <summary><span class="kg-inner-menu-icon" aria-hidden="true"></span>Menu</summary>
       <div class="kg-inner-menu-panel" role="navigation" aria-label="Main navigation"><ul>{links}</ul></div>
     </details>
