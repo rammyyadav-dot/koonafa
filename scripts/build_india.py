@@ -250,6 +250,16 @@ def markup(page, trail, pages):
                 for question, answer in HUB_FAQ
             ],
         })
+    if page.url == '/india/revenue-distribution/':
+        from build_hotel_revenue_markets import BY_PATH
+        graph.append({
+            '@type': 'FAQPage', '@id': canonical + '#questions', 'isPartOf': {'@id': webpage['@id']},
+            'mainEntity': [
+                {'@type': 'Question', 'name': question,
+                 'acceptedAnswer': {'@type': 'Answer', 'text': answer}}
+                for question, answer in BY_PATH[page.url]['faq']
+            ],
+        })
     return json.dumps({'@context': 'https://schema.org', '@graph': graph},
                       ensure_ascii=False).replace('<', '\\u003c')
 
